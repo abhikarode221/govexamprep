@@ -1,0 +1,3911 @@
+{
+  "EXAM_PATTERNS": {
+    "rajyaseva2027": {
+      "title": "Rajyaseva (State Services) — 2027 Revised Pattern",
+      "badge": "No Optional • 1,425 Total",
+      "summary": "Prelims is objective (screening). Descriptive Mains has 2 qualifying language papers + 5 merit papers (Optional removed from 2027 as per MPSC corrigendum dated 22 July 2026). Interview reduced from 275 to 175 marks.",
+      "rows": [
+        {
+          "stage": "Prelims — Paper I",
+          "subject": "General Studies (GS)",
+          "type": "Objective (MR/EN), 1/4 neg",
+          "marks": "200 (100 Qs)",
+          "nature": "Merit (Shortlist)"
+        },
+        {
+          "stage": "Prelims — Paper II",
+          "subject": "CSAT Aptitude & Comprehension",
+          "type": "Objective, 2 hrs",
+          "marks": "200 (80 Qs)",
+          "nature": "Qualifying (33%)"
+        },
+        {
+          "stage": "Mains — Paper 1",
+          "subject": "Marathi (मराठी)",
+          "type": "Descriptive, 3 hrs",
+          "marks": "300",
+          "nature": "Qualifying (25%)"
+        },
+        {
+          "stage": "Mains — Paper 2",
+          "subject": "English",
+          "type": "Descriptive, 3 hrs",
+          "marks": "300",
+          "nature": "Qualifying (25%)"
+        },
+        {
+          "stage": "Mains — Paper 3",
+          "subject": "Essay (निबंध)",
+          "type": "Descriptive, 3 hrs",
+          "marks": "250",
+          "nature": "Merit"
+        },
+        {
+          "stage": "Mains — Paper 4–7",
+          "subject": "GS I, GS II, GS III, GS IV (Ethics)",
+          "type": "Descriptive, 4 × 3 hrs",
+          "marks": "1,000 (4×250)",
+          "nature": "Merit"
+        },
+        {
+          "stage": "Interview",
+          "subject": "Personality Test",
+          "type": "Oral Board",
+          "marks": "175",
+          "nature": "Merit"
+        }
+      ]
+    },
+    "rajyaseva2026": {
+      "title": "Rajyaseva (State Services) — 2025–2026 Pattern",
+      "badge": "With Optional • 2,025 Total",
+      "summary": "Applies to the 2025 & 2026 Rajyaseva Mains cycles: 9 descriptive papers (2 qualifying languages + Essay + GS I–IV + 2 Optional papers of 250 marks each) plus a 275-mark interview.",
+      "rows": [
+        {
+          "stage": "Prelims — Paper I & II",
+          "subject": "GS (200) + CSAT (200, 33% qual.)",
+          "type": "Objective (MR/EN), 1/4 neg",
+          "marks": "400",
+          "nature": "Screening"
+        },
+        {
+          "stage": "Mains — Languages",
+          "subject": "Marathi (300) + English (300)",
+          "type": "Descriptive",
+          "marks": "600",
+          "nature": "Qualifying (25%)"
+        },
+        {
+          "stage": "Mains — Essay & GS",
+          "subject": "Essay (250) + GS I–IV (4×250)",
+          "type": "Descriptive",
+          "marks": "1,250",
+          "nature": "Merit"
+        },
+        {
+          "stage": "Mains — Optional",
+          "subject": "Optional Paper I & II (26 choices)",
+          "type": "Descriptive",
+          "marks": "500 (2×250)",
+          "nature": "Merit"
+        },
+        {
+          "stage": "Interview",
+          "subject": "Personality Test",
+          "type": "Oral Board",
+          "marks": "275",
+          "nature": "Merit"
+        }
+      ]
+    },
+    "combine": {
+      "title": "Combine Group B & C (PSI / STI / ASO / Clerk / Tax Asst)",
+      "badge": "Objective • -0.25 Negative",
+      "summary": "Separate non-gazetted Combined Prelims followed by Mains. Paper 1 heavily rewards Marathi (100 marks) and English (60 marks) grammar & vocabulary.",
+      "rows": [
+        {
+          "stage": "Prelims",
+          "subject": "GS + Current Affairs + Aptitude",
+          "type": "Objective, 1 hr, −0.25 neg",
+          "marks": "100 (100 Qs)",
+          "nature": "Screening"
+        },
+        {
+          "stage": "Mains — Paper 1",
+          "subject": "Marathi (100) + English (60) + GK (40)",
+          "type": "Objective, 1 hr",
+          "marks": "200 (100 Qs)",
+          "nature": "Merit"
+        },
+        {
+          "stage": "Mains — Paper 2",
+          "subject": "General Ability & Post-Specific",
+          "type": "Objective, 1 hr",
+          "marks": "200 (100 Qs)",
+          "nature": "Merit"
+        },
+        {
+          "stage": "Stage 3 (if req.)",
+          "subject": "PSI Physical / Clerk Skill Test",
+          "type": "Qualifying / Merit",
+          "marks": "Post-specific",
+          "nature": "Post-dependent"
+        }
+      ]
+    }
+  },
+  "SYLLABUS_SECTIONS": [
+    {
+      "id": "rp-gs",
+      "track": "rajyaseva_pre",
+      "title": "Rajyaseva Prelims — Paper I: General Studies (200 Marks)",
+      "mrTitle": "राज्यसेवा पूर्व — पेपर १: सामान्य अध्ययन",
+      "topics": [
+        {
+          "id": "sy-cur",
+          "name": "Current Events of State, National & International Importance",
+          "mr": "चालू घडामोडी (राज्य, राष्ट्रीय व आंतरराष्ट्रीय)",
+          "mcqSubject": "Current & GK"
+        },
+        {
+          "id": "sy-his1",
+          "name": "Ancient & Medieval India (Indus, Vedic, Maurya, Gupta, Bhakti, Marathas)",
+          "mr": "प्राचीन व मध्ययुगीन भारत आणि मराठा इतिहास",
+          "mcqSubject": "History"
+        },
+        {
+          "id": "sy-his2",
+          "name": "Modern India & Freedom Struggle (1857–1947)",
+          "mr": "आधुनिक भारताचा इतिहास व स्वातंत्र्यलढा",
+          "mcqSubject": "History"
+        },
+        {
+          "id": "sy-his3",
+          "name": "History of Maharashtra & Social Reformers (Phule, Shahu, Ambedkar, Agarkar, Karve)",
+          "mr": "महाराष्ट्राचा इतिहास व समाजसुधारक चळवळी",
+          "mcqSubject": "History"
+        },
+        {
+          "id": "sy-geo1",
+          "name": "Physical Geography (Geomorphology, Climatology, Oceanography)",
+          "mr": "प्राकृतिक भूगोल (भूरूपशास्त्र, हवामानशास्त्र, सागरशास्त्र)",
+          "mcqSubject": "Geography"
+        },
+        {
+          "id": "sy-geo2",
+          "name": "Geography of India (Physiography, Rivers, Monsoon, Soils, Minerals, Agriculture)",
+          "mr": "भारताचा भूगोल (नदी प्रणाली, मान्सून, मृदा, कृषी)",
+          "mcqSubject": "Geography"
+        },
+        {
+          "id": "sy-geo3",
+          "name": "Geography of Maharashtra (Sahyadri, Rivers, Districts incl. renamed, Climate, Parks)",
+          "mr": "महाराष्ट्राचा भूगोल (सह्याद्री, नद्या, जिल्हे, वने)",
+          "mcqSubject": "Geography"
+        },
+        {
+          "id": "sy-pol1",
+          "name": "Constitution of India (Preamble, FRs, DPSPs, Fundamental Duties, Amendments)",
+          "mr": "भारतीय राज्यघटना (सरनामा, मूलभूत हक्क, मार्गदर्शक तत्त्वे)",
+          "mcqSubject": "Polity"
+        },
+        {
+          "id": "sy-pol2",
+          "name": "Union & State Governance (Parliament, President, Governor, CM, Judiciary)",
+          "mr": "केंद्र व राज्य शासन व्यवस्था व न्यायपालिका",
+          "mcqSubject": "Polity"
+        },
+        {
+          "id": "sy-pol3",
+          "name": "Panchayati Raj, 73rd/74th Amendments & Maharashtra Local Self-Government",
+          "mr": "पंचायतराज आणि महाराष्ट्रातील स्थानिक स्वराज्य संस्था",
+          "mcqSubject": "Polity"
+        },
+        {
+          "id": "sy-eco1",
+          "name": "Economic & Social Development, Five-Year Plans, NITI Aayog, Poverty & HDI",
+          "mr": "आर्थिक विकास, नियोजन, दारिद्र्य व मानव विकास",
+          "mcqSubject": "Economy"
+        },
+        {
+          "id": "sy-eco2",
+          "name": "Money, Banking, RBI, Inflation, Budget, GST & Fiscal Policy",
+          "mr": "चलन, बँकिंग, रिझर्व्ह बँक, अर्थसंकल्प व कर प्रणाली",
+          "mcqSubject": "Economy"
+        },
+        {
+          "id": "sy-eco3",
+          "name": "Agriculture, Foreign Trade, Balance of Payments & Maharashtra Economy",
+          "mr": "कृषी, परकीय व्यापार व महाराष्ट्राची अर्थव्यवस्था",
+          "mcqSubject": "Economy"
+        },
+        {
+          "id": "sy-env1",
+          "name": "Environmental Ecology, Biodiversity, Ramsar Sites, Climate Change & Acts",
+          "mr": "पर्यावरण, जैवविविधता, रामसर स्थळे व हवामान बदल",
+          "mcqSubject": "Science & Env"
+        },
+        {
+          "id": "sy-sci1",
+          "name": "General Science: Physics (Light, Sound, Electricity, Motion) & Chemistry",
+          "mr": "सामान्य विज्ञान: भौतिकशास्त्र व रसायनशास्त्र",
+          "mcqSubject": "Science & Env"
+        },
+        {
+          "id": "sy-sci2",
+          "name": "General Science: Biology, Human Systems, Diseases, Nutrition & Biotechnology",
+          "mr": "सामान्य विज्ञान: जीवशास्त्र, रोग, पोषण व जैवतंत्रज्ञान",
+          "mcqSubject": "Science & Env"
+        }
+      ]
+    },
+    {
+      "id": "rp-csat",
+      "track": "rajyaseva_pre",
+      "title": "Rajyaseva Prelims — Paper II: CSAT (200 Marks • 33% Qualifying)",
+      "mrTitle": "राज्यसेवा पूर्व — पेपर २: सी-सॅट (पात्रता परीक्षा)",
+      "topics": [
+        {
+          "id": "sy-cs1",
+          "name": "Marathi & English Passage Comprehension (Class X/XII level, no cross-translation)",
+          "mr": "मराठी व इंग्रजी आकलन उतारे",
+          "mcqSubject": "English Grammar"
+        },
+        {
+          "id": "sy-cs2",
+          "name": "Logical Reasoning, Syllogisms, Analogies & Analytical Ability",
+          "mr": "तार्किक क्षमता व विश्लेषणात्मक बुद्धिमत्ता",
+          "mcqSubject": "CSAT & Maths"
+        },
+        {
+          "id": "sy-cs3",
+          "name": "Decision Making & Problem Solving (No negative marking)",
+          "mr": "निर्णय क्षमता व समस्या निराकरण",
+          "mcqSubject": "CSAT & Maths"
+        },
+        {
+          "id": "sy-cs4",
+          "name": "General Mental Ability (Series, Coding, Directions, Blood Relations, Clocks)",
+          "mr": "सामान्य मानसिक क्षमता (मालिका, दिशा, नातेसंबंध)",
+          "mcqSubject": "CSAT & Maths"
+        },
+        {
+          "id": "sy-cs5",
+          "name": "Basic Numeracy (Percentages, Ratio, Profit/Loss, Averages, Time & Work)",
+          "mr": "मूलभूत अंकगणित (शेकडेवारी, गुणोत्तर, सरासरी)",
+          "mcqSubject": "CSAT & Maths"
+        },
+        {
+          "id": "sy-cs6",
+          "name": "Data Interpretation (Tables, Bar/Pie Charts, Data Sufficiency)",
+          "mr": "माहितीचे पृथक्करण (तक्ते व आलेख)",
+          "mcqSubject": "CSAT & Maths"
+        }
+      ]
+    },
+    {
+      "id": "rm-lang",
+      "track": "rajyaseva_mains",
+      "title": "Rajyaseva Mains — Qualifying Language Papers (300 Marks Each • 25% Min)",
+      "mrTitle": "राज्यसेवा मुख्य — पात्रता भाषा पेपर (मराठी व इंग्रजी)",
+      "topics": [
+        {
+          "id": "sy-ml1",
+          "name": "Marathi Essay (निबंध लेखन — ~600 words)",
+          "mr": "मराठी निबंध लेखन",
+          "theoryTab": "marathi",
+          "theoryId": "mr-12"
+        },
+        {
+          "id": "sy-ml2",
+          "name": "Marathi Comprehension (आकलन) & Precis Writing (सारांश लेखन)",
+          "mr": "आकलन व सारांश लेखन",
+          "theoryTab": "marathi",
+          "theoryId": "mr-12"
+        },
+        {
+          "id": "sy-ml3",
+          "name": "Marathi Translation (English→Marathi & Marathi→English)",
+          "mr": "भाषांतर कौशल्य",
+          "theoryTab": "marathi",
+          "theoryId": "mr-12"
+        },
+        {
+          "id": "sy-ml4",
+          "name": "Marathi Grammar & Usage (व्याकरण, वाक्यरचना, वाक्प्रचार व म्हणी)",
+          "mr": "मराठी व्याकरण व शब्दसंग्रह",
+          "theoryTab": "marathi",
+          "theoryId": "mr-1"
+        },
+        {
+          "id": "sy-el1",
+          "name": "English Essay (~600 words), Comprehension & Precis Writing",
+          "mr": "इंग्रजी निबंध, आकलन व सारांश लेखन",
+          "theoryTab": "english",
+          "theoryId": "en-12"
+        },
+        {
+          "id": "sy-el2",
+          "name": "English Grammar, Error Correction, Vocabulary & Translation",
+          "mr": "इंग्रजी व्याकरण व भाषांतर",
+          "theoryTab": "english",
+          "theoryId": "en-1"
+        }
+      ]
+    },
+    {
+      "id": "rm-gs",
+      "track": "rajyaseva_mains",
+      "title": "Rajyaseva Mains — Essay & GS I–IV (Descriptive, 1,250 Merit Marks)",
+      "mrTitle": "राज्यसेवा मुख्य — निबंध व सामान्य अध्ययन १ ते ४",
+      "topics": [
+        {
+          "id": "sy-m-es",
+          "name": "Essay Paper (250 Marks): Philosophical & Socio-Economic Essays (2 sections)",
+          "mr": "निबंध पेपर (२५० गुण)"
+        },
+        {
+          "id": "sy-m-g1a",
+          "name": "GS I: Indian & Maharashtra Art, Culture, Heritage, Modern & World History",
+          "mr": "GS I: कला, संस्कृती, आधुनिक व महाराष्ट्राचा इतिहास",
+          "mcqSubject": "History"
+        },
+        {
+          "id": "sy-m-g1b",
+          "name": "GS I: Indian Society, Diversity, Women, Urbanization & Social Justice",
+          "mr": "GS I: भारतीय समाज, शहरीकरण व सामाजिक न्याय"
+        },
+        {
+          "id": "sy-m-g1c",
+          "name": "GS I: Physical, World, Indian & Maharashtra Geography and Resources",
+          "mr": "GS I: भारत, जग व महाराष्ट्राचा भूगोल",
+          "mcqSubject": "Geography"
+        },
+        {
+          "id": "sy-m-g2a",
+          "name": "GS II: Indian Constitution, Federalism, Separation of Powers & Judiciary",
+          "mr": "GS II: राज्यघटना, संघराज्यवाद व न्यायव्यवस्था",
+          "mcqSubject": "Polity"
+        },
+        {
+          "id": "sy-m-g2b",
+          "name": "GS II: Governance, Transparency, E-Governance, Welfare Schemes & Civil Services",
+          "mr": "GS II: सुशासन, कल्याणकारी योजना व पारदर्शकता"
+        },
+        {
+          "id": "sy-m-g2c",
+          "name": "GS II: International Relations, India's Neighbourhood, Global Groupings",
+          "mr": "GS II: आंतरराष्ट्रीय संबंध व जागतिक संघटना",
+          "mcqSubject": "Current & GK"
+        },
+        {
+          "id": "sy-m-g3a",
+          "name": "GS III: Economic Development, Inclusive Growth, Budgeting & Maharashtra Economy",
+          "mr": "GS III: आर्थिक विकास, अर्थसंकल्प व महाराष्ट्र अर्थव्यवस्था",
+          "mcqSubject": "Economy"
+        },
+        {
+          "id": "sy-m-g3b",
+          "name": "GS III: Agriculture, Food Processing, Land Reforms & Infrastructure",
+          "mr": "GS III: कृषी, अन्न प्रक्रिया व पायाभूत सुविधा"
+        },
+        {
+          "id": "sy-m-g3c",
+          "name": "GS III: Science & Tech, Space, Cyber Security, Environment & Disaster Management",
+          "mr": "GS III: विज्ञान-तंत्रज्ञान, पर्यावरण व आपत्ती व्यवस्थापन",
+          "mcqSubject": "Science & Env"
+        },
+        {
+          "id": "sy-m-g4a",
+          "name": "GS IV: Ethics, Integrity, Aptitude, Emotional Intelligence & Moral Thinkers",
+          "mr": "GS IV: नीतिमत्ता, सचोटी व अभिवृत्ती"
+        },
+        {
+          "id": "sy-m-g4b",
+          "name": "GS IV: Probity in Governance, RTI, Citizen's Charters & Administrative Case Studies",
+          "mr": "GS IV: प्रशासनातील सचोटी व केस स्टडीज"
+        }
+      ]
+    },
+    {
+      "id": "cb-all",
+      "track": "combine",
+      "title": "Combine Group B & C (Prelims + Mains Paper 1 & 2)",
+      "mrTitle": "संयुक्त गट-ब आणि गट-क (पूर्व व मुख्य परीक्षा)",
+      "topics": [
+        {
+          "id": "sy-cb1",
+          "name": "Prelims (100 Marks): History (MH focus), Geography (MH), Polity, Economy, Science, CA, Aptitude",
+          "mr": "संयुक्त पूर्व परीक्षा (१०० गुण)",
+          "mcqSubject": "History"
+        },
+        {
+          "id": "sy-cb2",
+          "name": "Mains Paper 1 — Marathi (100 Marks): वर्णविचार, संधी, शब्दांच्या जाती, प्रयोग, समास, अलंकार, म्हणी",
+          "mr": "मुख्य पेपर १ — मराठी व्याकरण (१०० गुण)",
+          "mcqSubject": "Marathi Grammar"
+        },
+        {
+          "id": "sy-cb3",
+          "name": "Mains Paper 1 — English (60 Marks): Grammar, Tenses, Voice, Narration, Vocab, Idioms, Cloze Test",
+          "mr": "मुख्य पेपर १ — इंग्रजी व्याकरण (६० गुण)",
+          "mcqSubject": "English Grammar"
+        },
+        {
+          "id": "sy-cb4",
+          "name": "Mains Paper 1 — General Knowledge (40 Marks): Current Affairs, RTI, Computer/IT, Maharashtra GK",
+          "mr": "मुख्य पेपर १ — सामान्य ज्ञान (४० गुण)",
+          "mcqSubject": "Current & GK"
+        },
+        {
+          "id": "sy-cb5",
+          "name": "Mains Paper 2 (200 Marks): Polity, Geography, History, Economy, Planning, Human Rights, Science",
+          "mr": "मुख्य पेपर २ — विषयनिष्ठ ज्ञान (२०० गुण)",
+          "mcqSubject": "Polity"
+        },
+        {
+          "id": "sy-cb6",
+          "name": "Post-Specific Modules: PSI (Criminal Law / BNS / Maharashtra Police Act), STI (Economy/Tax), ASO (Constitution/Admin)",
+          "mr": "पदानुसार कायदे व विशेष अभ्यासक्रम (PSI/STI/ASO)"
+        }
+      ]
+    }
+  ],
+  "MARATHI_THEORY": [
+    {
+      "id": "mr-1",
+      "title": "१. वर्णविचार व उच्चारस्थाने",
+      "enSubtitle": "Phonology, Vowels, Consonants & Places of Articulation",
+      "highYield": true,
+      "body": "\n      <p>भाषेचे लहानात लहान घटक म्हणजे <strong>वर्ण</strong>. तोंडावाटे निघणाऱ्या मूलध्वनींना वर्ण म्हणतात. आधुनिक मराठी वर्णमालेत (२००९ शासन निर्णयानुसार 'ॲ' व 'ऑ' समाविष्ट) एकूण <strong>५२ वर्ण</strong> मानले जातात (परंपरागत ४८ + ॲ, ऑ + क्ष, ज्ञ ही विशेष संयुक्त व्यंजने).</p>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>प्रकार</th><th>संख्या</th><th>वर्ण</th></tr></thead>\n          <tbody>\n            <tr><td><strong>स्वर (Vowels)</strong></td><td>१४</td><td>अ, आ, इ, ई, उ, ऊ, ऋ, लृ, ए, ॲ, ऐ, ओ, ऑ, औ</td></tr>\n            <tr><td><strong>स्वरादी</strong></td><td>२</td><td>अं (अनुस्वार), अः (विसर्ग) — ज्यांच्या पूर्वी स्वर येतो</td></tr>\n            <tr><td><strong>व्यंजने (Consonants)</strong></td><td>३४</td><td>क–म (२५ स्पर्श), य-र-ल-व (४ अर्धस्वर), श-ष-स (३ ऊष्मे), ह (१ महाप्राण), ळ (१ स्वतंत्र/द्रविड)</td></tr>\n            <tr><td><strong>विशेष संयुक्त व्यंजने</strong></td><td>२</td><td>क्ष (क्+ष्+अ), ज्ञ (द्+न्+य्+अ)</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <h4>स्वरांचे प्रकार</h4>\n      <ul>\n        <li><strong>ऱ्हस्व स्वर:</strong> अ, इ, उ, ऋ, लृ (उच्चारण्यास कमी वेळ)</li>\n        <li><strong>दीर्घ स्वर:</strong> आ, ई, ऊ, ए, ऐ, ओ, औ (लांब उच्चार)</li>\n        <li><strong>संयुक्त स्वर:</strong> ए (अ+इ/ई), ऐ (आ+इ/ई), ओ (अ+उ/ऊ), औ (आ+उ/ऊ)</li>\n        <li><strong>सजातीय स्वर:</strong> एकाच उच्चारस्थानातून निघणारे — (अ-आ), (इ-ई), (उ-ऊ). इतर जोड्या <strong>विजातीय</strong>.</li>\n      </ul>\n      <h4>स्पर्श व्यंजनांचे ५ वर्ग व उच्चारस्थाने</h4>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>वर्ग</th><th>कठोर (अल्प/महा)</th><th>मृदू (अल्प/महा)</th><th>अनुनासिक</th><th>उच्चारस्थान</th></tr></thead>\n          <tbody>\n            <tr><td>क-वर्ग</td><td>क, ख</td><td>ग, घ</td><td>ङ</td><td><strong>कंठ्य</strong> (अ, आ, ह, विसर्ग)</td></tr>\n            <tr><td>च-वर्ग</td><td>च, छ</td><td>ज, झ</td><td>ञ</td><td><strong>तालव्य</strong> (इ, ई, य, श)</td></tr>\n            <tr><td>ट-वर्ग</td><td>ट, ठ</td><td>ड, ढ</td><td>ण</td><td><strong>मूर्धन्य</strong> (ऋ, र, ष, ळ)</td></tr>\n            <tr><td>त-वर्ग</td><td>त, थ</td><td>द, ध</td><td>न</td><td><strong>दंत्य</strong> (लृ, ल, स)</td></tr>\n            <tr><td>प-वर्ग</td><td>प, फ</td><td>ब, भ</td><td>म</td><td><strong>ओष्ठ्य</strong> (उ, ऊ)</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <div class=\"theory-trap\"><strong>MPSC ट्रॅप (वारंवार विचारले जाणारे):</strong> <strong>च, छ, ज, झ</strong> यांचे दोन उच्चार होतात — <em>तालव्य</em> ('य' युक्त कोमल उच्चार: <strong>चित्र, चिरंजीव, जग, झेंडू, ज्येष्ठ</strong>) व <em>दंततालव्य</em> ('अ' युक्त सडसडीत उच्चार: <strong>चमचा, चाफा, चाक, जरा, झरा, जावई</strong>). तसेच <strong>महाप्राण वर्ण एकूण १४</strong> आहेत: ख, घ, छ, झ, ठ, ढ, थ, ध, फ, भ, श, ष, स, ह.</div>\n      <h4>अक्षरे व जोडाक्षरे</h4>\n      <p>व्यंजन + स्वर मिळून <strong>अक्षर</strong> बनते (उदा. क् + अ = क). दोन किंवा अधिक व्यंजने एकत्र येऊन शेवटी स्वर मिसळल्यास <strong>जोडाक्षर</strong> होते (उदा. <em>रक्त</em> = र्+अ+क्+त्+अ → २ अक्षरे, पण <strong>'क्त'</strong> हे जोडाक्षर).</p>\n    "
+    },
+    {
+      "id": "mr-2",
+      "title": "२. संधी (स्वर, व्यंजन व विसर्ग)",
+      "enSubtitle": "Euphonic Combination Rules & High-Yield Examples",
+      "highYield": true,
+      "body": "\n      <p>जवळ आलेल्या दोन ध्वनींचा एकमेकांशी संयोग होऊन नवा ध्वनी तयार होण्याच्या प्रक्रियेस <strong>संधी</strong> म्हणतात. संधीचे मुख्य तीन प्रकार आहेत: <strong>स्वरसंधी, व्यंजनसंधी आणि विसर्गसंधी</strong>.</p>\n      <h4>अ) स्वरसंधी (दोन स्वर जवळ येतात)</h4>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>नियम / उपप्रकार</th><th>सूत्र</th><th>उदाहरणे</th></tr></thead>\n          <tbody>\n            <tr><td><strong>दीर्घत्व संधी</strong> (सजातीय स्वर)</td><td>अ/आ + अ/आ = आ; इ/ई + इ/ई = ई; उ/ऊ + उ/ऊ = ऊ</td><td>सूर्य + अस्त = सूर्यास्त; कवी + ईश्वर = कवीश्वर; भानू + उदय = भानूदय</td></tr>\n            <tr><td><strong>गुणादेश संधी</strong></td><td>अ/आ + इ/ई = ए; अ/आ + उ/ऊ = ओ; अ/आ + ऋ = अर्</td><td>गण + ईश = गणेश; चंद्र + उदय = चंद्रोदय; महा + ऋषी = महर्षी</td></tr>\n            <tr><td><strong>वृद्धीदेश संधी</strong></td><td>अ/आ + ए/ऐ = ऐ; अ/आ + ओ/औ = औ</td><td>एक + एक = एकैक; जल + ओघ = जलौघ; मत + ऐक्य = मतैक्य</td></tr>\n            <tr><td><strong>यणादेश संधी</strong></td><td>इ/ई + भिन्न स्वर = य्; उ/ऊ + भिन्न स्वर = व्; ऋ + भिन्न = र्</td><td>अति + उत्तम = अत्युत्तम; प्रति + एक = प्रत्येक; सु + आगत = स्वागत; पितृ + आज्ञा = पित्राज्ञा</td></tr>\n            <tr><td><strong>मराठी विशेष संधी</strong></td><td>पूर्वरूप व पररूप संधी</td><td>काही + असा = काहीसा (पूर्वरूप); कर + ऊन = करून (पररूप); घर + ई = घरी</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <h4>ब) व्यंजनसंधी</h4>\n      <ul>\n        <li><strong>प्रथम व्यंजन संधी (कठोर):</strong> मृदू व्यंजनापुढे कठोर व्यंजन आल्यास पहिल्या जागी त्याच वर्गातील पहिले कठोर व्यंजन येते. उदा. <em>विपद् + काल = विपत्काल</em>, <em>क्षुध् + पिपासा = क्षुत्पिपासा</em>.</li>\n        <li><strong>तृतीय व्यंजन संधी (मृदू):</strong> कठोर व्यंजनापुढे (क, च, ट, त, प) स्वर किंवा मृदू व्यंजन आल्यास त्याच वर्गातील तिसरे व्यंजन (ग, ज, ड, द, ब) होते. उदा. <em>वाक् + ईश = वागीश</em>, <em>सत् + आचार = सदाचार</em>, <em>जगत् + ईश = जगदीश</em>.</li>\n        <li><strong>अनुनासिक संधी:</strong> प्रथम ५ व्यंजनांपुढे अनुनासिक आल्यास त्याच वर्गातील अनुनासिक येते. उदा. <em>सत् + मती = सन्मती</em>, <em>वाक् + निश्चय = वाङ्निश्चय</em>, <em>जगत् + नाथ = जगन्नाथ</em>.</li>\n        <li><strong>त् ची संधी:</strong> सत् + जन = <strong>सज्जन</strong>, सत् + चरित्र = <strong>सच्चरित्र</strong>, उत् + लास = <strong>उल्लास</strong>, तत् + टीका = <strong>तट्टीका</strong>.</li>\n      </ul>\n      <h4>क) विसर्गसंधी</h4>\n      <ul>\n        <li><strong>विसर्ग-उकार संधी:</strong> अः पुढे मृदू व्यंजन किंवा 'अ' आल्यास विसर्गाचा 'उ' → अ+उ = <strong>ओ</strong>. उदा. <em>मनः + रथ = मनोरथ</em>, <em>यशः + धन = यशोधन</em>, <em>अधः + पतन = अधःपतन</em> (कठोर 'प' म्हणून कायम).</li>\n        <li><strong>विसर्ग-र संधी:</strong> अ/आ व्यतिरिक्त स्वरापुढे विसर्ग + मृदू वर्ण = <strong>र्</strong>. उदा. <em>निः + आशा = निराशा</em>, <em>दुः + जन = दुर्जन</em>, <em>आशीः + वाद = आशीर्वाद</em>.</li>\n        <li><strong>विसर्ग-श/ष/स संधी:</strong> निः + चय = <strong>निश्चय</strong>, निः + कपट = <strong>निष्कपट</strong>, निः + तेज = <strong>निस्तेज</strong>, मनः + ताप = <strong>मनस्ताप</strong>.</li>\n      </ul>\n      <div class=\"theory-callout\"><strong>लक्षात ठेवा:</strong> <em>दिक् + अंता = दिगंता</em> (तृतीय व्यंजन संधी), <em>षट् + रिपू = षड्रिपू</em>, <em>पुनः + जन्म = पुनर्जन्म</em>, <em>बहिः + कृत = बहिष्कृत</em>. हे शब्द आयोगाच्या पेपरमध्ये वारंवार येतात.</div>\n    "
+    },
+    {
+      "id": "mr-3",
+      "title": "३. शब्दांच्या जाती — विकारी (नाम, सर्वनाम, विशेषण, क्रियापद)",
+      "enSubtitle": "Inflectable Parts of Speech in Marathi",
+      "highYield": true,
+      "body": "\n      <p>वाक्यात येणाऱ्या शब्दांचे ८ प्रकार मानतात. लिंग, वचन, विभक्ती यांनुसार बदलणाऱ्या ४ जातींना <strong>विकारी (सव्यय)</strong> म्हणतात: <strong>नाम, सर्वनाम, विशेषण, क्रियापद</strong>.</p>\n      <h4>१. नाम (Noun)</h4>\n      <ul>\n        <li><strong>सामान्यनाम:</strong> एकाच जातीतील सर्व वस्तूंना दिलेले नाव (मुलगा, नदी, पर्वत, शहर).</li>\n        <li><strong>विशेषनाम:</strong> एका विशिष्ट व्यक्तीचे/ठिकाणाचे नाव (सह्याद्री, गोदावरी, छत्रपती शिवाजी महाराज, पुणे).</li>\n        <li><strong>भाववाचक नाम:</strong> गुण, धर्म किंवा भाव दाखवणारे (चांगुलपणा, सौंदर्य, धैर्य, गोडवा, माणुसकी, वार्धक्य). प्रत्यय: -पण, -पणा, -त्व, -ता, -ई, -की, -वा, -य.</li>\n      </ul>\n      <p><em>टीप:</em> सामान्यनामाचे विशेषनामासारखे कार्य → <em>\"माझा मुलगा आता <strong>गांधी</strong> झाला आहे\"</em> किंवा विशेषनामाचे सामान्यनाम → <em>\"आजकालच्या <strong>भीष्म</strong> प्रतिज्ञा मोडल्या जातात\"</em>.</p>\n      <h4>२. सर्वनाम (Pronoun — एकूण ९ मूळ सर्वनामे)</h4>\n      <p>मराठीत मूळ सर्वनामे <strong>९</strong> आहेत: <em>मी, तू, तो, हा, जो, कोण, काय, आपण, स्वतः</em>.</p>\n      <ul>\n        <li><strong>पुरुषवाचक:</strong> प्रथम (मी, आम्ही), द्वितीय (तू, तुम्ही), तृतीय (तो, ती, ते, त्या).</li>\n        <li><strong>दर्शक:</strong> हा, ही, हे, तो, ती, ते (जवळची वा दूरची वस्तू दाखवण्यासाठी).</li>\n        <li><strong>संबंधी:</strong> जो, जी, जे, ज्या (वाक्यात तो/ती/ते शी संबंध).</li>\n        <li><strong>प्रश्नार्थक:</strong> कोण, काय, कोणास.</li>\n        <li><strong>अनिश्चित (सामान्य):</strong> कोण, काय (प्रश्न नसून अनिश्चितता — उदा. <em>\"कोणी यावे, कोणी जावे\"</em>).</li>\n        <li><strong>आत्मवाचक:</strong> आपण, स्वतः (कर्त्याबद्दल बोलताना — उदा. <em>\"मी स्वतः येईन\"</em>, <em>\"तो आपणहून गेला\"</em>).</li>\n      </ul>\n      <div class=\"theory-trap\"><strong>लक्षात ठेवा:</strong> लिंगानुसार बदलणारी सर्वनामे ३ आहेत (<strong>तो, हा, जो</strong>) आणि वचनानुसार बदलणारी ५ (<strong>मी, तू, तो, हा, जो</strong>). सर्वनामांना स्वतःचे लिंग, वचन नसते; ते नामावरून ठरते.</div>\n      <h4>३. विशेषण (Adjective)</h4>\n      <ul>\n        <li><strong>गुणविशेषण:</strong> चांगला, गोड, निळा, उंच.</li>\n        <li><strong>संख्याविशेषण:</strong> गणनावाचक (दोन, पाच), क्रमवाचक (पहिला, तिसरा), आवृत्तीवाचक (दुप्पट, तिप्पट), पृथक्त्ववाचक (एक-एक), अनिश्चित (काही, सर्व).</li>\n        <li><strong>सार्वनामिक विशेषण:</strong> नामापूर्वी सर्वनाम विशेषणासारखे येते (<strong>हा</strong> मुलगा, <strong>ती</strong> मुलगी, <strong>असे</strong> लोक).</li>\n        <li><strong>अधिविशेषण व विधिविशेषण:</strong> नामापूर्वी येणारे अधिविशेषण (<em>\"<strong>गोड</strong> आंबा खा\"</em>) व नामानंतर येणारे विधिविशेषण (<em>\"आंबा <strong>गोड</strong> आहे\"</em>).</li>\n      </ul>\n      <h4>४. क्रियापद (Verb)</h4>\n      <ul>\n        <li><strong>सकर्मक व अकर्मक:</strong> ज्यास कर्म लागते ते सकर्मक (<em>\"राम <strong>आंबा</strong> खातो\"</em>); ज्यास कर्म नसते ते अकर्मक (<em>\"पक्षी आकाशात उडतात\"</em>).</li>\n        <li><strong>द्विकर्मक:</strong> प्रत्यक्ष (निर्जीव) व अप्रत्यक्ष (सजीव) अशी दोन कर्मे. उदा. <em>\"गुरुजींनी विद्यार्थ्यांना व्याकरण शिकवले.\"</em></li>\n        <li><strong>संयुक्त क्रियापद:</strong> धातुसाधित + साहाय्यक क्रियापद मिळून एकच क्रिया. उदा. <em>\"मुलगा रडू लागला\"</em>, <em>\"तो वाचून गेला\"</em>.</li>\n        <li><strong>प्रयोजक व शक्य क्रियापद:</strong> दुसऱ्याकडून क्रिया करवल्यास प्रयोजक (<em>\"आई बाळाला हसवते\"</em>); कर्त्यात शक्ती/सामर्थ्य दाखवल्यास शक्य (<em>\"मला आता चालवते\"</em>, <em>\"त्याला जिंकवते\"</em>).</li>\n        <li><strong>सिद्ध व साधित क्रियापदे:</strong> नाम/विशेषणापासून बनलेली नामसाधित (<em>लाथाडणे, हाताळणे, दुखावणे, पाणावणे</em>).</li>\n      </ul>\n    "
+    },
+    {
+      "id": "mr-4",
+      "title": "४. शब्दांच्या जाती — अविकारी (अव्यये)",
+      "enSubtitle": "Indeclinable Parts of Speech in Marathi",
+      "body": "\n      <p>लिंग, वचन, विभक्ती यांनुसार रूप न बदलणारे शब्द म्हणजे <strong>अविकारी शब्द (अव्यये)</strong>. याचे ४ प्रकार आहेत:</p>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>अव्यय प्रकार</th><th>कार्य</th><th>उपप्रकार व उदाहरणे</th></tr></thead>\n          <tbody>\n            <tr><td><strong>१. क्रियाविशेषण अव्यय</strong></td><td>क्रियेबद्दल विशेष माहिती (केव्हा, कुठे, कसे, किती)</td><td>कालवाचक (आज, उद्या, वारंवार), स्थलवाचक (इथे, सर्वत्र, वर), रीतिवाचक (हळूहळू, झटकन, आपणहून), परिणामवाचक (खूप, थोडे, अत्यंत)</td></tr>\n            <tr><td><strong>२. शब्दयोगी अव्यय</strong></td><td>नाम/सर्वनामाला जोडून येऊन वाक्यातील इतर शब्दांशी संबंध जोडते</td><td>झाडा<strong>वर</strong>, घरा<strong>समोर</strong>, तुझ्या<strong>शिवाय</strong>, मित्रा<strong>करिता</strong>, पावसा<strong>मुळे</strong></td></tr>\n            <tr><td><strong>३. उभयान्वयी अव्यय</strong></td><td>दोन शब्द किंवा दोन वाक्ये जोडते</td><td><strong>प्रधानत्वसूचक:</strong> समुच्चयबोधक (आणि, व, शिवाय), विकल्पबोधक (अथवा, किंवा, वा), न्यूनत्वबोधक (पण, परंतु, परी), परिणामबोधक (म्हणून, सबब).<br><strong>गौणत्वसूचक:</strong> स्वरूपबोधक (म्हणजे, की), कारणबोधक (कारण, की), उद्देशबोधक (म्हणजे, म्हणून, यास्तव), संकेतबोधक (जर-तर, जरी-तरी).</td></tr>\n            <tr><td><strong>४. केवलप्रयोगी अव्यय</strong></td><td>उत्कट भावना (आनंद, दुःख, आश्चर्य) व्यक्त करते</td><td>हर्षदर्शक (वा! अहाहा!), शोकदर्शक (अरेरे! हाय!), आश्चर्यदर्शक (अरेच्या! बापरे!), प्रशंसादर्शक (शाब्बास! भले!), तिरस्कारदर्शक (छी! थुः!)</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <div class=\"theory-trap\"><strong>महत्त्वाचा फरक:</strong> <em>\"तो <strong>वर</strong> गेला\"</em> (क्रियाविशेषण अव्यय — स्वतंत्र शब्द). <em>\"मांजर छता<strong>वर</strong> बसले\"</em> (शब्दयोगी अव्यय — नामाला जोडून येतो). तसेच शब्दयोगी अव्यय जोडून येताना नामाचे <strong>सामान्यरूप</strong> होते.</div>\n    "
+    },
+    {
+      "id": "mr-5",
+      "title": "५. विभक्ती, कारकार्थ व उपपदार्थ",
+      "enSubtitle": "Cases, Suffixes & Syntactic Functions",
+      "highYield": true,
+      "body": "\n      <p>नाम किंवा सर्वनामाचे वाक्यातील क्रियापदाशी किंवा इतर शब्दांशी असणारे संबंध ज्या विकारांनी (प्रत्ययांनी) दाखवले जातात त्यास <strong>विभक्ती</strong> म्हणतात. मराठीत एकूण <strong>८ विभक्ती</strong> आहेत:</p>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>विभक्ती</th><th>एकवचन प्रत्यय</th><th>अनेकवचन प्रत्यय</th><th>मुख्य कारकार्थ</th><th>उदाहरण</th></tr></thead>\n          <tbody>\n            <tr><td><strong>प्रथमा</strong></td><td>प्रत्यय नाही</td><td>प्रत्यय नाही</td><td>कर्ता</td><td>राम <em>जातो</em>.</td></tr>\n            <tr><td><strong>द्वितीया</strong></td><td>स, ला, ते</td><td>स, ला, ना, ते</td><td>कर्म</td><td>गुरुजींनी रामा<strong>ला</strong> शिकवले.</td></tr>\n            <tr><td><strong>तृतीया</strong></td><td>ने, ए, शी</td><td>नी, ही, ई, शी</td><td>करण (साधन)</td><td>मी पेना<strong>ने</strong> लिहिले.</td></tr>\n            <tr><td><strong>चतुर्थी</strong></td><td>स, ला, ते</td><td>स, ला, ना, ते</td><td>संप्रदान (देण्याची क्रिया)</td><td>मी गरिबा<strong>स</strong> दान दिले.</td></tr>\n            <tr><td><strong>पंचमी</strong></td><td>ऊन, हून</td><td>ऊन, हून</td><td>अपादान (वियोग)</td><td>झाडा<strong>वरून</strong> पान पडले / घरा<strong>तून</strong> बाहेर.</td></tr>\n            <tr><td><strong>षष्ठी</strong></td><td>चा, ची, चे</td><td>चे, च्या, ची</td><td>संबंध (कारकार्थ नाही!)</td><td>रामा<strong>चे</strong> पुस्तक हरवले.</td></tr>\n            <tr><td><strong>सप्तमी</strong></td><td>त, ई, आ</td><td>त, ई, आ</td><td>अधिकरण (स्थळ/वेळ)</td><td>मी पुण्या<strong>त</strong> राहतो / रात्री<strong>स</strong>.</td></tr>\n            <tr><td><strong>संबोधन</strong></td><td>प्रत्यय नाही</td><td>नो</td><td>हाक मारणे</td><td>मुलां<strong>नो</strong>, अभ्यास करा!</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <div class=\"theory-callout\"><strong>लक्षात ठेवा (MPSC फेव्हरेट प्रश्न):</strong> <strong>द्वितीया व चतुर्थी</strong> यांचे प्रत्यय सारखेच (स, ला, ते, ना) असतात. ओळखण्याची युक्ती: <em>द्वितीयेत</em> कर्माला प्रत्यय लागतो; तर <em>चतुर्थीत</em> दान/भेट/देण्याच्या क्रियेतील अप्रत्यक्ष कर्माला (घेणाऱ्या व्यक्तीस) प्रत्यय लागतो. <strong>षष्ठी व संबोधन</strong> या दोन विभक्तींना कारकार्थ मानला जात नाही कारण त्यांचा क्रियापदाशी थेट संबंध नसतो.</div>\n      <p><strong>सामान्यरूप:</strong> विभक्ती किंवा शब्दयोगी अव्यय लागण्यापूर्वी नामाच्या मूळ रूपात होणारा बदल म्हणजे सामान्यरूप. उदा. <em>घोडा → घोड्याला</em> ('घोड्या'), <em>नदी → नदीत</em> ('नदी'), <em>शाळा → शाळेत</em> ('शाळे').</p>\n    "
+    },
+    {
+      "id": "mr-6",
+      "title": "६. प्रयोग विचार (कर्तरी, कर्मणी, भावे)",
+      "enSubtitle": "Voice & Agreement Patterns in Marathi",
+      "highYield": true,
+      "body": "\n      <p>वाक्यात कर्ता, कर्म व क्रियापद यांच्या परस्पर संबंधाच्या रचनेला <strong>प्रयोग</strong> म्हणतात. मराठी व्याकरणात दरवर्षी किमान ३–५ प्रश्न प्रयोगावर असतात!</p>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>प्रयोग</th><th>कर्त्याला प्रत्यय?</th><th>कर्माला प्रत्यय?</th><th>क्रियापद कोणाप्रमाणे बदलते?</th><th>उदाहरण</th></tr></thead>\n          <tbody>\n            <tr><td><strong>कर्तरी प्रयोग</strong></td><td><strong>नाही</strong> (प्रथमा)</td><td>असल्यास प्रथमा किंवा द्वितीया</td><td><strong>कर्त्याच्या</strong> लिंग-वचनानुसार</td><td>मुलगा गातो. / मुलगी गाते. / राम आंबा खातो.</td></tr>\n            <tr><td><strong>कर्मणी प्रयोग</strong></td><td><strong>होय</strong> (सामान्यतः तृतीया)</td><td><strong>नाही</strong> (प्रथमा)</td><td><strong>कर्माच्या</strong> लिंग-वचनानुसार</td><td>रामाने आंबा खाल्ला. / रामाने चिंच खाल्ली.</td></tr>\n            <tr><td><strong>भावे प्रयोग</strong></td><td><strong>होय</strong> (सक./अक. दोन्हींमध्ये)</td><td>असल्यास <strong>होय</strong> (द्वितीया)</td><td><strong>स्वतंत्र</strong> — नेहमी तृ.पु. एकवचनी नपुंसकलिंगी ('-ए' / '-वे')</td><td>रामाने रावणास मारले. / मुलांनी शांत बसावे. (अकर्मक: आज मला मळमळते)</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <h4>कर्मणी प्रयोगाचे ५ महत्त्वाचे उपप्रकार</h4>\n      <ul>\n        <li><strong>प्रधानकर्तृक कर्मणी:</strong> कर्ता तृतीया, कर्म प्रथमा (<em>\"पोलिसाने चोर पकडला.\"</em>)</li>\n        <li><strong>शक्य कर्मणी:</strong> सामर्थ्य/शक्यता दाखवते (<em>\"मला हा डोंगर चढवतो.\"</em>, <em>\"आजीला लाडू खाववतो.\"</em>)</li>\n        <li><strong>प्राचीन / पुराण कर्मणी:</strong> 'ज' प्रत्यय असलेली प्राचीन रूपे (<em>\"त्वां काय <strong>कर्म केले</strong>\"</em>, <em>\"नळराजाने दूत पाठवि<strong>ज</strong>े\"</em>)</li>\n        <li><strong>समापन कर्मणी:</strong> क्रियेची समाप्ती दर्शवणारे संयुक्त क्रियापद (<em>\"त्याचा अभ्यास करून <strong>झाला</strong>.\"</em>, <em>\"आईची भाजी करून <strong>झाली</strong>.\"</em>)</li>\n        <li><strong>नवीन कर्मणी (कर्मकर्तरी):</strong> इंग्रजीच्या Passive Voice च्या प्रभावातून आलेला, कर्त्याला <strong>'कडून'</strong> शब्दयोगी अव्यय! (<em>\"चोर पोलिसां<strong>कडून</strong> पकडला गेला.\"</em>, <em>\"पत्र रामाकडून लिहिले गेले.\"</em>)</li>\n      </ul>\n      <h4>भावे प्रयोगाचे उपप्रकार</h4>\n      <ul>\n        <li><strong>सकर्मक भावे:</strong> कर्ता व कर्म दोघांनाही प्रत्यय. उदा. <em>\"शिपायाने चोराला पकडले.\"</em></li>\n        <li><strong>अकर्मक भावे:</strong> कर्म नाही, कर्ता प्रत्यययुक्त. उदा. <em>\"त्याने आज उशिरा उठावे.\"</em></li>\n        <li><strong>भावकर्तरी (अकर्तृक) भावे:</strong> कर्ता स्पष्ट नसतो / अंगातील भाव क्रियाच असते. उदा. <em>\"आज दिवसभर सारखे गडगडते.\"</em>, <em>\"पुण्यास पोहोचताच उजाडले.\"</em>, <em>\"मला सांजावले.\"</em></li>\n      </ul>\n      <div class=\"theory-callout\"><strong>संकर प्रयोग:</strong> ज्या वाक्यात दोन प्रयोगांच्या छटा एकत्र आढळतात (विशेषतः 'तू', 'तुम्ही' कर्ता असलेली वाक्ये). उदा. <em>\"तू मला पुस्तक दिले<strong>स</strong>\"</em> → कर्तरी + कर्मणी = <strong>कर्तृ-कर्म संकर</strong>. <em>\"तू मला पाहिले<strong>स</strong>\"</em> → <strong>कर्तृ-भाव संकर</strong>.</div>\n    "
+    },
+    {
+      "id": "mr-7",
+      "title": "७. समास विचार (Compound Words)",
+      "enSubtitle": "Avyayibhava, Tatpurusha, Dvandva & Bahuvrihi",
+      "highYield": true,
+      "body": "\n      <p>शब्दांच्या एकत्रीकरणातून जो नवा जोडशब्द तयार होतो त्यास <strong>सामासिक शब्द</strong> आणि या प्रक्रियेला <strong>समास</strong> म्हणतात. कोणत्या पदास प्राधान्य आहे यावरून ४ मुख्य प्रकार:</p>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>प्रकार</th><th>प्रधान पद</th><th>ओळख व उपप्रकार</th><th>प्रसिद्ध उदाहरणे</th></tr></thead>\n          <tbody>\n            <tr><td><strong>१. अव्ययीभाव</strong></td><td><strong>पहिले पद</strong> प्रधान</td><td>उपसर्ग: आ, यथा, प्रति, गैर, बिन, हर; किंवा द्विरुक्त शब्द (क्रियाविशेषणासारखा उपयोग)</td><td>आजन्म (जन्मापासून), यथाशक्ती (शक्तीप्रमाणे), प्रतिदिन (प्रत्येक दिवशी), गावोगाव (प्रत्येक गावी), गैरहजर</td></tr>\n            <tr><td><strong>२. तत्पुरुष</strong></td><td><strong>दुसरे पद</strong> प्रधान</td><td>विभक्ती तत्पुरुष, कर्मधारय, द्विगू (पहिले पद संख्यावाचक), नञ् (अ, न, ना, गैर नकारात्मक), उपपद, मध्यमपदलोपी</td><td><strong>विभक्ती:</strong> राजपुत्र, क्रीडांगण, चोरभय.<br><strong>कर्मधारय:</strong> नीलकमल, महादेव, मुखचंद्र.<br><strong>द्विगू:</strong> नवरात्र, पंचवटी, त्रैलोक्य, चातुर्मास.<br><strong>मध्यमपदलोपी:</strong> कांदेपोहे, पुरणपोळी, साखरभात.<br><strong>नञ्:</strong> अधर्म, असत्य, नापसंत, अनादर.</td></tr>\n            <tr><td><strong>३. द्वंद्व</strong></td><td><strong>दोन्ही पदे</strong> प्रधान</td><td>इतरेतर (आणि/व), वैकल्पिक (किंवा/अथवा), समाहार (इत्यादी/वगैरे)</td><td><strong>इतरेतर:</strong> आई-बाप, रामलक्ष्मण, विटी-दांडू.<br><strong>वैकल्पिक:</strong> खरे-खोटे, पाप-पुण्य, बरे-वाईट.<br><strong>समाहार:</strong> चहापाणी, भाजीपाला, मीठभाकर, केरकचरा.</td></tr>\n            <tr><td><strong>४. बहुव्रीही</strong></td><td><strong>तिसरे पद</strong> प्रधान (विशेषण!)</td><td>दोन्ही पदे महत्त्वाची नसून त्यावरून तिसऱ्या व्यक्ती/वस्तूचा बोध होतो</td><td>नीलकंठ (महादेव), लंबोदर (गणपती), दशानन (रावण), चक्रपाणी (विष्णू), अजातशत्रू, अनंत, निर्धन</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <div class=\"theory-trap\"><strong>गोंधळ टाळा:</strong> <em>पीतांबर</em> = पिवळे वस्त्र (कर्मधारय तत्पुरुष) पण <em>पीतांबर</em> = पिवळे वस्त्र नेसलेला तो श्रीकृष्ण (बहुव्रीही)! वाक्यातील अर्थावरून समास ठरवावा. तसेच <em>सहामाही, आठवडा, पंचवटी, त्रिभुवन</em> = <strong>द्विगू तत्पुरुष</strong> (पण <em>दशानन</em> = बहुव्रीही कारण रावण हा तिसरा अर्थ प्रमुख).</div>\n    "
+    },
+    {
+      "id": "mr-8",
+      "title": "८. काळ व आख्यातार्थ (Tenses & Moods)",
+      "enSubtitle": "Verb Tenses & Four Semantic Moods in Marathi",
+      "body": "\n      <p>क्रियापदावरून क्रियेचा काळ (वेळ) कळतो. मुख्य तीन काळांचे प्रत्येकी ४ उपप्रकार मिळून एकूण <strong>१२ काळ</strong> होतात:</p>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>उपप्रकार</th><th>वर्तमानकाळ</th><th>भूतकाळ</th><th>भविष्यकाळ</th></tr></thead>\n          <tbody>\n            <tr><td><strong>साधा</strong></td><td>मी अभ्यास <em>करतो</em>.</td><td>मी अभ्यास <em>केला</em>.</td><td>मी अभ्यास <em>करीन</em>.</td></tr>\n            <tr><td><strong>अपूर्ण (चालू)</strong></td><td>मी अभ्यास <em>करत आहे</em>.</td><td>मी अभ्यास <em>करत होतो</em>.</td><td>मी अभ्यास <em>करत असेन</em>.</td></tr>\n            <tr><td><strong>पूर्ण</strong></td><td>मी अभ्यास <em>केला आहे</em>.</td><td>मी अभ्यास <em>केला होता</em>.</td><td>मी अभ्यास <em>केला असेल</em>.</td></tr>\n            <tr><td><strong>रीती (चालू रीती)</strong></td><td>मी अभ्यास <em>करत असतो</em>.</td><td>मी अभ्यास <em>करत असे</em>.</td><td>मी अभ्यास <em>करत जाईन</em>.</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <h4>क्रियापदाचे ४ अर्थ (Moods)</h4>\n      <ul>\n        <li><strong>स्वार्थ:</strong> क्रियापदाच्या रूपावरून केवळ <em>काळाचा</em> बोध होतो. उदा. <em>\"मुले मैदानावर खेळतात.\"</em></li>\n        <li><strong>आज्ञार्थ:</strong> आज्ञा, आशीर्वाद, प्रार्थना, विनंती किंवा उपदेश. उदा. <em>\"देव तुझे भले करो.\"</em>, <em>\"सर्वजण शांत बसा.\"</em></li>\n        <li><strong>विध्यर्थ:</strong> कर्तव्य, योग्यता, शक्यता, इच्छा दर्शवते (प्रत्यय: <strong>वा, वी, वे</strong>). उदा. <em>\"विद्यार्थ्यांनी नियमित अभ्यास <strong>करावा</strong>.\"</em></li>\n        <li><strong>संकेतार्थ:</strong> जर-तर अशी अट / संकेत असतो. उदा. <em>\"पाऊस पडला <strong>तर</strong> पिके चांगली येतील.\"</em></li>\n      </ul>\n    "
+    },
+    {
+      "id": "mr-9",
+      "title": "९. वाक्यप्रकार व वाक्यपृथक्करण",
+      "enSubtitle": "Simple, Compound, Complex Sentences & Transformation",
+      "body": "\n      <h4>अ) रचनेनुसार वाक्यप्रकार</h4>\n      <ul>\n        <li><strong>केवल वाक्य (Simple):</strong> वाक्यात एकच उद्देश (कर्ता) व एकच विधेय (क्रियापद) असते. उदा. <em>\"सूर्योदय होताच पक्षी किलबिल करू लागले.\"</em></li>\n        <li><strong>संयुक्त वाक्य (Compound):</strong> दोन स्वतंत्र केवल वाक्ये <em>प्रधानत्वसूचक उभयान्वयी अव्ययाने</em> (आणि, व, पण, परंतु, किंवा, म्हणून) जोडलेली असतात. उदा. <em>\"मेघ गर्जले <strong>आणि</strong> पाऊस सुरू झाला.\"</em></li>\n        <li><strong>मिश्र वाक्य (Complex):</strong> एक प्रधान वाक्य + एक/अधिक गौण वाक्ये <em>गौणत्वसूचक उभयान्वयी अव्ययाने</em> (की, कारण, जर-तर, जरी-तरी, जो-तो, जेव्हा-तेव्हा) जोडलेली असतात. उदा. <em>\"<strong>जर</strong> तू मेहनत केलीस, <strong>तर</strong> तुला नक्की यश मिळेल.\"</em></li>\n      </ul>\n      <h4>ब) अर्थानुसार वाक्यप्रकार</h4>\n      <ul>\n        <li><strong>विधानार्थी:</strong> केवळ विधान (होकारार्थी किंवा नकारार्थी). उदा. <em>\"माझा भाऊ अभियंता आहे.\"</em></li>\n        <li><strong>प्रश्नार्थी:</strong> प्रश्न विचारलेला असतो. उदा. <em>\"तू गावाला कधी जाणार आहेस?\"</em></li>\n        <li><strong>उद्गारार्थी:</strong> मनातील उत्कट भावना. उदा. <em>\"किती सुंदर निसर्ग आहे हा!\"</em></li>\n        <li><strong>आज्ञार्थी:</strong> आज्ञा/विनंती/सल्ला. उदा. <em>\"दररोज व्यायाम करा.\"</em></li>\n      </ul>\n      <div class=\"theory-callout\"><strong>वाक्यरूपांतरण (Meaning Preserved!):</strong> <em>\"कोणीही स्वतःचे नुकसान करत नाही\"</em> (नकारार्थी) → <em>\"कोण स्वतःचे नुकसान करेल?\"</em> (प्रश्नार्थी, होकारार्थी). मूळ अर्थ न बदलता रचना बदलणे महत्त्वाचे!</div>\n    "
+    },
+    {
+      "id": "mr-10",
+      "title": "१०. अलंकार व शब्दसिद्धी",
+      "enSubtitle": "Figures of Speech & Word Formation / Origins",
+      "highYield": true,
+      "body": "\n      <h4>अ) प्रमुख अलंकार (Figures of Speech)</h4>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>अलंकार</th><th>ओळख / लक्षण</th><th>उदाहरण</th></tr></thead>\n          <tbody>\n            <tr><td><strong>यमक</strong> (शब्दालंकार)</td><td>ठराविक ठिकाणी समान अक्षरांची पुनरावृत्ती</td><td><em>\"सुसंगती सदा घडो, सुजन वाक्य कानी पडो\"</em></td></tr>\n            <tr><td><strong>अनुप्रास</strong></td><td>एखाद्या व्यंजनाची वारंवार पुनरावृत्ती</td><td><em>\"गडद निळे गडद निळे जलद भरुनि आले\"</em></td></tr>\n            <tr><td><strong>श्लेष</strong></td><td>एकाच शब्दाचे दोन वेगळे अर्थ</td><td><em>\"मित्राच्या उदयाने कोणास आनंद होत नाही?\"</em> (मित्र = सखा / सूर्य)</td></tr>\n            <tr><td><strong>उपमा</strong> (अर्थालंकार)</td><td>सम, समान, सारखा, परी, जसा शब्द वापरून तुलना</td><td><em>\"सावळा ग रामचंद्र, जसा <strong>मेघ</strong> श्यामल.\"</em></td></tr>\n            <tr><td><strong>उत्प्रेक्षा</strong></td><td>जणू, जणूकाय, गमे, वाटे, भासे — कल्पना</td><td><em>\"आभाळ <strong>जणू</strong> काळा समुद्रच!\"</em></td></tr>\n            <tr><td><strong>रूपक</strong></td><td>उपमेय व उपमान एकरूप मानणे</td><td><em>\"बाळा, तुझे <strong>मुखचंद्र</strong> पाहून आनंद झाला.\"</em></td></tr>\n            <tr><td><strong>व्यतिरेक</strong></td><td>उपमेयाला उपमानापेक्षा श्रेष्ठ दाखवणे</td><td><em>\"अमृताहुनि गोड नाम तुझे देवा\"</em></td></tr>\n            <tr><td><strong>अतिशयोक्ती</strong></td><td>वास्तवापेक्षा खूप फुगवून वर्णन</td><td><em>\"दमडीचे तेल आणले, सासूबाईंचे न्हाणे झाले\"</em></td></tr>\n            <tr><td><strong>अर्थांतरन्यास</strong></td><td>विशेष उदाहरणाचे सामान्य सिद्धांताने समर्थन</td><td><em>\"कठीण समय येता कोण कामास येतो?\"</em></td></tr>\n          </tbody>\n        </table>\n      </div>\n      <h4>ब) शब्दसिद्धी (शब्दांची उत्पत्ती व घडण)</h4>\n      <ul>\n        <li><strong>तत्सम शब्द (संस्कृतप्रमाणेच):</strong> सूर्य, कवी, पिता, वृक्ष, ग्रंथ, कार्य, विद्या, भगवान, पुष्प.</li>\n        <li><strong>तद्भव शब्द (संस्कृतातून बदलून आलेले):</strong> ग्राम→<strong>गाव</strong>, दुग्ध→<strong>दूध</strong>, हस्त→<strong>हात</strong>, कर्म→<strong>काम</strong>, गृह→<strong>घर</strong>, चक्र→<strong>चाक</strong>.</li>\n        <li><strong>देशी शब्द (मूळ मराठी):</strong> झाड, दगड, घोडा, डोंगर, बाजरी, लाकूड, झोप, डोळा, कंबर, धोंडा.</li>\n        <li><strong>परभाषीय शब्द (नेहमी विचारले जातात!):</strong>\n          <ul>\n            <li><em>पोर्तुगीज:</em> बटाटा, तंबाखू, पगार, पाव, बिस्कीट, चावी, तिजोरी, हापूस.</li>\n            <li><em>फारसी:</em> कारखाना, दरबार, पोशाख, फडणवीस, पेशवा, शाई, रस्ता, हजार, अत्तर.</li>\n            <li><em>अरबी:</em> अर्ज, तारीख, मेहनत, वकील, शाहिद, किमत, तक्रार, जमीन, कायदा.</li>\n            <li><em>कानडी:</em> अण्णा, अक्का, भाकरी, तूप, गाजर, कापूस, पिशवी, गुढी, अडकित्ता.</li>\n            <li><em>तेलुगू:</em> अनारसा, किडुकमिडूक, ताळा, बंडी, विळी.</li>\n            <li><em>गुजराती:</em> दादर, घी, शेठ, दलाल, ढोकळा.</li>\n          </ul>\n        </li>\n      </ul>\n      <p><strong>साधित शब्द:</strong> उपसर्गघटित (प्र-, वि-, अ-, गैर-, बिन- — उदा. <em>प्रगती, गैरसमज</em>), प्रत्ययघटित (-ई, -पण, -त्व, -दार — उदा. <em>दुकानदार, सौंदर्य</em>), अभ्यस्त शब्द (पूर्ण: <em>हळूहळू</em>; अंश: <em>भाजीपाला, शेजारीपाजारी</em>; अनुकरणवाचक: <em>कडकडाट, गडगड</em>).</p>\n    "
+    },
+    {
+      "id": "mr-11",
+      "title": "११. शब्दसंग्रह, म्हणी व वाक्प्रचार",
+      "enSubtitle": "High-Yield Vocabulary, Proverbs & Idioms",
+      "body": "\n      <h4>अ) शब्दसमूहाबद्दल एक शब्द (निवडक MPSC)</h4>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>शब्दसमूह</th><th>एक शब्द</th><th>शब्दसमूह</th><th>एक शब्द</th></tr></thead>\n          <tbody>\n            <tr><td>ज्याला शत्रू नाही असा</td><td><strong>अजातशत्रू</strong></td><td>केलेले उपकार जाणणारा</td><td><strong>कृतज्ञ</strong></td></tr>\n            <tr><td>केलेले उपकार विसरणारा</td><td><strong>कृतघ्न</strong></td><td>कमी खर्च करणारा</td><td><strong>मितव्ययी</strong></td></tr>\n            <tr><td>कधीही नष्ट न होणारे</td><td><strong>अविनाशी / अनश्वर</strong></td><td>सगळीकडे वावरणारे</td><td><strong>सर्वव्यापी</strong></td></tr>\n            <tr><td>मरणानंतर मिळणारे</td><td><strong>मरणोत्तर</strong></td><td>कामात नेहमी चुकारपणा करणारा</td><td><strong>कामनिवृत / ऐतखाऊ</strong></td></tr>\n            <tr><td>पायाखालच्या वाटेवरचा</td><td><strong>पदातिक</strong></td><td>आपलाच फायदा पाहणारा</td><td><strong>आप्पलपोटा</strong></td></tr>\n            <tr><td>डोळ्यांसमोर घडणारे</td><td><strong>प्रत्यक्ष</strong></td><td>जीवाचे रान करणारा</td><td><strong>अथक परिश्रमी</strong></td></tr>\n          </tbody>\n        </table>\n      </div>\n      <h4>ब) महत्त्वाच्या म्हणी व अर्थ</h4>\n      <ul>\n        <li><strong>अती तिथे माती:</strong> कोणत्याही गोष्टीचा अतिरेक वाईट असतो.</li>\n        <li><strong>उथळ पाण्याला खळखळाट फार:</strong> थोड्या ज्ञानाची माणसे जास्त बडबड करतात.</li>\n        <li><strong>घरोघरी मातीच्या चुली:</strong> सर्वत्र सारखीच परिस्थिती / उणीवा असतात.</li>\n        <li><strong>दाम करी काम:</strong> पैशाने कोणतेही काम साध्य होते.</li>\n        <li><strong>नाचता येईना अंगण वाकडे:</strong> स्वतःतील उणीव इतरांवर/साधनांवर ढकलणे.</li>\n        <li><strong>पळसाला पाने तीनच:</strong> कुठेही जा, परिस्थिती तीच असते.</li>\n        <li><strong>बाप दाखव नाहीतर श्राद्ध कर:</strong> एखाद्या गोष्टीचा ठोस पुरावा दे नाहीतर ती मान्य कर.</li>\n        <li><strong>लहान तोंडी मोठा घास:</strong> आपल्या योग्यतेपेक्षा मोठ्या गोष्टींवर भाष्य करणे.</li>\n      </ul>\n      <h4>क) महत्त्वाचे वाक्प्रचार</h4>\n      <ul>\n        <li><strong>आकाश ठेंगणे होणे:</strong> अतिशय आनंद होणे.</li>\n        <li><strong>केसाने गळा कापणे:</strong> विश्वासघात करणे.</li>\n        <li><strong>जिवाचे रान करणे:</strong> खूप कष्ट करणे.</li>\n        <li><strong>तोंडघशी पडणे:</strong> फजिती होणे / अपयश येणे.</li>\n        <li><strong>धूळ चारणे:</strong> संपूर्ण पराभव करणे.</li>\n        <li><strong>नाक मुरडणे:</strong> नापसंती दर्शवणे.</li>\n        <li><strong>वाटाण्याच्या अक्षता लावणे:</strong> स्पष्टपणे नकार देणे.</li>\n        <li><strong>साखर पेरणे:</strong> गोड बोलून भुलवणे.</li>\n      </ul>\n    "
+    },
+    {
+      "id": "mr-12",
+      "title": "१२. मुख्य परीक्षा: निबंध, सारांश लेखन व भाषांतर",
+      "enSubtitle": "Rajyaseva Mains Descriptive Marathi Qualifying Guide",
+      "body": "\n      <p>नवीन वर्णनात्मक राज्यसेवा मुख्य परीक्षेत <strong>मराठी (३०० गुण)</strong> हा <strong>पात्रता (Qualifying)</strong> पेपर असून किमान <strong>२५% (७५ गुण)</strong> मिळवणे अनिवार्य आहे. गट-ब/क मुख्य परीक्षेत मात्र मराठीला <strong>१०० गुण</strong> आहेत.</p>\n      <h4>१. निबंध लेखन (~६०० शब्द)</h4>\n      <ul>\n        <li>रचना: <strong>प्रस्तावना</strong> (विषयाची व्याख्या/संदर्भ) → <strong>मुख्य भाग</strong> (ऐतिहासिक, सामाजिक, आर्थिक, घटनात्मक, राजकीय व महाराष्ट्राच्या संदर्भातील पैलू) → <strong>निष्कर्ष</strong> (सकारात्मक, भविष्याचा वेध).</li>\n        <li>सुवाच्य हस्तलिखित, अशुद्धलेखन टाळणे, म्हणी व सुभाषिते मोजक्या प्रमाणात वापरणे.</li>\n      </ul>\n      <h4>२. सारांश लेखन (Precis Writing)</h4>\n      <ul>\n        <li>दिलेल्या उताऱ्याच्या साधारणपणे <strong>१/३ (एक तृतीयांश)</strong> शब्दांत मूळ आशय स्वतःच्या शब्दांत लिहावा.</li>\n        <li>योग्य, समर्पक <strong>शीर्षक</strong> देण्यास विसरू नका. अलंकारिक उदाहरणे व अनावश्यक तपशील वगळा.</li>\n      </ul>\n      <h4>३. भाषांतर (Translation)</h4>\n      <ul>\n        <li>शब्दशः भाषांतराऐवजी <strong>भावानुवाद</strong> करा, पण मूळ अर्थ बदलू देऊ नका.</li>\n        <li>प्रशासकीय इंग्रजी-मराठी संज्ञा लक्षात ठेवा: <em>Notification = अधिसूचना, Amendment = दुरुस्ती/संशोधन, Gazette = राजपत्र, Affidavit = प्रतिज्ञापत्र, Adjudication = न्यायनिर्णय, Jurisdiction = अधिकारक्षेत्र, Quorum = गणसंख्या.</em></li>\n      </ul>\n      <div class=\"theory-callout\"><strong>रोजचा सराव:</strong> दररोज १५ मिनिटे लोकसत्ता / महाराष्ट्र टाइम्सचा संपादकीय परिच्छेद वाचून त्यातील ५ प्रशासकीय शब्द व २ वाक्ये इंग्रजीत भाषांतरित करा.</div>\n    "
+    }
+  ],
+  "ENGLISH_THEORY": [
+    {
+      "id": "en-1",
+      "title": "1. Parts of Speech & Functional Usage",
+      "enSubtitle": "Core Building Blocks & MPSC Word-Class Traps",
+      "highYield": true,
+      "body": "\n      <p>MPSC Combine &amp; Rajyaseva frequently ask you to identify the <strong>exact part of speech</strong> of an underlined word based on its <em>function in the sentence</em>—not its dictionary label!</p>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>Part of Speech</th><th>Function</th><th>Watch Out — Dual-Role Examples</th></tr></thead>\n          <tbody>\n            <tr><td><strong>Noun</strong></td><td>Names person, place, thing, idea</td><td><em>The <strong>fast</strong> (noun) ended at sunset.</em></td></tr>\n            <tr><td><strong>Pronoun</strong></td><td>Replaces a noun (he, which, who, each)</td><td><em><strong>Each</strong> of the boys brought his book.</em></td></tr>\n            <tr><td><strong>Adjective</strong></td><td>Modifies noun/pronoun</td><td><em>He is a <strong>fast</strong> (adj) runner.</em></td></tr>\n            <tr><td><strong>Verb</strong></td><td>Action or state of being</td><td><em>They <strong>fast</strong> (verb) on Mondays.</em></td></tr>\n            <tr><td><strong>Adverb</strong></td><td>Modifies verb, adjective, or adverb</td><td><em>She ran <strong>fast</strong> (adv).</em> (No \"fastly\"!)</td></tr>\n            <tr><td><strong>Preposition</strong></td><td>Shows relation before a noun/pronoun</td><td><em>He sat <strong>above</strong> (prep) the shelf.</em></td></tr>\n            <tr><td><strong>Conjunction</strong></td><td>Joins words or clauses</td><td><em>Wait <strong>until</strong> (conj) I return.</em></td></tr>\n            <tr><td><strong>Interjection</strong></td><td>Sudden emotion (Alas! Hurrah!)</td><td><em><strong>Alas!</strong> He failed the cut-off.</em></td></tr>\n          </tbody>\n        </table>\n      </div>\n      <h4>Noun Rules Often Tested</h4>\n      <ul>\n        <li>Always singular (uncountable): <em>advice, furniture, luggage, scenery, poetry, information, news, equipment, machinery, politics, physics, mathematics</em>. Say <strong>\"a piece of advice\"</strong>, never \"an advice\" or \"furnitures\".</li>\n        <li>Always plural in form &amp; take plural verb: <em>scissors, spectacles, trousers, thanks, surroundings, congratulations, belongings</em>.</li>\n        <li>Collective nouns (<em>jury, committee, team</em>): singular verb when acting as <strong>one unit</strong>; plural verb when <strong>divided</strong>.</li>\n        <li><em>Who</em> (subject) vs <em>Whom</em> (object); <em>Each other</em> (2) vs <em>One another</em> (3+).</li>\n      </ul>\n    "
+    },
+    {
+      "id": "en-2",
+      "title": "2. Tenses & Sequence of Tenses",
+      "enSubtitle": "All 12 Tenses, Formulas, Signal Words & Exam Traps",
+      "highYield": true,
+      "body": "\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>Aspect</th><th>Present</th><th>Past</th><th>Future</th></tr></thead>\n          <tbody>\n            <tr><td><strong>Simple</strong></td><td>S + V1(s/es)<br><em>always, daily, usually</em></td><td>S + V2<br><em>yesterday, ago, in 1947</em></td><td>S + will/shall + V1<br><em>tomorrow, next week</em></td></tr>\n            <tr><td><strong>Continuous</strong></td><td>S + am/is/are + V-ing<br><em>now, at present</em></td><td>S + was/were + V-ing<br><em>while, when</em></td><td>S + will be + V-ing<br><em>at 5 pm tomorrow</em></td></tr>\n            <tr><td><strong>Perfect</strong></td><td>S + has/have + V3<br><em>just, already, yet, since/for</em></td><td>S + had + V3<br><em>before, after (earlier past)</em></td><td>S + will have + V3<br><em>by next June</em></td></tr>\n            <tr><td><strong>Perfect Cont.</strong></td><td>S + has/have been + V-ing<br><em>since (point) / for (period)</em></td><td>S + had been + V-ing<br><em>for 2 hours before...</em></td><td>S + will have been + V-ing<br><em>by 2028, for 5 years</em></td></tr>\n          </tbody>\n        </table>\n      </div>\n      <h4>4 High-Yield MPSC Tense Rules</h4>\n      <ol>\n        <li><strong>It is high time / It is time + Subject + V2 (Simple Past):</strong> <em>\"It is high time we <strong>started</strong> revising.\"</em> (NOT start!)</li>\n        <li><strong>Two Past Actions:</strong> Earlier action takes <strong>Past Perfect (had + V3)</strong>; later action takes <strong>Simple Past (V2)</strong>. <em>\"The train <strong>had left</strong> before we reached the station.\"</em></li>\n        <li><strong>Since vs For:</strong> <em>Since</em> = point of time (since 2020, since morning); <em>For</em> = duration (for 3 years, for two hours).</li>\n        <li><strong>Stative verbs</strong> (<em>know, love, own, believe, understand, seem, belong</em>) generally do NOT take <em>-ing</em>: say <em>\"I <strong>know</strong> him\"</em>, NOT \"I am knowing him\".</li>\n      </ol>\n      <div class=\"theory-trap\"><strong>Universal Truth Exception:</strong> Even if the reporting verb is in the past tense, universal truths stay in Present Simple: <em>\"The teacher said that the earth <strong>revolves</strong> around the sun.\"</em></div>\n    "
+    },
+    {
+      "id": "en-3",
+      "title": "3. Subject–Verb Agreement (Concord)",
+      "enSubtitle": "Top 10 Rules Repeated Every Year in MPSC",
+      "highYield": true,
+      "body": "\n      <ol>\n        <li><strong>Along with / Together with / As well as / Besides / In addition to:</strong> Verb agrees with the <strong>FIRST subject</strong>. <em>\"The collector, along with his officers, <strong>is</strong> present.\"</em></li>\n        <li><strong>Either...or / Neither...nor / Not only...but also:</strong> Verb agrees with the <strong>NEAREST subject</strong>. <em>\"Neither the captain nor the players <strong>were</strong> happy.\"</em></li>\n        <li><strong>Each / Every / Everyone / Somebody / Nobody / Either of / Neither of:</strong> Always take a <strong>SINGULAR verb</strong>. <em>\"Each of the questions <strong>carries</strong> one mark.\"</em></li>\n        <li><strong>One of the + Plural Noun + Singular Verb:</strong> <em>\"One of the best books <strong>is</strong> missing.\"</em> (Exception: with <em>who/that/which</em>, verb matches the plural noun: <em>\"one of the books that <strong>are</strong>...\"</em>)</li>\n        <li><strong>A number of vs The number of:</strong> <em>\"<strong>A number of</strong> students <strong>are</strong> absent.\"</em> / <em>\"<strong>The number of</strong> applicants <strong>is</strong> rising.\"</em></li>\n        <li><strong>Two nouns = one idea:</strong> <em>\"Bread and butter <strong>is</strong> his staple food.\"</em> / <em>\"Slow and steady <strong>wins</strong> the race.\"</em></li>\n        <li><strong>Units of distance, money, time as a whole:</strong> <em>\"Fifty kilometres <strong>is</strong> a long walk.\"</em> / <em>\"Ten thousand rupees <strong>is</strong> enough.\"</em></li>\n        <li><strong>More than one + Singular Noun + Singular Verb:</strong> <em>\"More than one candidate <strong>has</strong> passed.\"</em></li>\n        <li><strong>Many a + Singular Noun + Singular Verb:</strong> <em>\"Many a soldier <strong>has</strong> sacrificed his life.\"</em></li>\n        <li><strong>Subjunctive 'were' for unreal wishes:</strong> <em>\"I wish I <strong>were</strong> a bird.\"</em> / <em>\"He talks as if he <strong>were</strong> the boss.\"</em></li>\n      </ol>\n    "
+    },
+    {
+      "id": "en-4",
+      "title": "4. Active & Passive Voice",
+      "enSubtitle": "Transformation Formulas Across Tenses & Modals",
+      "highYield": true,
+      "body": "\n      <p>Core Rule: <strong>Object becomes Subject + suitable 'be' form + Past Participle (V3) + by + Agent</strong>. Only <em>transitive verbs</em> (verbs with objects) can be changed to passive.</p>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>Tense / Structure</th><th>Active</th><th>Passive</th></tr></thead>\n          <tbody>\n            <tr><td>Simple Present</td><td>writes</td><td><strong>am/is/are + written</strong></td></tr>\n            <tr><td>Present Continuous</td><td>is writing</td><td><strong>is/are + being + written</strong></td></tr>\n            <tr><td>Present Perfect</td><td>has written</td><td><strong>has/have + been + written</strong></td></tr>\n            <tr><td>Simple Past</td><td>wrote</td><td><strong>was/were + written</strong></td></tr>\n            <tr><td>Past Continuous</td><td>was writing</td><td><strong>was/were + being + written</strong></td></tr>\n            <tr><td>Past Perfect</td><td>had written</td><td><strong>had + been + written</strong></td></tr>\n            <tr><td>Simple Future</td><td>will write</td><td><strong>will + be + written</strong></td></tr>\n            <tr><td>Modals (can/must/should)</td><td>must obey</td><td><strong>must + be + obeyed</strong></td></tr>\n            <tr><td>Imperative (Command)</td><td>Open the door.</td><td><strong>Let the door be opened.</strong></td></tr>\n            <tr><td>Request</td><td>Please help me.</td><td><strong>You are requested to help me.</strong></td></tr>\n            <tr><td>Who...?</td><td>Who wrote this?</td><td><strong>By whom was this written?</strong></td></tr>\n          </tbody>\n        </table>\n      </div>\n      <div class=\"theory-trap\"><strong>Non-'by' Prepositions in Passive:</strong> <em>known <strong>to</strong></em>, <em>surprised/amazed <strong>at</strong></em>, <em>pleased/satisfied/filled <strong>with</strong></em>, <em>interested/contained <strong>in</strong></em>. Example: <em>\"I know him\" → \"He is known <strong>to</strong> me.\"</em> (NOT by me!)</div>\n    "
+    },
+    {
+      "id": "en-5",
+      "title": "5. Direct & Indirect Speech (Narration)",
+      "enSubtitle": "Tense, Pronoun & Time/Place Backshift Rules",
+      "highYield": true,
+      "body": "\n      <p>When the reporting verb is in the <strong>past tense</strong> (<em>said, told, asked</em>), apply the backshift rules:</p>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>Direct Speech</th><th>Indirect Speech</th><th>Time / Place Shifts</th></tr></thead>\n          <tbody>\n            <tr><td>Simple Present (write)</td><td>Simple Past (wrote)</td><td>now → <strong>then</strong>, today → <strong>that day</strong></td></tr>\n            <tr><td>Present Cont. (is writing)</td><td>Past Cont. (was writing)</td><td>yesterday → <strong>the previous day</strong></td></tr>\n            <tr><td>Present Perfect (has written)</td><td>Past Perfect (had written)</td><td>tomorrow → <strong>the next day</strong></td></tr>\n            <tr><td>Simple Past (wrote)</td><td>Past Perfect (had written)</td><td>this → <strong>that</strong>, these → <strong>those</strong></td></tr>\n            <tr><td>will / can / may / shall</td><td>would / could / might / should</td><td>here → <strong>there</strong>, ago → <strong>before</strong></td></tr>\n          </tbody>\n        </table>\n      </div>\n      <ul>\n        <li><strong>Statements:</strong> <em>said to</em> → <strong>told</strong> (no 'to' after told!). Use connector <strong>that</strong>.</li>\n        <li><strong>Yes/No Questions:</strong> Use <strong>if / whether</strong> + assertive word order (Subject before verb). <em>\"He asked if I <strong>was</strong> ready.\"</em> (NOT was I!)</li>\n        <li><strong>Wh- Questions:</strong> Keep the wh-word, NO 'that', assertive order. <em>\"She asked where I <strong>lived</strong>.\"</em></li>\n        <li><strong>Commands/Requests:</strong> Use <em>ordered/requested/advised</em> + <strong>to + V1</strong> (negative: <strong>not to + V1</strong>).</li>\n        <li><strong>Exclamatory:</strong> <em>exclaimed with joy/sorrow/wonder</em> + <em>that</em> + statement.</li>\n        <li><strong>Pronoun shift (SON rule):</strong> <strong>S</strong>ubject (1st person), <strong>O</strong>bject (2nd person), <strong>N</strong>o change (3rd person).</li>\n      </ul>\n    "
+    },
+    {
+      "id": "en-6",
+      "title": "6. Articles & Determiners",
+      "enSubtitle": "a, an, the, Zero Article & Quantifiers",
+      "body": "\n      <ul>\n        <li><strong>a vs an (Sound, NOT letter!):</strong> <em><strong>an</strong> hour, <strong>an</strong> honest man, <strong>an</strong> M.A., <strong>an</strong> FIR</em> (vowel sound). <em><strong>a</strong> university, <strong>a</strong> European, <strong>a</strong> one-rupee note, <strong>a</strong> union</em> (consonant /y/ or /w/ sound).</li>\n        <li><strong>Use 'the' before:</strong> Superlatives (<em>the tallest</em>), ordinals (<em>the first</em>), unique objects (<em>the sun</em>), rivers/ranges/oceans (<em>the Godavari, the Sahyadris, the Indian Ocean</em>), holy books/newspapers (<em>the Constitution, the Hindu</em>), singular adjectives representing a whole class (<em>the rich, the poor</em>), comparative parallel structure (<em>\"<strong>The</strong> higher you climb, <strong>the</strong> colder it gets\"</em>).</li>\n        <li><strong>Zero Article (Omit 'the'):</strong> Languages (<em>Marathi, English</em>), meals (<em>breakfast, dinner</em>), abstract nouns in general (<em>\"Honesty is the best policy\"</em>), primary purpose places (<em>go to school/hospital/prison</em>).</li>\n        <li><strong>Quantifiers:</strong>\n          <ul>\n            <li><em>Few</em> (hardly any, negative) / <em>A few</em> (some, positive) / <em>The few</em> (not many, all of them) — <strong>Countable</strong>.</li>\n            <li><em>Little</em> / <em>A little</em> / <em>The little</em> — <strong>Uncountable</strong>.</li>\n          </ul>\n        </li>\n      </ul>\n    "
+    },
+    {
+      "id": "en-7",
+      "title": "7. Prepositions & Fixed Usage",
+      "enSubtitle": "High-Frequency MPSC Preposition Combinations",
+      "highYield": true,
+      "body": "\n      <h4>Time &amp; Place Basics</h4>\n      <ul>\n        <li><strong>at:</strong> exact time / small point (at 5 pm, at night, at the door, at Pune station).</li>\n        <li><strong>on:</strong> days / dates / surfaces (on Monday, on 1st May, on the table).</li>\n        <li><strong>in:</strong> months / years / enclosed spaces (in July, in 2026, in Maharashtra).</li>\n        <li><strong>Between</strong> (2) vs <strong>Among</strong> (3+); <strong>Beside</strong> (next to) vs <strong>Besides</strong> (in addition to); <strong>In</strong> (state) vs <strong>Into</strong> (motion inward); <strong>On</strong> vs <strong>Upon</strong> (motion).</li>\n      </ul>\n      <h4>Must-Memorize Fixed Prepositions (Frequent MCQs)</h4>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>Word</th><th>Correct Preposition</th><th>Word</th><th>Correct Preposition</th></tr></thead>\n          <tbody>\n            <tr><td>abide</td><td><strong>by</strong> (rules)</td><td>accuse</td><td><strong>of</strong> (a crime)</td></tr>\n            <tr><td>addicted</td><td><strong>to</strong></td><td>afraid / fond / proud</td><td><strong>of</strong></td></tr>\n            <tr><td>angry</td><td><strong>with</strong> (person) / <strong>at</strong> (thing)</td><td>avail (oneself)</td><td><strong>of</strong></td></tr>\n            <tr><td>comply</td><td><strong>with</strong></td><td>congratulate</td><td><strong>on</strong></td></tr>\n            <tr><td>consist</td><td><strong>of</strong> (comprise) / <strong>in</strong> (lie in)</td><td>cope</td><td><strong>with</strong> (NOT up with)</td></tr>\n            <tr><td>die</td><td><strong>of</strong> (disease) / <strong>from</strong> (wound)</td><td>differ</td><td><strong>from</strong> (thing) / <strong>with</strong> (person)</td></tr>\n            <tr><td>good / bad</td><td><strong>at</strong> (a subject)</td><td>inferior / senior / prefer</td><td><strong>to</strong> (NOT than!)</td></tr>\n            <tr><td>insist / depend</td><td><strong>on</strong></td><td>prevent / abstain / refrain</td><td><strong>from</strong> (+ V-ing)</td></tr>\n            <tr><td>look forward</td><td><strong>to</strong> (+ V-ing!)</td><td>marry (active)</td><td><strong>no prep</strong> (passive: <strong>to</strong>)</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <div class=\"theory-trap\"><strong>No Preposition Verbs (Active):</strong> Do NOT add prepositions after <em>discuss (about), describe (about), order (for), enter (into a room), resemble (with), comprise (of), await (for)</em>.</div>\n    "
+    },
+    {
+      "id": "en-8",
+      "title": "8. Conditionals, Clauses & Modals",
+      "enSubtitle": "Zero to Third Conditionals & Relative Clauses",
+      "body": "\n      <h4>The 4 Conditional Types</h4>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>Type</th><th>If-Clause</th><th>Main Clause</th><th>Example</th></tr></thead>\n          <tbody>\n            <tr><td><strong>Zero</strong> (Fact)</td><td>Simple Present</td><td>Simple Present</td><td>If you heat ice, it <strong>melts</strong>.</td></tr>\n            <tr><td><strong>First</strong> (Real future)</td><td>Simple Present</td><td>will / can / may + V1</td><td>If she studies, she <strong>will pass</strong>.</td></tr>\n            <tr><td><strong>Second</strong> (Unreal present)</td><td>Simple Past (were/V2)</td><td>would / could + V1</td><td>If I <strong>were</strong> you, I <strong>would accept</strong> it.</td></tr>\n            <tr><td><strong>Third</strong> (Unreal past)</td><td>Past Perfect (had + V3)</td><td>would have + V3</td><td>If he <strong>had worked</strong> hard, he <strong>would have won</strong>.</td></tr>\n          </tbody>\n        </table>\n      </div>\n      <p><em>Inversion form of Type 3:</em> <strong>\"Had he worked hard, he would have won.\"</strong> (Very common MPSC pattern!)</p>\n      <h4>Clauses at a Glance</h4>\n      <ul>\n        <li><strong>Noun Clause:</strong> Acts as subject/object (answers <em>what?</em>). <em>\"I know <strong>that he is honest</strong>.\"</em></li>\n        <li><strong>Adjective (Relative) Clause:</strong> Modifies a noun (uses <em>who, which, that, whose, where</em>). <em>\"The boy <strong>who topped the exam</strong> is my cousin.\"</em></li>\n        <li><strong>Adverb Clause:</strong> Modifies verb (time, reason, condition, contrast). <em>\"Although it rained, the match continued.\"</em></li>\n      </ul>\n      <h4>Key Modals</h4>\n      <p><em>Must</em> (strong obligation) • <em>Should/Ought to</em> (moral duty/advice) • <em>Used to</em> (past habit) • <em>Need not</em> (absence of necessity) • <em>May</em> (permission/possibility) vs <em>Might</em> (weaker possibility).</p>\n    "
+    },
+    {
+      "id": "en-9",
+      "title": "9. Degrees & Transformation of Sentences",
+      "enSubtitle": "Positive/Comparative/Superlative, No Sooner, Too...To",
+      "highYield": true,
+      "body": "\n      <h4>Degrees of Comparison Interchange</h4>\n      <ul>\n        <li><strong>Positive:</strong> <em>No other city in Maharashtra is as large as Mumbai.</em></li>\n        <li><strong>Comparative:</strong> <em>Mumbai is larger than any other city in Maharashtra.</em> (Note: <strong>any other</strong> is essential!)</li>\n        <li><strong>Superlative:</strong> <em>Mumbai is the largest city in Maharashtra.</em></li>\n        <li><em>One of the + superlative ↔ Most other (comparative) ↔ Very few (positive).</em></li>\n      </ul>\n      <div class=\"theory-trap\"><strong>Never use double comparatives/superlatives:</strong> NOT \"more better\", NOT \"most tallest\". Use <em>senior/junior/superior/inferior/prior/prefer</em> with <strong>to</strong> (never 'than').</div>\n      <h4>Signature MPSC Sentence Transformations</h4>\n      <ul>\n        <li><strong>As soon as ↔ No sooner...than ↔ Hardly/Scarcely...when:</strong>\n          <br><em>As soon as he arrived, the bell rang.</em>\n          <br>→ <em><strong>No sooner</strong> had he arrived <strong>than</strong> the bell rang.</em> (Always <strong>than</strong>, NOT then/when! Use inversion: had/did + S.)\n          <br>→ <em><strong>Hardly</strong> had he arrived <strong>when</strong> the bell rang.</em> (Always <strong>when</strong>!)</li>\n        <li><strong>Too...to ↔ So...that...cannot/could not:</strong>\n          <br><em>He is too weak to walk.</em> → <em>He is <strong>so</strong> weak <strong>that he cannot</strong> walk.</em></li>\n        <li><strong>Unless ↔ If...not:</strong> <em>Unless you hurry, you will miss the train.</em> → <em>If you do not hurry...</em> (Never put \"not\" inside an unless clause!)</li>\n        <li><strong>Though/Although ↔ In spite of / Despite:</strong> Say <em>\"<strong>Despite</strong> the rain\"</em> (NEVER \"despite of\"!).</li>\n      </ul>\n    "
+    },
+    {
+      "id": "en-10",
+      "title": "10. Question Tags, Spotting Errors & Punctuation",
+      "enSubtitle": "Quick Scoring Rules for Combine & Mains",
+      "body": "\n      <h4>Question Tag Rules</h4>\n      <p>Positive statement → <strong>negative tag</strong>; Negative statement → <strong>positive tag</strong>. Always use a <strong>pronoun</strong> in the tag.</p>\n      <ul>\n        <li><em>I am right, <strong>aren't I?</strong></em> (Classic MPSC trap! NOT amn't I.)</li>\n        <li><em>I am not late, <strong>am I?</strong></em></li>\n        <li><em>Let's go home, <strong>shall we?</strong></em></li>\n        <li><em>Open the window, <strong>will you?</strong></em> (Imperative)</li>\n        <li><em>Nothing is impossible, <strong>is it?</strong></em> (<em>Nothing, nobody, seldom, hardly, rarely, scarcely, barely, little, few</em> are negative words → positive tag!)</li>\n        <li><em>Everyone came on time, <strong>didn't they?</strong></em> (<em>Everyone/someone/nobody</em> take plural <strong>they</strong> in tags!)</li>\n      </ul>\n      <h4>Frequent Error-Spotting Checklist</h4>\n      <ul>\n        <li><strong>Lest...should:</strong> <em>\"Walk carefully lest you <strong>should</strong> fall.\"</em> (No 'not' after lest!)</li>\n        <li><strong>Both...and</strong> (not as well as); <strong>Not only...but also</strong> (parallel grammar structure!).</li>\n        <li><strong>Return back / Repeat again / Cousin brother:</strong> Redundant! Just say <em>return, repeat, cousin</em>.</li>\n        <li><strong>One's duty:</strong> Pronoun with <em>One</em> is <strong>one's</strong>, NOT his/her: <em>\"One must do <strong>one's</strong> duty.\"</em></li>\n      </ul>\n    "
+    },
+    {
+      "id": "en-11",
+      "title": "11. Vocabulary, Idioms & One-Word Substitutes",
+      "enSubtitle": "High-Yield MPSC Word List & Roots",
+      "body": "\n      <h4>One-Word Substitutes (Frequently Asked)</h4>\n      <div class=\"table-scroll\">\n        <table>\n          <thead><tr><th>Meaning</th><th>Term</th><th>Meaning</th><th>Term</th></tr></thead>\n          <tbody>\n            <tr><td>One who loves mankind</td><td><strong>Philanthropist</strong></td><td>One who hates mankind</td><td><strong>Misanthrope</strong></td></tr>\n            <tr><td>One who can read &amp; write both hands</td><td><strong>Ambidextrous</strong></td><td>Government by the wealthy</td><td><strong>Plutocracy</strong></td></tr>\n            <tr><td>One who looks on the bright side</td><td><strong>Optimist</strong></td><td>Lasting for a very short time</td><td><strong>Ephemeral</strong></td></tr>\n            <tr><td>Speaking without preparation</td><td><strong>Extempore</strong></td><td>A remedy for all diseases</td><td><strong>Panacea</strong></td></tr>\n            <tr><td>Incapable of making mistakes</td><td><strong>Infallible</strong></td><td>One who believes in fate</td><td><strong>Fatalist</strong></td></tr>\n            <tr><td>Murder of one's brother</td><td><strong>Fratricide</strong></td><td>Study of inscriptions</td><td><strong>Epigraphy</strong></td></tr>\n          </tbody>\n        </table>\n      </div>\n      <h4>Idioms &amp; Phrases (MPSC Classics)</h4>\n      <ul>\n        <li><strong>At the eleventh hour:</strong> at the very last moment.</li>\n        <li><strong>A blessing in disguise:</strong> something good that initially seemed bad.</li>\n        <li><strong>Beat around the bush:</strong> avoid the main point.</li>\n        <li><strong>Break the ice:</strong> overcome initial awkwardness/silence.</li>\n        <li><strong>Burn the midnight oil:</strong> work or study late into the night.</li>\n        <li><strong>Call a spade a spade:</strong> speak plainly and bluntly.</li>\n        <li><strong>Cry over spilt milk:</strong> regret something past that cannot be fixed.</li>\n        <li><strong>Once in a blue moon:</strong> very rarely.</li>\n        <li><strong>To smell a rat:</strong> suspect trickery or wrongdoing.</li>\n        <li><strong>Turn a deaf ear:</strong> refuse to listen.</li>\n      </ul>\n      <h4>Useful Greek/Latin Roots</h4>\n      <p><em>Omni-</em> (all: omniscient, omnipresent) • <em>Bene-/Mal-</em> (good/bad) • <em>Chrono-</em> (time) • <em>Poly-/Mono-</em> (many/one) • <em>-cide</em> (killing: homicide, regicide) • <em>-phobia</em> (fear: claustrophobia, xenophobia) • <em>-logy</em> (study).</p>\n    "
+    },
+    {
+      "id": "en-12",
+      "title": "12. Cloze Test, Comprehension & Mains Precis",
+      "enSubtitle": "Strategy for Combine Paper 1 & Rajyaseva Qualifying Paper",
+      "body": "\n      <h4>1. Reading Comprehension (CSAT &amp; Combine)</h4>\n      <ul>\n        <li>Read the <strong>questions first</strong> for factual passages; skim topic sentences (first &amp; last line of each paragraph) to grasp the author's tone.</li>\n        <li>Eliminate extreme options containing <em>always, never, only, completely</em> unless explicitly stated in the passage.</li>\n        <li>Never import outside GS knowledge into CSAT comprehension—stick strictly to what the passage supports.</li>\n      </ul>\n      <h4>2. Cloze Test Strategy</h4>\n      <ul>\n        <li>Read the entire paragraph first to identify the <strong>tense</strong> and <strong>tone</strong> (positive/negative/neutral).</li>\n        <li>Check grammar fit right around the blank: preposition, article (a/an), V1 vs V3 vs V-ing, singular vs plural.</li>\n      </ul>\n      <h4>3. Rajyaseva Mains English Paper (300 Marks • 25% Qualifying)</h4>\n      <ul>\n        <li><strong>Precis Writing:</strong> Aim strictly for ~1/3 word count, use third-person indirect style, add a crisp title, and avoid copying sentences verbatim.</li>\n        <li><strong>Essay (~600 words):</strong> Stick to a clear thesis, 4–5 balanced paragraphs (social, economic, governance, Maharashtra examples), and crisp, error-free sentences over overly flashy vocabulary.</li>\n        <li><strong>Translation:</strong> Preserve meaning and tone naturally in English/Marathi; check tense consistency and official administrative terminology.</li>\n      </ul>\n    "
+    }
+  ],
+  "MCQ_BANK": [
+    {
+      "id": "H01",
+      "subject": "History",
+      "topic": "Maharashtra Reformers",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Who founded the 'Satyashodhak Samaj' in Pune on 24 September 1873?",
+      "q_mr": "२४ सप्टेंबर १८७३ रोजी पुण्यात 'सत्यशोधक समाजाची' स्थापना कोणी केली?",
+      "opts_en": [
+        "Mahatma Jyotirao Phule",
+        "Rajarshi Shahu Maharaj",
+        "Gopal Ganesh Agarkar",
+        "Dr. B. R. Ambedkar"
+      ],
+      "opts_mr": [
+        "महात्मा जोतीराव फुले",
+        "राजर्षी शाहू महाराज",
+        "गोपाळ गणेश आगरकर",
+        "डॉ. बी. आर. आंबेडकर"
+      ],
+      "ans": 0,
+      "exp_en": "Mahatma Jyotirao Phule founded Satyashodhak Samaj in Pune (1873) to oppose caste hierarchy and promote equality and education for marginalised communities.",
+      "exp_mr": "महात्मा जोतीराव फुले यांनी २४ सप्टेंबर १८७३ रोजी पुण्यात सत्यशोधक समाजाची स्थापना केली."
+    },
+    {
+      "id": "H02",
+      "subject": "History",
+      "topic": "Social Reformers",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "In which year did Rajarshi Shahu Maharaj issue the historic reservation notification providing 50% reservation for backward classes in Kolhapur State?",
+      "q_mr": "राजर्षी शाहू महाराजांनी कोल्हापूर संस्थानात मागासवर्गीयांसाठी ५०% आरक्षणाचा ऐतिहासिक आदेश कोणत्या वर्षी काढला?",
+      "opts_en": [
+        "1894",
+        "1902",
+        "1911",
+        "1919"
+      ],
+      "opts_mr": [
+        "१८९४",
+        "१९०२",
+        "१९११",
+        "१९१९"
+      ],
+      "ans": 1,
+      "exp_en": "On 26 July 1902, Chhatrapati Shahu Maharaj issued the landmark order reserving 50% of posts in Kolhapur State administration for backward classes.",
+      "exp_mr": "२६ जुलै १९०२ रोजी राजर्षी शाहू महाराजांनी कोल्हापूर संस्थानातील शासकीय नोकऱ्यांत मागासवर्गीयांसाठी ५०% आरक्षण जाहीर केले."
+    },
+    {
+      "id": "H03",
+      "subject": "History",
+      "topic": "Maharashtra Reformers",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Which newspaper was started by Dr. B. R. Ambedkar in 1920 with the help of Rajarshi Shahu Maharaj?",
+      "q_mr": "१९२० मध्ये राजर्षी शाहू महाराजांच्या मदतीने डॉ. बी. आर. आंबेडकरांनी कोणते वृत्तपत्र सुरू केले?",
+      "opts_en": [
+        "Bahishkrit Bharat",
+        "Mooknayak",
+        "Janata",
+        "Prabuddha Bharat"
+      ],
+      "opts_mr": [
+        "बहिष्कृत भारत",
+        "मूकनायक",
+        "जनता",
+        "प्रबुद्ध भारत"
+      ],
+      "ans": 1,
+      "exp_en": "Mooknayak ('Leader of the Voiceless') was launched on 31 January 1920; Shahu Maharaj donated ₹2,500 to help start it.",
+      "exp_mr": "३१ जानेवारी १९२० रोजी 'मूकनायक' पाक्षिक सुरू झाले. यासाठी शाहू महाराजांनी रु. २,५०० ची मदत दिली."
+    },
+    {
+      "id": "H04",
+      "subject": "History",
+      "topic": "Women's Education",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Who established India's first women's university (SNDT Women's University) in Pune in 1916?",
+      "q_mr": "१९१६ मध्ये पुण्यात भारतातील पहिले महिला विद्यापीठ (SNDT) कोणी स्थापन केले?",
+      "opts_en": [
+        "Pandita Ramabai",
+        "Maharshi Dhondo Keshav Karve",
+        "Savitribai Phule",
+        "Ramabai Ranade"
+      ],
+      "opts_mr": [
+        "पंडिता रमाबाई",
+        "महर्षी धोंडो केशव कर्वे",
+        "सावित्रीबाई फुले",
+        "रमाबाई रानडे"
+      ],
+      "ans": 1,
+      "exp_en": "Maharshi Dhondo Keshav Karve founded the Indian Women's University in 1916 (later named SNDT after Sir Vithaldas Thackersey's donation).",
+      "exp_mr": "महर्षी धोंडो केशव कर्वे यांनी १९१६ मध्ये पुण्यात भारतातील पहिले महिला विद्यापीठ स्थापन केले."
+    },
+    {
+      "id": "H05",
+      "subject": "History",
+      "topic": "Maratha History",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "In which year and at which fort was the coronation (Rajyabhishek) of Chhatrapati Shivaji Maharaj performed?",
+      "q_mr": "छत्रपती शिवाजी महाराजांचा राज्याभिषेक कोणत्या वर्षी व कोणत्या किल्ल्यावर झाला?",
+      "opts_en": [
+        "1670, Pratapgad",
+        "1674, Raigad",
+        "1676, Panhala",
+        "1680, Sinhagad"
+      ],
+      "opts_mr": [
+        "१६७०, प्रतापगड",
+        "१६७४, रायगड",
+        "१६७६, पन्हाळा",
+        "१६८०, सिंहगड"
+      ],
+      "ans": 1,
+      "exp_en": "Chhatrapati Shivaji Maharaj was crowned on 6 June 1674 at Raigad Fort by Gaga Bhatt.",
+      "exp_mr": "६ जून १६७४ रोजी रायगड किल्ल्यावर गागाभट्ट यांच्या हस्ते शिवाजी महाराजांचा राज्याभिषेक झाला."
+    },
+    {
+      "id": "H06",
+      "subject": "History",
+      "topic": "Modern India",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Who presided over the first session of the Indian National Congress held in Bombay in December 1885?",
+      "q_mr": "डिसेंबर १८८५ मध्ये मुंबई येथे झालेल्या भारतीय राष्ट्रीय काँग्रेसच्या पहिल्या अधिवेशनाचे अध्यक्ष कोण होते?",
+      "opts_en": [
+        "Dadabhai Naoroji",
+        "Womesh Chunder Bonnerjee",
+        "A. O. Hume",
+        "Surendranath Banerjee"
+      ],
+      "opts_mr": [
+        "दादाभाई नौरोजी",
+        "व्योमेशचंद्र बॅनर्जी",
+        "ए. ओ. ह्यूम",
+        "सुरेंद्रनाथ बॅनर्जी"
+      ],
+      "ans": 1,
+      "exp_en": "W. C. Bonnerjee presided over the first INC session at Gokuldas Tejpal Sanskrit College, Bombay (72 delegates).",
+      "exp_mr": "व्योमेशचंद्र बॅनर्जी हे मुंबईतील पहिल्या काँग्रेस अधिवेशनाचे (७२ प्रतिनिधी) अध्यक्ष होते."
+    },
+    {
+      "id": "H07",
+      "subject": "History",
+      "topic": "Modern India",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "The famous 'Prati Sarkar' (Parallel Government) during the 1942 Quit India Movement in Maharashtra operated mainly in which district?",
+      "q_mr": "१९४२ च्या 'भारत छोडो' आंदोलनादरम्यान महाराष्ट्रातील प्रसिद्ध 'प्रतिसरकार' कोणत्या जिल्ह्यात कार्यरत होते?",
+      "opts_en": [
+        "Wardha",
+        "Satara",
+        "Nashik",
+        "Ratnagiri"
+      ],
+      "opts_mr": [
+        "वर्धा",
+        "सातारा",
+        "नाशिक",
+        "रत्नागिरी"
+      ],
+      "ans": 1,
+      "exp_en": "Led by Krantisinh Nana Patil, the Satara Prati Sarkar (1943–46) ran parallel courts (Nyayadan Mandal) and administration.",
+      "exp_mr": "क्रांतीसिंह नाना पाटील यांच्या नेतृत्वाखाली सातारा जिल्ह्यात 'प्रतिसरकार' (पत्री सरकार) कार्यरत होते."
+    },
+    {
+      "id": "H08",
+      "subject": "History",
+      "topic": "Ancient India",
+      "diff": "Moderate",
+      "exam": "Rajyaseva",
+      "q_en": "Which Harappan site is famous for its dockyard and tidal basin?",
+      "q_mr": "कोणते हडप्पाकालीन स्थळ त्याच्या गोदीसाठी (डॉकयार्ड) प्रसिद्ध आहे?",
+      "opts_en": [
+        "Kalibangan",
+        "Lothal",
+        "Dholavira",
+        "Banawali"
+      ],
+      "opts_mr": [
+        "कालीबंगन",
+        "लोथल",
+        "धोलावीरा",
+        "बनावली"
+      ],
+      "ans": 1,
+      "exp_en": "Lothal (Gujarat, on the Bhogava river) had a brick-built dockyard indicating maritime trade of the Indus Valley Civilization.",
+      "exp_mr": "गुजरातमधील लोथल (भोगवा नदीकाठी) येथे सिंधू संस्कृतीतील प्रसिद्ध गोदी आढळते."
+    },
+    {
+      "id": "H09",
+      "subject": "History",
+      "topic": "Ancient India",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Where did Gautam Buddha deliver his first sermon (Dharmachakra Pravartana)?",
+      "q_mr": "गौतम बुद्धांनी आपला पहिला उपदेश (धम्मचक्र प्रवर्तन) कोठे केला?",
+      "opts_en": [
+        "Lumbini",
+        "Bodh Gaya",
+        "Sarnath",
+        "Kushinagar"
+      ],
+      "opts_mr": [
+        "लुंबिनी",
+        "बोधगया",
+        "सारनाथ",
+        "कुशीनगर"
+      ],
+      "ans": 2,
+      "exp_en": "Buddha delivered his first sermon to five disciples at Sarnath (Deer Park / Isipatana) near Varanasi.",
+      "exp_mr": "वाराणसीजवळील सारनाथ (मृगदाव) येथे बुद्धांनी आपला पहिला उपदेश केला."
+    },
+    {
+      "id": "H10",
+      "subject": "History",
+      "topic": "Maharashtra Reformers",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Who edited the newspaper 'Sudharak' (1888) after resigning from 'Kesari'?",
+      "q_mr": "'केसरी' चा राजीनामा दिल्यानंतर १८८८ मध्ये 'सुधारक' वृत्तपत्र कोणी सुरू केले?",
+      "opts_en": [
+        "Bal Gangadhar Tilak",
+        "Gopal Ganesh Agarkar",
+        "Vishnushastri Chiplunkar",
+        "Mahadev Govind Ranade"
+      ],
+      "opts_mr": [
+        "बाळ गंगाधर टिळक",
+        "गोपाळ गणेश आगरकर",
+        "विष्णुशास्त्री चिपळूणकर",
+        "महादेव गोविंद रानडे"
+      ],
+      "ans": 1,
+      "exp_en": "G. G. Agarkar started 'Sudharak' in 1888 to champion social reforms before political independence, differing from Tilak's view.",
+      "exp_mr": "सामाजिक सुधारणांना प्राधान्य देण्याच्या मतभेदातून आगरकरांनी १८८८ मध्ये 'सुधारक' वृत्तपत्र सुरू केले."
+    },
+    {
+      "id": "H11",
+      "subject": "History",
+      "topic": "1857 Revolt",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Who led the 1857 revolt in the Satara region by attempting to restore the deposed Chhatrapati?",
+      "q_mr": "१८५७ च्या उठावात सातारा भागातून इंग्रजांविरुद्ध नेतृत्व कोणी केले?",
+      "opts_en": [
+        "Rango Bapuji Gupte",
+        "Tatya Tope",
+        "Umaji Naik",
+        "Vasudev Balwant Phadke"
+      ],
+      "opts_mr": [
+        "रंगो बापूजी गुप्ते",
+        "तात्या टोपे",
+        "उमाजी नाईक",
+        "वासुदेव बळवंत फडके"
+      ],
+      "ans": 0,
+      "exp_en": "Rango Bapuji Gupte fought tirelessly in London and later organised rebellion around Satara during 1857.",
+      "exp_mr": "रंगो बापूजी गुप्ते यांनी सातारा संस्थानच्या वतीने लंडनमध्ये लढा दिला आणि १८५७ मध्ये उठावाचे संघटन केले."
+    },
+    {
+      "id": "H12",
+      "subject": "History",
+      "topic": "Medieval India",
+      "diff": "Moderate",
+      "exam": "Rajyaseva",
+      "q_en": "The famous 'Ashtapradhan Mandal' of Chhatrapati Shivaji Maharaj included 'Amatya'. What was the Amatya's primary duty?",
+      "q_mr": "छत्रपती शिवाजी महाराजांच्या अष्टप्रधान मंडळात 'अमात्य' यांचे मुख्य कार्य काय होते?",
+      "opts_en": [
+        "Foreign Affairs",
+        "Finance & Revenue Accounts",
+        "Commander-in-Chief",
+        "Religious Affairs"
+      ],
+      "opts_mr": [
+        "परराष्ट्र व्यवहार",
+        "अर्थ व जमाखर्च",
+        "सरसेनापती",
+        "धार्मिक व्यवहार"
+      ],
+      "ans": 1,
+      "exp_en": "Amatya (Mazumdar) oversaw state finance and revenue accounts. Sumant/Dabir handled foreign affairs, Senapati military, Panditrao religion.",
+      "exp_mr": "अमात्य (मुजुमदार) हे राज्याचा अर्थ व जमाखर्च पाहत असत. सुमंत = परराष्ट्र व्यवहार, पंडितराव = धार्मिक व्यवहार."
+    },
+    {
+      "id": "H13",
+      "subject": "History",
+      "topic": "Samyukta Maharashtra",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "On which date was the state of Maharashtra formally formed?",
+      "q_mr": "महाराष्ट्र राज्याची औपचारिक स्थापना कोणत्या दिवशी झाली?",
+      "opts_en": [
+        "15 August 1956",
+        "1 May 1960",
+        "26 January 1960",
+        "1 November 1956"
+      ],
+      "opts_mr": [
+        "१५ ऑगस्ट १९५६",
+        "१ मे १९६०",
+        "२६ जानेवारी १९६०",
+        "१ नोव्हेंबर १९५६"
+      ],
+      "ans": 1,
+      "exp_en": "Under the Bombay Reorganisation Act, 1960, Maharashtra and Gujarat were carved out as separate linguistic states on 1 May 1960.",
+      "exp_mr": "बॉम्बे पुनर्रचना कायदा १९६० अन्वये १ मे १९६० रोजी महाराष्ट्र राज्य अस्तित्वात आले."
+    },
+    {
+      "id": "H14",
+      "subject": "History",
+      "topic": "Modern India",
+      "diff": "Hard",
+      "exam": "Rajyaseva",
+      "q_en": "Match the correct year of the 'Poona Pact' signed between Mahatma Gandhi and Dr. B. R. Ambedkar:",
+      "q_mr": "महात्मा गांधी आणि डॉ. बी. आर. आंबेडकर यांच्यातील 'पुणे करार' कोणत्या साली झाला?",
+      "opts_en": [
+        "1930",
+        "1931",
+        "1932",
+        "1935"
+      ],
+      "opts_mr": [
+        "१९३०",
+        "१९३१",
+        "१९३२",
+        "१९३५"
+      ],
+      "ans": 2,
+      "exp_en": "The Poona Pact was signed on 24 September 1932 at Yerwada Central Jail, Pune, replacing separate electorates with reserved seats in joint electorates.",
+      "exp_mr": "२४ सप्टेंबर १९३२ रोजी पुण्यातील येरवडा तुरुंगात पुणे करार झाला."
+    },
+    {
+      "id": "H15",
+      "subject": "History",
+      "topic": "Modern India",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Who founded the 'Prarthana Samaj' in Bombay in 1867?",
+      "q_mr": "१८६७ मध्ये मुंबई येथे 'प्रार्थना समाजाची' स्थापना कोणी केली?",
+      "opts_en": [
+        "Dr. Atmaram Pandurang Tarkhadkar",
+        "Gopal Hari Deshmukh",
+        "Dadoba Pandurang",
+        "N. M. Joshi"
+      ],
+      "opts_mr": [
+        "डॉ. आत्माराम पांडुरंग तर्खडकर",
+        "गोपाळ हरी देशमुख",
+        "दादोबा पांडुरंग",
+        "ना. म. जोशी"
+      ],
+      "ans": 0,
+      "exp_en": "Dr. Atmaram Pandurang founded Prarthana Samaj in 1867 in Bombay; Justice M. G. Ranade and R. G. Bhandarkar strengthened it.",
+      "exp_mr": "डॉ. आत्माराम पांडुरंग तर्खडकर यांनी १८६७ मध्ये मुंबईत प्रार्थना समाजाची स्थापना केली."
+    },
+    {
+      "id": "H16",
+      "subject": "History",
+      "topic": "Ancient India",
+      "diff": "Moderate",
+      "exam": "Rajyaseva",
+      "q_en": "Which Ajanta caves are mainly associated with Hinayana Buddhism?",
+      "q_mr": "अजिंठा लेण्यांपैकी कोणत्या लेण्या मुख्यत्वे हीनयान बौद्ध पंथाशी संबंधित आहेत?",
+      "opts_en": [
+        "Caves 1, 2, 16, 17",
+        "Caves 8, 9, 10, 12, 13, 15A",
+        "Caves 19, 26, 29",
+        "Only Cave 26"
+      ],
+      "opts_mr": [
+        "लेणी १, २, १६, १७",
+        "लेणी ८, ९, १०, १२, १३, १५अ",
+        "लेणी १९, २६, २९",
+        "फक्त लेणी २६"
+      ],
+      "ans": 1,
+      "exp_en": "The earlier Satavahana-era caves (8, 9, 10, 12, 13, 15A) belong to the Hinayana phase; later Vakataka-era caves depict Mahayana murals.",
+      "exp_mr": "सातवाहन काळातील लेणी (८, ९, १०, १२, १३, १५अ) हीनयान पंथाशी संबंधित आहेत."
+    },
+    {
+      "id": "G01",
+      "subject": "Geography",
+      "topic": "Maharashtra Geography",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Which is the highest peak in Maharashtra?",
+      "q_mr": "महाराष्ट्रातील सर्वोच्च शिखर कोणते आहे?",
+      "opts_en": [
+        "Salher",
+        "Kalsubai",
+        "Mahabaleshwar",
+        "Harishchandragad"
+      ],
+      "opts_mr": [
+        "साल्हेर",
+        "कळसूबाई",
+        "महाबळेश्वर",
+        "हरिश्चंद्रगड"
+      ],
+      "ans": 1,
+      "exp_en": "Kalsubai (1,646 m) in Akole taluka of Ahilyanagar (formerly Ahmednagar) district is Maharashtra's highest peak.",
+      "exp_mr": "अहिल्यानगर (पूर्वीचे अहमदनगर) जिल्ह्यातील कळसूबाई (१,६४६ मी.) हे महाराष्ट्रातील सर्वोच्च शिखर आहे."
+    },
+    {
+      "id": "G02",
+      "subject": "Geography",
+      "topic": "Maharashtra Rivers",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Which river is known as the 'Dakshin Ganga' (Ganga of the South) and originates at Trimbakeshwar in Nashik?",
+      "q_mr": "नाशिकमधील त्र्यंबकेश्वर येथे उगम पावणारी कोणती नदी 'दक्षिण गंगा' म्हणून ओळखली जाते?",
+      "opts_en": [
+        "Krishna",
+        "Godavari",
+        "Tapi",
+        "Bhima"
+      ],
+      "opts_mr": [
+        "कृष्णा",
+        "गोदावरी",
+        "तापी",
+        "भीमा"
+      ],
+      "ans": 1,
+      "exp_en": "The Godavari (length ~1,465 km; ~668 km in Maharashtra) rises at Brahmagiri hills, Trimbakeshwar, and flows east into the Bay of Bengal.",
+      "exp_mr": "गोदावरी नदी नाशिक जिल्ह्यातील त्र्यंबकेश्वर येथे उगम पावते; ती महाराष्ट्रातील सर्वात लांब नदी आहे."
+    },
+    {
+      "id": "G03",
+      "subject": "Geography",
+      "topic": "Maharashtra Rivers",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Which major river of Maharashtra flows westward through a rift valley between the Satpura and Ajanta/Satmala ranges?",
+      "q_mr": "सातपुडा व सातमाळा-अजिंठा रांगांमधील खचदरीतून पश्चिमेकडे वाहणारी महाराष्ट्रातील प्रमुख नदी कोणती?",
+      "opts_en": [
+        "Wardha",
+        "Wainganga",
+        "Tapi",
+        "Godavari"
+      ],
+      "opts_mr": [
+        "वर्धा",
+        "वैनगंगा",
+        "तापी",
+        "गोदावरी"
+      ],
+      "ans": 2,
+      "exp_en": "The Tapi (and Narmada) flow westward through rift valleys into the Arabian Sea. Purna is Tapi's chief tributary in Maharashtra.",
+      "exp_mr": "तापी ही खचदरीतून पश्चिमेकडे वाहत अरबी समुद्राला मिळणारी प्रमुख नदी आहे; पूर्णा ही तिची मुख्य उपनदी आहे."
+    },
+    {
+      "id": "G04",
+      "subject": "Geography",
+      "topic": "Renamed Districts",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "What is the renamed official name of Osmanabad district in Maharashtra?",
+      "q_mr": "महाराष्ट्रातील उस्मानाबाद जिल्ह्याचे बदललेले अधिकृत नाव काय आहे?",
+      "opts_en": [
+        "Ahilyanagar",
+        "Chhatrapati Sambhajinagar",
+        "Dharashiv",
+        "Nagar"
+      ],
+      "opts_mr": [
+        "अहिल्यानगर",
+        "छत्रपती संभाजीनगर",
+        "धाराशिव",
+        "नगर"
+      ],
+      "ans": 2,
+      "exp_en": "Osmanabad was renamed Dharashiv, Aurangabad became Chhatrapati Sambhajinagar, and Ahmednagar became Ahilyanagar.",
+      "exp_mr": "उस्मानाबाद → धाराशिव, औरंगाबाद → छत्रपती संभाजीनगर, आणि अहमदनगर → अहिल्यानगर अशी नावे बदलली आहेत."
+    },
+    {
+      "id": "G05",
+      "subject": "Geography",
+      "topic": "Maharashtra Passes",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Which Sahyadri mountain pass (ghat) connects Mumbai to Nashik?",
+      "q_mr": "मुंबई आणि नाशिक यांना जोडणारा सह्याद्रीतील घाट कोणता?",
+      "opts_en": [
+        "Bor Ghat",
+        "Thal (Kasara) Ghat",
+        "Malshej Ghat",
+        "Kumbharli Ghat"
+      ],
+      "opts_mr": [
+        "बोर घाट",
+        "थळ (कसारा) घाट",
+        "माळशेज घाट",
+        "कुंभार्ली घाट"
+      ],
+      "ans": 1,
+      "exp_en": "Thal (Kasara) Ghat connects Mumbai–Nashik; Bor Ghat connects Mumbai–Pune; Kumbharli connects Karad–Chiplun.",
+      "exp_mr": "थळ घाट (कसारा घाट) मुंबई–नाशिकला जोडतो; तर बोर घाट मुंबई–पुण्याला जोडतो."
+    },
+    {
+      "id": "G06",
+      "subject": "Geography",
+      "topic": "Maharashtra Soils",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Black cotton soil (Regur) found widely on the Maharashtra Plateau is formed from the weathering of which rock?",
+      "q_mr": "महाराष्ट्र पठारावरील काळी कापसाची मृदा (रेगूर) कोणत्या खडकाच्या अपक्षयापासून तयार झाली आहे?",
+      "opts_en": [
+        "Granite",
+        "Basalt",
+        "Limestone",
+        "Sandstone"
+      ],
+      "opts_mr": [
+        "ग्रॅनाइट",
+        "बेसॉल्ट",
+        "चुनखडक",
+        "वाळूचा खडक"
+      ],
+      "ans": 1,
+      "exp_en": "Deccan Trap volcanic lava cooled to form Basalt rock; its weathering produces fertile black cotton (Regur) soil rich in moisture retention.",
+      "exp_mr": "दख्खनच्या लाव्हारसापासून बनलेल्या बेसॉल्ट खडकाच्या झीज/अपक्षयातून काळी रेगूर मृदा तयार झाली आहे."
+    },
+    {
+      "id": "G07",
+      "subject": "Geography",
+      "topic": "National Parks",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Tadoba-Andhari Tiger Reserve is located in which district of Maharashtra?",
+      "q_mr": "ताडोबा-अंधारी व्याघ्र प्रकल्प महाराष्ट्रातील कोणत्या जिल्ह्यात आहे?",
+      "opts_en": [
+        "Gondia",
+        "Chandrapur",
+        "Amravati",
+        "Bhandara"
+      ],
+      "opts_mr": [
+        "गोंदिया",
+        "चंद्रपूर",
+        "अमरावती",
+        "भंडारा"
+      ],
+      "ans": 1,
+      "exp_en": "Tadoba-Andhari Tiger Reserve is in Chandrapur district (Vidarbha) and is the oldest and largest national park in Maharashtra.",
+      "exp_mr": "ताडोबा-अंधारी व्याघ्र प्रकल्प चंद्रपूर जिल्ह्यात असून ते महाराष्ट्रातील सर्वात जुने राष्ट्रीय उद्यान आहे."
+    },
+    {
+      "id": "G08",
+      "subject": "Geography",
+      "topic": "Indian Geography",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Through how many Indian states does the Tropic of Cancer (23°30' N) pass?",
+      "q_mr": "कर्कवृत्त (२३°३०' उ.) भारतातील एकूण किती राज्यांतून जाते?",
+      "opts_en": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "opts_mr": [
+        "६",
+        "७",
+        "८",
+        "९"
+      ],
+      "ans": 2,
+      "exp_en": "8 states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram. It does NOT pass through Maharashtra.",
+      "exp_mr": "कर्कवृत्त ८ राज्यांतून जाते: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगड, झारखंड, प. बंगाल, त्रिपुरा व मिझोरम."
+    },
+    {
+      "id": "G09",
+      "subject": "Geography",
+      "topic": "Indian Rivers",
+      "diff": "Moderate",
+      "exam": "Rajyaseva",
+      "q_en": "Which river is formed by the confluence of the Wardha and Wainganga rivers in Maharashtra?",
+      "q_mr": "वर्धा आणि वैनगंगा या नद्यांच्या संगमातून कोणती नदी तयार होते?",
+      "opts_en": [
+        "Indravati",
+        "Pranhita",
+        "Manjra",
+        "Penganga"
+      ],
+      "opts_mr": [
+        "इंद्रावती",
+        "प्राणहिता",
+        "मांजरा",
+        "पैनगंगा"
+      ],
+      "ans": 1,
+      "exp_en": "Wardha and Wainganga join at Chaprala/Seoni border area to form the Pranhita, which later merges into the Godavari.",
+      "exp_mr": "वर्धा आणि वैनगंगा नद्यांच्या संगमातून प्राणहिता नदी तयार होते व पुढे ती गोदावरीला मिळते."
+    },
+    {
+      "id": "G10",
+      "subject": "Geography",
+      "topic": "Climate",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Why does the eastern leeward side of the Sahyadris (e.g., Solapur, Ahilyanagar) receive low rainfall?",
+      "q_mr": "सह्याद्रीच्या पूर्वेकडील प्रदेशात (उदा. सोलापूर, अहिल्यानगर) कमी पाऊस का पडतो?",
+      "opts_en": [
+        "Lack of vegetation",
+        "Rain-shadow effect (orographic descent)",
+        "High altitude",
+        "Distance from Equator"
+      ],
+      "opts_mr": [
+        "वनस्पतींचा अभाव",
+        "पर्जन्यछायेचा प्रदेश",
+        "जास्त उंची",
+        "विषुववृत्तापासून अंतर"
+      ],
+      "ans": 1,
+      "exp_en": "Moisture-laden SW monsoon winds shed rain on the windward Konkan side and descend dry and warm on the leeward Deccan side, creating a rain-shadow zone.",
+      "exp_mr": "नैऋत्य मान्सून वारे कोकणात पाऊस पाडून सह्याद्री ओलांडून पुढे जाताना कोरडे होतात, त्यामुळे पर्जन्यछायेचा प्रदेश तयार होतो."
+    },
+    {
+      "id": "G11",
+      "subject": "Geography",
+      "topic": "Maharashtra Coastal",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Approximately how long is the coastline of Maharashtra along the Arabian Sea?",
+      "q_mr": "महाराष्ट्राला लाभलेल्या अरबी समुद्राच्या किनारपट्टीची लांबी अंदाजे किती किमी आहे?",
+      "opts_en": [
+        "480 km",
+        "720 km",
+        "960 km",
+        "1,200 km"
+      ],
+      "opts_mr": [
+        "४८० किमी",
+        "७२० किमी",
+        "९६० किमी",
+        "१,२०० किमी"
+      ],
+      "ans": 1,
+      "exp_en": "Maharashtra has a 720 km coastline spanning 7 Konkan districts (Palghar, Thane, Mumbai City, Mumbai Suburban, Raigad, Ratnagiri, Sindhudurg).",
+      "exp_mr": "महाराष्ट्राला ७२० किमी लांबीची किनारपट्टी लाभली असून ती ७ कोकण जिल्ह्यांमध्ये विस्तारली आहे."
+    },
+    {
+      "id": "G12",
+      "subject": "Geography",
+      "topic": "Indian Geography",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Which is the highest peak of the Eastern Ghats / Peninsular India? Specifically, the highest peak of South India is:",
+      "q_mr": "दक्षिण भारतातील (द्वीपकल्पीय भारतातील) सर्वोच्च शिखर कोणते?",
+      "opts_en": [
+        "Doda Betta",
+        "Anamudi",
+        "Mahendragiri",
+        "Guru Shikhar"
+      ],
+      "opts_mr": [
+        "दोड्डाबेट्टा",
+        "अनामुडी",
+        "महेंद्रगिरी",
+        "गुरुशिखर"
+      ],
+      "ans": 1,
+      "exp_en": "Anamudi (2,695 m) in the Anaimalai Hills (Kerala) is the highest peak in South India; Doda Betta (2,637 m) is the highest in the Nilgiris.",
+      "exp_mr": "केरळमधील अनाईमलाई टेकड्यांवरील 'अनामुडी' (२,६९५ मी.) हे दक्षिण भारतातील सर्वोच्च शिखर आहे."
+    },
+    {
+      "id": "G13",
+      "subject": "Geography",
+      "topic": "Physical Geography",
+      "diff": "Hard",
+      "exam": "Rajyaseva",
+      "q_en": "Which discontinuity separates the Earth's crust from the mantle?",
+      "q_mr": "पृथ्वीचे कवच (Crust) आणि प्रावरण (Mantle) यांना वेगळे करणारी विलगता रेषा कोणती?",
+      "opts_en": [
+        "Gutenberg Discontinuity",
+        "Mohorovicic (Moho) Discontinuity",
+        "Lehmann Discontinuity",
+        "Conrad Discontinuity"
+      ],
+      "opts_mr": [
+        "गुटेनबर्ग विलगता",
+        "मोहोरोविचिक (मोहो) विलगता",
+        "लेहमान विलगता",
+        "कॉनरॅड विलगता"
+      ],
+      "ans": 1,
+      "exp_en": "The Moho discontinuity lies between the crust and mantle; Gutenberg lies between mantle and outer core; Lehmann between outer and inner core.",
+      "exp_mr": "मोहो विलगता कवच व प्रावरण वेगळे करते. गुटेनबर्ग प्रावरण-गाभा आणि लेहमान बाह्य-अंतर्गाभा वेगळे करते."
+    },
+    {
+      "id": "G14",
+      "subject": "Geography",
+      "topic": "Maharashtra Districts",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Which administrative division of Maharashtra has the highest number of districts (8)?",
+      "q_mr": "महाराष्ट्रातील कोणत्या प्रशासकीय विभागात सर्वाधिक (८) जिल्हे आहेत?",
+      "opts_en": [
+        "Pune",
+        "Chhatrapati Sambhajinagar (Aurangabad)",
+        "Nagpur",
+        "Konkan"
+      ],
+      "opts_mr": [
+        "पुणे",
+        "छत्रपती संभाजीनगर (औरंगाबाद)",
+        "नागपूर",
+        "कोकण"
+      ],
+      "ans": 1,
+      "exp_en": "Chhatrapati Sambhajinagar (Marathwada) division has 8 districts. Konkan has 7, Nagpur 6, Pune 5, Nashik 5, Amravati 5 (Total 36).",
+      "exp_mr": "छत्रपती संभाजीनगर (मराठवाडा) विभागात सर्वाधिक ८ जिल्हे आहेत. कोकण ७, नागपूर ६, पुणे ५, नाशिक ५, अमरावती ५ (एकूण ३६)."
+    },
+    {
+      "id": "G15",
+      "subject": "Geography",
+      "topic": "Lakes & Wetlands",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Lonar Lake in Buldhana district is a Ramsar site famous for being formed by:",
+      "q_mr": "बुलढाणा जिल्ह्यातील रामसर स्थळ असलेले लोणार सरोवर कशामुळे निर्माण झाले आहे?",
+      "opts_en": [
+        "Glacial erosion",
+        "Meteorite impact in basalt rock",
+        "Limestone sinkhole",
+        "River meander cutoff"
+      ],
+      "opts_mr": [
+        "हिमनदीची झीज",
+        "बेसॉल्ट खडकावर उल्कापात",
+        "चुनखडकातील विवर",
+        "नदीचे नाळेचे सरोवर"
+      ],
+      "ans": 1,
+      "exp_en": "Lonar Crater Lake was formed by a hyper-velocity meteorite impact on Deccan basalt rock; it is saline and alkaline and designated a Ramsar wetland.",
+      "exp_mr": "लोणार सरोवर बेसॉल्ट खडकावरील उल्कापातामुळे निर्माण झाले असून ते खारट व अल्कधर्मी पाण्याचे रामसर स्थळ आहे."
+    },
+    {
+      "id": "G16",
+      "subject": "Geography",
+      "topic": "Indian Geography",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Which standard meridian defines Indian Standard Time (IST = UTC +5:30)?",
+      "q_mr": "भारतीय प्रमाणवेळ (IST) कोणत्या रेखावृत्तावरून निश्चित केली जाते?",
+      "opts_en": [
+        "75°30' E",
+        "80° E",
+        "82°30' E",
+        "85°30' E"
+      ],
+      "opts_mr": [
+        "७५°३०' पूर्व",
+        "८०° पूर्व",
+        "८२°३०' पूर्व",
+        "८५°३०' पूर्व"
+      ],
+      "ans": 2,
+      "exp_en": "82°30' East longitude passing near Mirzapur (UP) determines IST (5 hours 30 minutes ahead of UTC).",
+      "exp_mr": "उत्तर प्रदेशातील मिर्झापूरजवळून जाणारे ८२°३०' पूर्व रेखावृत्त ही भारतीय प्रमाणवेळ मानली जाते."
+    },
+    {
+      "id": "P01",
+      "subject": "Polity",
+      "topic": "Fundamental Rights",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Which Article of the Indian Constitution was called the 'Heart and Soul of the Constitution' by Dr. B. R. Ambedkar?",
+      "q_mr": "डॉ. बी. आर. आंबेडकरांनी भारतीय संविधानाच्या कोणत्या कलमाला 'संविधानाचा आत्मा व हृदय' म्हटले?",
+      "opts_en": [
+        "Article 14",
+        "Article 19",
+        "Article 21",
+        "Article 32"
+      ],
+      "opts_mr": [
+        "कलम १४",
+        "कलम १९",
+        "कलम २१",
+        "कलम ३२"
+      ],
+      "ans": 3,
+      "exp_en": "Article 32 guarantees the Right to Constitutional Remedies (Writs: Habeas Corpus, Mandamus, Prohibition, Quo Warranto, Certiorari).",
+      "exp_mr": "कलम ३२ अंतर्गत घटनात्मक उपाययोजनेच्या हक्काचे संरक्षण केले गेले आहे; म्हणूनच डॉ. आंबेडकरांनी त्यास 'आत्मा' म्हटले."
+    },
+    {
+      "id": "P02",
+      "subject": "Polity",
+      "topic": "Constitutional Amendments",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Which Constitutional Amendment added the words 'Socialist', 'Secular' and 'Integrity' to the Preamble?",
+      "q_mr": "कोणत्या घटनादुरुस्तीने सरनाम्यात 'समाजवादी', 'धर्मनिरपेक्ष' व 'एकात्मता' हे शब्द जोडले?",
+      "opts_en": [
+        "24th Amendment",
+        "42nd Amendment (1976)",
+        "44th Amendment (1978)",
+        "86th Amendment (2002)"
+      ],
+      "opts_mr": [
+        "२४ वी दुरुस्ती",
+        "४२ वी दुरुस्ती (१९७६)",
+        "४४ वी दुरुस्ती (१९७८)",
+        "८६ वी दुरुस्ती (२००२)"
+      ],
+      "ans": 1,
+      "exp_en": "The 42nd Constitutional Amendment Act, 1976 (often called the Mini-Constitution) amended the Preamble for the only time so far.",
+      "exp_mr": "१९७६ च्या ४२ व्या घटनादुरुस्तीद्वारे सरनाम्यात प्रथमच व एकमेव वेळी हे तीन शब्द जोडण्यात आले."
+    },
+    {
+      "id": "P03",
+      "subject": "Polity",
+      "topic": "Panchayati Raj",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Which committee recommended a two-tier Panchayati Raj system specifically for Maharashtra leading to the 1961 Act?",
+      "q_mr": "महाराष्ट्रासाठी जिल्हा परिषद व ग्रामपंचायत अशी द्विस्तरीय/त्रिस्तरीय शिफारस करणारी महाराष्ट्राची प्रमुख समिती कोणती?",
+      "opts_en": [
+        "Vasantrao Naik Committee",
+        "Balwant Rai Mehta Committee",
+        "Ashok Mehta Committee",
+        "G. V. K. Rao Committee"
+      ],
+      "opts_mr": [
+        "वसंतराव नाईक समिती",
+        "बलवंतराय मेहता समिती",
+        "अशोक मेहता समिती",
+        "जी. व्ही. के. राव समिती"
+      ],
+      "ans": 0,
+      "exp_en": "Maharashtra appointed the Vasantrao Naik Committee (1960), resulting in the Maharashtra Zilla Parishad and Panchayat Samitis Act, 1961 (effective 1 May 1962).",
+      "exp_mr": "वसंतराव नाईक समितीच्या (१९६०) शिफारशीनुसार महाराष्ट्र जिल्हा परिषद व पंचायत समिती कायदा १९६१ संमत झाला."
+    },
+    {
+      "id": "P04",
+      "subject": "Polity",
+      "topic": "Fundamental Duties",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "On the recommendation of which committee were Fundamental Duties (Article 51A) added to the Constitution?",
+      "q_mr": "कोणत्या समितीच्या शिफारशीवरून संविधानात मूलभूत कर्तव्ये (कलम ५१अ) समाविष्ट करण्यात आली?",
+      "opts_en": [
+        "Sarkaria Commission",
+        "Swaran Singh Committee",
+        "Verma Committee",
+        "Punchhi Commission"
+      ],
+      "opts_mr": [
+        "सरकारिया आयोग",
+        "स्वर्णसिंग समिती",
+        "वर्मा समिती",
+        "पुंछी आयोग"
+      ],
+      "ans": 1,
+      "exp_en": "The Swaran Singh Committee led to the 42nd Amendment (1976), inserting Part IVA (Article 51A) with 10 duties; the 11th was added by the 86th Amendment (2002).",
+      "exp_mr": "स्वर्णसिंग समितीच्या शिफारशीनुसार ४२ व्या घटनादुरुस्तीने भाग ४अ (कलम ५१अ) जोडला गेला."
+    },
+    {
+      "id": "P05",
+      "subject": "Polity",
+      "topic": "Parliament",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Who presides over a joint sitting of the two Houses of Parliament under Article 108?",
+      "q_mr": "कलम १०८ अंतर्गत संसदेच्या दोन्ही सभागृहांच्या संयुक्त बैठकीचे अध्यक्षपद कोण भूषवतात?",
+      "opts_en": [
+        "President of India",
+        "Vice-President (Chairman, Rajya Sabha)",
+        "Speaker of the Lok Sabha",
+        "Chief Justice of India"
+      ],
+      "opts_mr": [
+        "राष्ट्रपती",
+        "उपराष्ट्रपती",
+        "लोकसभेचे अध्यक्ष",
+        "सरन्यायाधीश"
+      ],
+      "ans": 2,
+      "exp_en": "The President summons the joint sitting (Art 108), but the Speaker of the Lok Sabha presides over it (Art 118(4)).",
+      "exp_mr": "संयुक्त बैठक राष्ट्रपती बोलावतात, पण तिचे अध्यक्षपद लोकसभेचे अध्यक्ष (किंवा उपाध्यक्ष) भूषवतात."
+    },
+    {
+      "id": "P06",
+      "subject": "Polity",
+      "topic": "Constitutional Bodies",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Under which Article is the Election Commission of India constituted?",
+      "q_mr": "भारतीय निवडणूक आयोगाची तरतूद संविधानाच्या कोणत्या कलमात आहे?",
+      "opts_en": [
+        "Article 280",
+        "Article 315",
+        "Article 324",
+        "Article 352"
+      ],
+      "opts_mr": [
+        "कलम २८०",
+        "कलम ३१५",
+        "कलम ३२४",
+        "कलम ३५२"
+      ],
+      "ans": 2,
+      "exp_en": "Art 324 = Election Commission; Art 280 = Finance Commission; Art 315 = UPSC/MPSC; Art 352 = National Emergency.",
+      "exp_mr": "कलम ३२४ निवडणूक आयोग; कलम २८० वित्त आयोग; कलम ३१५ लोकसेवा आयोग (UPSC/MPSC)."
+    },
+    {
+      "id": "P07",
+      "subject": "Polity",
+      "topic": "DPSPs",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Which Article directs the State to endeavour to secure a Uniform Civil Code (UCC) for the citizens throughout India?",
+      "q_mr": "संपूर्ण देशात नागरिकांसाठी समान नागरी कायदा (UCC) लागू करण्याचे निर्देश कोणत्या कलमात आहेत?",
+      "opts_en": [
+        "Article 40",
+        "Article 42",
+        "Article 44",
+        "Article 45"
+      ],
+      "opts_mr": [
+        "कलम ४०",
+        "कलम ४२",
+        "कलम ४४",
+        "कलम ४५"
+      ],
+      "ans": 2,
+      "exp_en": "Article 44 (Part IV, DPSP) deals with the Uniform Civil Code. Article 40 relates to Village Panchayats.",
+      "exp_mr": "कलम ४४ (मार्गदर्शक तत्त्वे) समान नागरी कायद्याशी संबंधित आहे; कलम ४० ग्रामपंचायत संघटनेशी संबंधित आहे."
+    },
+    {
+      "id": "P08",
+      "subject": "Polity",
+      "topic": "President & Governor",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Which Article empowers the Governor of a state to promulgate Ordinances when the State Legislature is not in session?",
+      "q_mr": "राज्य विधिमंडळाचे अधिवेशन चालू नसताना राज्यपालांना अध्यादेश (वटहुकूम) काढण्याचा अधिकार कोणत्या कलमात आहे?",
+      "opts_en": [
+        "Article 123",
+        "Article 161",
+        "Article 213",
+        "Article 200"
+      ],
+      "opts_mr": [
+        "कलम १२३",
+        "कलम १६१",
+        "कलम २१३",
+        "कलम २००"
+      ],
+      "ans": 2,
+      "exp_en": "Easy memory trick: President's ordinance = Article 123; shuffle the first two digits → Governor's ordinance = Article 213!",
+      "exp_mr": "राष्ट्रपतींचा अध्यादेश = कलम १२३; राज्यपालांचा अध्यादेश = कलम २१३."
+    },
+    {
+      "id": "P09",
+      "subject": "Polity",
+      "topic": "Money Bill",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "For how many maximum days can the Rajya Sabha hold back a Money Bill passed by the Lok Sabha?",
+      "q_mr": "लोकसभेने संमत केलेले धनविधेयक राज्यसभा जास्तीत जास्त किती दिवस रोखून ठेवू शकते?",
+      "opts_en": [
+        "7 days",
+        "14 days",
+        "30 days",
+        "6 months"
+      ],
+      "opts_mr": [
+        "७ दिवस",
+        "१४ दिवस",
+        "३० दिवस",
+        "६ महिने"
+      ],
+      "ans": 1,
+      "exp_en": "Under Article 109, the Rajya Sabha must return a Money Bill (defined in Article 110) within 14 days, else it is deemed passed.",
+      "exp_mr": "कलम १०९ नुसार राज्यसभा धनविधेयक केवळ १४ दिवसांपर्यंत रोखून ठेवू शकते."
+    },
+    {
+      "id": "P10",
+      "subject": "Polity",
+      "topic": "State Legislature",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "How many seats does Maharashtra have in the Lok Sabha and Rajya Sabha respectively?",
+      "q_mr": "महाराष्ट्रातून लोकसभेत आणि राज्यसभेत अनुक्रमे किती सदस्य निवडून जातात?",
+      "opts_en": [
+        "48 and 19",
+        "42 and 18",
+        "48 and 20",
+        "40 and 19"
+      ],
+      "opts_mr": [
+        "४८ आणि १९",
+        "४२ आणि १८",
+        "४८ आणि २०",
+        "४० आणि १९"
+      ],
+      "ans": 0,
+      "exp_en": "Maharashtra sends 48 MPs to Lok Sabha (2nd highest after UP's 80) and 19 MPs to Rajya Sabha. Vidhan Sabha = 288, Vidhan Parishad = 78.",
+      "exp_mr": "महाराष्ट्र: लोकसभा ४८, राज्यसभा १९, विधानसभा २८८, विधानपरिषद ७८."
+    },
+    {
+      "id": "P11",
+      "subject": "Polity",
+      "topic": "Amendments",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "The 73rd Constitutional Amendment Act (1992) added which Schedule to the Constitution?",
+      "q_mr": "७३ व्या घटनादुरुस्तीने (१९९२) संविधानात कोणते परिशिष्ट जोडले गेले?",
+      "opts_en": [
+        "9th Schedule",
+        "10th Schedule",
+        "11th Schedule",
+        "12th Schedule"
+      ],
+      "opts_mr": [
+        "९ वे परिशिष्ट",
+        "१० वे परिशिष्ट",
+        "११ वे परिशिष्ट",
+        "१२ वे परिशिष्ट"
+      ],
+      "ans": 2,
+      "exp_en": "73rd Amendment → 11th Schedule (29 Panchayat subjects). 74th Amendment → 12th Schedule (18 Municipal subjects). 52nd → 10th Schedule (Anti-defection).",
+      "exp_mr": "७३ वी दुरुस्ती = ११ वे परिशिष्ट (२९ विषय); ७४ वी दुरुस्ती = १२ वे परिशिष्ट (१८ विषय)."
+    },
+    {
+      "id": "P12",
+      "subject": "Polity",
+      "topic": "Basic Structure",
+      "diff": "Hard",
+      "exam": "Rajyaseva",
+      "q_en": "In which landmark Supreme Court judgment was the 'Basic Structure Doctrine' propounded?",
+      "q_mr": "सर्वोच्च न्यायालयाने 'मूळ संरचना सिद्धांत' (Basic Structure Doctrine) कोणत्या खटल्यात मांडला?",
+      "opts_en": [
+        "Golaknath Case (1967)",
+        "Kesavananda Bharati Case (1973)",
+        "Minerva Mills Case (1980)",
+        "Maneka Gandhi Case (1978)"
+      ],
+      "opts_mr": [
+        "गोलकनाथ खटला (१९६७)",
+        "केशवानंद भारती खटला (१९७३)",
+        "मिनर्व्हा मिल्स खटला (१९८०)",
+        "मनेका गांधी खटला (१९७८)"
+      ],
+      "ans": 1,
+      "exp_en": "In Kesavananda Bharati v. State of Kerala (1973), a 13-judge bench held (7–6) that Parliament cannot alter the Constitution's basic structure.",
+      "exp_mr": "केशवानंद भारती विरुद्ध केरळ राज्य (१९७३) खटल्यात १३ न्यायाधीशांच्या पीठाने मूळ संरचना सिद्धांत मांडला."
+    },
+    {
+      "id": "P13",
+      "subject": "Polity",
+      "topic": "MPSC / UPSC",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Who appoints the Chairman and Members of the Maharashtra Public Service Commission (MPSC)?",
+      "q_mr": "महाराष्ट्र लोकसेवा आयोगाच्या (MPSC) अध्यक्ष व सदस्यांची नियुक्ती कोण करतात?",
+      "opts_en": [
+        "President of India",
+        "Chief Minister",
+        "Governor of Maharashtra",
+        "Chief Justice of Bombay High Court"
+      ],
+      "opts_mr": [
+        "राष्ट्रपती",
+        "मुख्यमंत्री",
+        "महाराष्ट्राचे राज्यपाल",
+        "उच्च न्यायालयाचे मुख्य न्यायाधीश"
+      ],
+      "ans": 2,
+      "exp_en": "Under Article 316, the Governor appoints State PSC members, BUT only the President of India can remove them (Article 317)!",
+      "exp_mr": "कलम ३१६ नुसार राज्यपाल नियुक्ती करतात; मात्र कलम ३१७ नुसार पदावरून काढण्याचा अधिकार फक्त राष्ट्रपतींना असतो!"
+    },
+    {
+      "id": "P14",
+      "subject": "Polity",
+      "topic": "RTI",
+      "diff": "Easy",
+      "exam": "Combine",
+      "q_en": "Within how many days must a Public Information Officer generally provide information under the RTI Act, 2005?",
+      "q_mr": "माहितीचा अधिकार कायदा २००५ अंतर्गत जनमाहिती अधिकाऱ्याने सर्वसाधारणपणे किती दिवसांत माहिती देणे बंधनकारक आहे?",
+      "opts_en": [
+        "15 days",
+        "30 days",
+        "45 days",
+        "60 days"
+      ],
+      "opts_mr": [
+        "१५ दिवस",
+        "३० दिवस",
+        "४५ दिवस",
+        "६० दिवस"
+      ],
+      "ans": 1,
+      "exp_en": "Standard timeline is 30 days (48 hours if life or liberty of a person is involved).",
+      "exp_mr": "सर्वसाधारणपणे ३० दिवसांत (आणि जीविताशी/स्वातंत्र्याशी संबंधित असल्यास ४८ तासांत) माहिती देणे आवश्यक असते."
+    },
+    {
+      "id": "P15",
+      "subject": "Polity",
+      "topic": "Emergency",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Which Fundamental Rights cannot be suspended even during a National Emergency under Article 352?",
+      "q_mr": "कलम ३५२ अंतर्गत राष्ट्रीय आणीबाणीच्या काळातही कोणते मूलभूत हक्क निलंबित केले जाऊ शकत नाहीत?",
+      "opts_en": [
+        "Articles 14 and 19",
+        "Articles 20 and 21",
+        "Articles 25 and 28",
+        "Articles 29 and 30"
+      ],
+      "opts_mr": [
+        "कलम १४ आणि १९",
+        "कलम २० आणि २१",
+        "कलम २५ आणि २८",
+        "कलम २९ आणि ३०"
+      ],
+      "ans": 1,
+      "exp_en": "Added by the 44th Amendment (1978), Articles 20 (protection in conviction) and 21 (life and personal liberty) can never be suspended.",
+      "exp_mr": "४४ व्या घटनादुरुस्तीनुसार (१९७८) कलम २० आणि कलम २१ आणीबाणीतही निलंबित होत नाहीत."
+    },
+    {
+      "id": "P16",
+      "subject": "Polity",
+      "topic": "Constitutional Amendment",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Which Constitutional Amendment gave constitutional status to the Goods and Services Tax (GST)?",
+      "q_mr": "कोणत्या घटनादुरुस्तीने वस्तू व सेवा कर (GST) ला घटनात्मक दर्जा दिला?",
+      "opts_en": [
+        "99th Amendment",
+        "100th Amendment",
+        "101st Amendment",
+        "103rd Amendment"
+      ],
+      "opts_mr": [
+        "९९ वी दुरुस्ती",
+        "१०० वी दुरुस्ती",
+        "१०१ वी दुरुस्ती",
+        "१०३ वी दुरुस्ती"
+      ],
+      "ans": 2,
+      "exp_en": "The 101st Amendment Act, 2016 introduced GST (rolled out 1 July 2017) and established the GST Council (Art 279A).",
+      "exp_mr": "१०१ व्या घटनादुरुस्तीने (२०१६) GST लागू केला व कलम २७९अ अंतर्गत GST परिषद स्थापन केली."
+    },
+    {
+      "id": "E01",
+      "subject": "Economy",
+      "topic": "Monetary Policy",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Who chairs the Monetary Policy Committee (MPC) of the Reserve Bank of India?",
+      "q_mr": "भारतीय रिझर्व्ह बँकेच्या चलनविषयक धोरण समितीचे (MPC) अध्यक्ष कोण असतात?",
+      "opts_en": [
+        "Finance Minister of India",
+        "Governor of the RBI",
+        "Finance Secretary",
+        "CEO of NITI Aayog"
+      ],
+      "opts_mr": [
+        "भारताचे अर्थमंत्री",
+        "RBI चे गव्हर्नर",
+        "अर्थ सचिव",
+        "नीती आयोगाचे CEO"
+      ],
+      "ans": 1,
+      "exp_en": "The 6-member MPC (3 from RBI + 3 external government nominees) is chaired ex-officio by the RBI Governor, targeting CPI inflation at 4% ± 2%.",
+      "exp_mr": "६ सदस्यीय चलनविषयक धोरण समितीचे पदसिद्ध अध्यक्ष RBI गव्हर्नर असतात."
+    },
+    {
+      "id": "E02",
+      "subject": "Economy",
+      "topic": "Planning",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Which body replaced the Planning Commission of India on 1 January 2015?",
+      "q_mr": "१ जानेवारी २०१५ पासून भारतातील नियोजन आयोगाची जागा कोणत्या संस्थेने घेतली?",
+      "opts_en": [
+        "Finance Commission",
+        "NITI Aayog",
+        "GST Council",
+        "National Development Council"
+      ],
+      "opts_mr": [
+        "वित्त आयोग",
+        "नीती आयोग",
+        "GST परिषद",
+        "राष्ट्रीय विकास परिषद"
+      ],
+      "ans": 1,
+      "exp_en": "NITI Aayog (National Institution for Transforming India) is a non-constitutional think tank chaired by the Prime Minister.",
+      "exp_mr": "नीती आयोग ही पंतप्रधानांच्या अध्यक्षतेखालील बिगर-घटनात्मक विचारमंच संस्था १ जानेवारी २०१५ रोजी स्थापन झाली."
+    },
+    {
+      "id": "E03",
+      "subject": "Economy",
+      "topic": "Five-Year Plans",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "The Second Five-Year Plan (1956–61) emphasising heavy industries was based on which growth model?",
+      "q_mr": "अवजड उद्योगांवर भर देणारी दुसरी पंचवार्षिक योजना (१९५६–६१) कोणत्या प्रतिमानावर आधारित होती?",
+      "opts_en": [
+        "Harrod-Domar Model",
+        "P. C. Mahalanobis Model",
+        "Gadgil Formula",
+        "Wage-Goods Model"
+      ],
+      "opts_mr": [
+        "हॅरॉड-डोमर प्रतिमान",
+        "पी. सी. महालनोबिस प्रतिमान",
+        "गाडगीळ सूत्र",
+        "वेतन-वस्तू प्रतिमान"
+      ],
+      "ans": 1,
+      "exp_en": "First FYP = Harrod-Domar (agriculture); Second FYP = P. C. Mahalanobis (rapid industrialisation & steel plants).",
+      "exp_mr": "पहिली योजना = हॅरॉड-डोमर (कृषी); दुसरी योजना = पी. सी. महालनोबिस (अवजड उद्योग)."
+    },
+    {
+      "id": "E04",
+      "subject": "Economy",
+      "topic": "Banking",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "When the RBI wants to control high inflation, how does it typically adjust the Repo Rate?",
+      "q_mr": "महागाई (चलनवाढ) नियंत्रणात आणण्यासाठी RBI रेपो दरात कोणता बदल करते?",
+      "opts_en": [
+        "Decreases Repo Rate",
+        "Increases Repo Rate",
+        "Abolishes CRR",
+        "Prints more currency"
+      ],
+      "opts_mr": [
+        "रेपो दर कमी करते",
+        "रेपो दर वाढवते",
+        "CRR रद्द करते",
+        "अधिक नोटा छापते"
+      ],
+      "ans": 1,
+      "exp_en": "Increasing the Repo Rate makes borrowing costlier for commercial banks, curbing credit growth, liquidity, and inflation (hawkish / tight monetary policy).",
+      "exp_mr": "रेपो दर वाढवल्यास कर्जे महाग होतात, चलनपुरवठा कमी होतो आणि महागाई नियंत्रणात येते."
+    },
+    {
+      "id": "E05",
+      "subject": "Economy",
+      "topic": "Taxation",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Which of the following is a DIRECT tax in India?",
+      "q_mr": "खालीलपैकी कोणता कर हा भारतातील 'प्रत्यक्ष कर' आहे?",
+      "opts_en": [
+        "GST",
+        "Customs Duty",
+        "Corporate Income Tax",
+        "Excise Duty on petrol"
+      ],
+      "opts_mr": [
+        "वस्तू व सेवा कर (GST)",
+        "सीमाशुल्क",
+        "कंपनी आयकर (Corporate Tax)",
+        "पेट्रोलवरील उत्पादन शुल्क"
+      ],
+      "ans": 2,
+      "exp_en": "In direct taxes (Income Tax, Corporate Tax), the impact and incidence fall on the same person/entity; indirect taxes (GST, Customs) are shifted to consumers.",
+      "exp_mr": "आयकर व कंपनी कर हे प्रत्यक्ष कर आहेत; GST, सीमाशुल्क हे अप्रत्यक्ष कर आहेत."
+    },
+    {
+      "id": "E06",
+      "subject": "Economy",
+      "topic": "Human Development",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Which three dimensions are used by UNDP to calculate the Human Development Index (HDI)?",
+      "q_mr": "UNDP मार्फत मानव विकास निर्देशांक (HDI) काढण्यासाठी कोणते तीन घटक विचारात घेतले जातात?",
+      "opts_en": [
+        "Health, Education, Standard of Living",
+        "Income, Employment, Sanitation",
+        "Literacy, Life Expectancy, Population",
+        "GDP, Exports, Inflation"
+      ],
+      "opts_mr": [
+        "आरोग्य, शिक्षण, राहणीमान",
+        "उत्पन्न, रोजगार, स्वच्छता",
+        "साक्षरता, आयुर्मान, लोकसंख्या",
+        "GDP, निर्यात, महागाई"
+      ],
+      "ans": 0,
+      "exp_en": "HDI measures Life expectancy at birth (Health), Mean & Expected years of schooling (Education), and GNI per capita in PPP$ (Standard of Living).",
+      "exp_mr": "अपेक्षित आयुर्मान (आरोग्य), शिक्षणाची वर्षे (शिक्षण) आणि दरडोई GNI (राहणीमान) या तीन घटकांवर HDI आधारित असतो."
+    },
+    {
+      "id": "E07",
+      "subject": "Economy",
+      "topic": "Fiscal Policy",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Fiscal Deficit in the Union Budget equals:",
+      "q_mr": "अर्थसंकल्पातील 'वित्तीय तूट' (Fiscal Deficit) म्हणजे काय?",
+      "opts_en": [
+        "Total Expenditure − Total Receipts (excluding borrowings)",
+        "Revenue Expenditure − Revenue Receipts",
+        "Fiscal Deficit − Interest Payments",
+        "Exports − Imports"
+      ],
+      "opts_mr": [
+        "एकूण खर्च − (कर्ज वगळून एकूण जमा)",
+        "महसुली खर्च − महसुली जमा",
+        "वित्तीय तूट − व्याज देणी",
+        "निर्यात − आयात"
+      ],
+      "ans": 0,
+      "exp_en": "Fiscal Deficit = Total Expenditure − Total non-debt receipts (indicates total borrowing requirement). Primary Deficit = Fiscal Deficit − Interest Payments.",
+      "exp_mr": "वित्तीय तूट = एकूण खर्च व कर्ज वगळून एकूण उत्पन्न यातील फरक. प्राथमिक तूट = वित्तीय तूट − व्याज देणी."
+    },
+    {
+      "id": "E08",
+      "subject": "Economy",
+      "topic": "Agriculture",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Which body recommends Minimum Support Prices (MSP) for major agricultural crops in India?",
+      "q_mr": "भारतातील प्रमुख शेती पिकांसाठी किमान आधारभूत किंमत (MSP) ची शिफारस कोणती संस्था करते?",
+      "opts_en": [
+        "NABARD",
+        "FCI",
+        "CACP",
+        "NITI Aayog"
+      ],
+      "opts_mr": [
+        "नाबार्ड (NABARD)",
+        "FCI",
+        "CACP (कृषी मूल्य आयोग)",
+        "नीती आयोग"
+      ],
+      "ans": 2,
+      "exp_en": "CACP (Commission for Agricultural Costs and Prices) recommends MSP; the Cabinet Committee on Economic Affairs (CCEA) takes the final approval decision.",
+      "exp_mr": "CACP (कृषी मूल्य व किंमत आयोग) MSP ची शिफारस करतो, तर अंतिम मंजुरी आर्थिक व्यवहार मंत्रिमंडळ समिती देते."
+    },
+    {
+      "id": "E09",
+      "subject": "Economy",
+      "topic": "Rural Credit",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "NABARD (National Bank for Agriculture and Rural Development) was established in 1982 on the recommendation of which committee?",
+      "q_mr": "१९८२ मध्ये 'नाबार्ड' ची स्थापना कोणत्या समितीच्या शिफारशीनुसार झाली?",
+      "opts_en": [
+        "Narasimham Committee",
+        "Sivaraman Committee (CRAFICARD)",
+        "Tendulkar Committee",
+        "Rangarajan Committee"
+      ],
+      "opts_mr": [
+        "नरसिंहम समिती",
+        "शिवरामन समिती",
+        "तेंडुलकर समिती",
+        "रंगराजन समिती"
+      ],
+      "ans": 1,
+      "exp_en": "NABARD was set up on 12 July 1982 following the B. Sivaraman Committee recommendation, headquartered in Mumbai.",
+      "exp_mr": "बी. शिवरामन समितीच्या शिफारशीनुसार १२ जुलै १९८२ रोजी नाबार्डची स्थापना मुंबई येथे झाली."
+    },
+    {
+      "id": "E10",
+      "subject": "Economy",
+      "topic": "Poverty",
+      "diff": "Moderate",
+      "exam": "Rajyaseva",
+      "q_en": "Which curve illustrates the graphical relationship between income inequality and economic development?",
+      "q_mr": "आर्थिक विकास आणि उत्पन्न विषमता यांच्यातील संबंध कोणत्या वक्राने दर्शवला जातो?",
+      "opts_en": [
+        "Phillips Curve",
+        "Laffer Curve",
+        "Kuznets Curve",
+        "Lorenz Curve"
+      ],
+      "opts_mr": [
+        "फिलिप्स वक्र",
+        "लॅफर वक्र",
+        "कुझनेट्स वक्र",
+        "लॉरेन्झ वक्र"
+      ],
+      "ans": 2,
+      "exp_en": "Kuznets Curve (inverted-U) shows inequality vs development. Lorenz Curve measures income distribution; Phillips = inflation vs unemployment; Laffer = tax rate vs revenue.",
+      "exp_mr": "कुझनेट्स वक्र = विकास व विषमता. लॉरेन्झ वक्र = उत्पन्न वितरण; फिलिप्स = महागाई व बेरोजगारी; लॅफर = कर दर व महसूल."
+    },
+    {
+      "id": "E11",
+      "subject": "Economy",
+      "topic": "External Sector",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "In the Balance of Payments (BoP), software exports and worker remittances are recorded under which account?",
+      "q_mr": "व्यवहारतोलामध्ये (BoP) सॉफ्टवेअर निर्यात व परदेशातील मजुरांनी पाठवलेला पैसा कोणत्या खात्यात नोंदवला जातो?",
+      "opts_en": [
+        "Capital Account",
+        "Current Account",
+        "Reserve Account",
+        "Disinvestment Account"
+      ],
+      "opts_mr": [
+        "भांडवली खाते",
+        "चालू खाते",
+        "राखीव खाते",
+        "निर्गुंतवणूक खाते"
+      ],
+      "ans": 1,
+      "exp_en": "Current Account covers visible goods trade, invisible services (IT/software), income, and unilateral transfers (remittances).",
+      "exp_mr": "चालू खात्यात वस्तू व्यापार, सेवा (IT) आणि हस्तांतरणे (रेमिटन्स) यांची नोंद होते."
+    },
+    {
+      "id": "E12",
+      "subject": "Economy",
+      "topic": "Maharashtra Economy",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "What is the headquarters of the Reserve Bank of India (RBI)?",
+      "q_mr": "भारतीय रिझर्व्ह बँकेचे (RBI) मुख्यालय कोठे आहे?",
+      "opts_en": [
+        "New Delhi",
+        "Mumbai",
+        "Kolkata",
+        "Pune"
+      ],
+      "opts_mr": [
+        "नवी दिल्ली",
+        "मुंबई",
+        "कोलकाता",
+        "पुणे"
+      ],
+      "ans": 1,
+      "exp_en": "RBI was established on 1 April 1935 (Hilton Young Commission) in Kolkata and permanently shifted its headquarters to Mumbai in 1937.",
+      "exp_mr": "१ एप्रिल १९३५ रोजी स्थापन झालेल्या RBI चे मुख्यालय १९३७ पासून मुंबई येथे आहे."
+    },
+    {
+      "id": "E13",
+      "subject": "Economy",
+      "topic": "Inflation",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "A situation combining high inflation, slow economic growth, and high unemployment is termed:",
+      "q_mr": "उच्च महागाई, मंदावलेली आर्थिक वाढ आणि उच्च बेरोजगारी यांच्या एकत्रित स्थितीला काय म्हणतात?",
+      "opts_en": [
+        "Deflation",
+        "Disinflation",
+        "Stagflation",
+        "Reflation"
+      ],
+      "opts_mr": [
+        "चलनघट",
+        "विस्फीती",
+        "स्टॅगफ्लेशन",
+        "रिफ्लेशन"
+      ],
+      "ans": 2,
+      "exp_en": "Stagflation = Stagnation (low growth + unemployment) + Inflation (rising prices).",
+      "exp_mr": "आर्थिक मंदी/बेरोजगारी आणि महागाई एकत्र येणे यास 'स्टॅगफ्लेशन' म्हणतात."
+    },
+    {
+      "id": "E14",
+      "subject": "Economy",
+      "topic": "Finance Commission",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "The Finance Commission of India (constituted under Article 280) recommends sharing of central taxes between:",
+      "q_mr": "कलम २८० अंतर्गत स्थापन होणारा वित्त आयोग कोणत्या घटकांमधील कर वितरणाची शिफारस करतो?",
+      "opts_en": [
+        "Centre and States",
+        "States and Banks",
+        "Centre and Private Sector",
+        "RBI and SEBI"
+      ],
+      "opts_mr": [
+        "केंद्र व राज्ये",
+        "राज्ये व बँका",
+        "केंद्र व खाजगी क्षेत्र",
+        "RBI व SEBI"
+      ],
+      "ans": 0,
+      "exp_en": "The Finance Commission is a constitutional body appointed every 5 years by the President to recommend vertical and horizontal devolution of taxes between the Union and States.",
+      "exp_mr": "राष्ट्रपती दर ५ वर्षांनी केंद्र व राज्यांतील कर वाटपासाठी वित्त आयोग नेमतात."
+    },
+    {
+      "id": "S01",
+      "subject": "Science & Env",
+      "topic": "Biology",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Which organelle is known as the 'Powerhouse of the Cell'?",
+      "q_mr": "पेशीतील कोणत्या अंगकाला 'पेशीचे ऊर्जाकेंद्र' (Powerhouse) म्हणतात?",
+      "opts_en": [
+        "Ribosome",
+        "Mitochondria",
+        "Lysosome",
+        "Golgi Apparatus"
+      ],
+      "opts_mr": [
+        "रायबोझोम",
+        "तंतुकणिका (मायटोकॉन्ड्रिया)",
+        "लयकारिका (लायसोझोम)",
+        "गॉल्जी काय"
+      ],
+      "ans": 1,
+      "exp_en": "Mitochondria generate ATP via cellular respiration. Ribosomes synthesise proteins; Lysosomes are 'suicide bags'.",
+      "exp_mr": "तंतुकणिका ATP च्या रूपात ऊर्जा निर्माण करतात. रायबोझोम = प्रथिन निर्मिती; लायसोझोम = आत्मघातकी पिशव्या."
+    },
+    {
+      "id": "S02",
+      "subject": "Science & Env",
+      "topic": "Nutrition",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Deficiency of which vitamin causes 'Scurvy' (bleeding gums)?",
+      "q_mr": "कोणत्या जीवनसत्त्वाच्या कमतरतेमुळे 'स्कर्व्ही' (हिरड्यांतून रक्त येणे) हा आजार होतो?",
+      "opts_en": [
+        "Vitamin A",
+        "Vitamin B1",
+        "Vitamin C",
+        "Vitamin D"
+      ],
+      "opts_mr": [
+        "जीवनसत्त्व अ",
+        "जीवनसत्त्व ब१",
+        "जीवनसत्त्व क",
+        "जीवनसत्त्व ड"
+      ],
+      "ans": 2,
+      "exp_en": "Vitamin C (Ascorbic Acid) deficiency → Scurvy. Vit A → Night blindness; Vit B1 → Beriberi; Vit D → Rickets.",
+      "exp_mr": "जीवनसत्त्व क (अॅस्कॉर्बिक आम्ल) कमतरता = स्कर्व्ही. अ = रातंधळेपणा, ब१ = बेरीबेरी, ड = मुडदूस."
+    },
+    {
+      "id": "S03",
+      "subject": "Science & Env",
+      "topic": "Physics",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "What is the SI unit of Electric Current?",
+      "q_mr": "विद्युत प्रवाहाचे SI एकक कोणते आहे?",
+      "opts_en": [
+        "Volt",
+        "Ohm",
+        "Ampere",
+        "Watt"
+      ],
+      "opts_mr": [
+        "व्होल्ट",
+        "ओहम",
+        "अँपिअर",
+        "वॅट"
+      ],
+      "ans": 2,
+      "exp_en": "Ampere (A) = electric current; Volt = potential difference; Ohm = resistance; Watt = power.",
+      "exp_mr": "अँपिअर = विद्युत प्रवाह; व्होल्ट = विभवांतर; ओहम = रोध; वॅट = शक्ती."
+    },
+    {
+      "id": "S04",
+      "subject": "Science & Env",
+      "topic": "Physics",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Which optical phenomenon makes a diamond sparkle brilliantly and powers optical fibre cables?",
+      "q_mr": "हिऱ्याची चमक आणि ऑप्टिकल फायबर केबल्स कोणत्या प्रकाशीय तत्त्वावर कार्य करतात?",
+      "opts_en": [
+        "Dispersion",
+        "Total Internal Reflection",
+        "Diffraction",
+        "Polarization"
+      ],
+      "opts_mr": [
+        "अपस्करण",
+        "संपूर्ण अंतर्गत परावर्तन",
+        "विवर्तन",
+        "ध्रुवीकरण"
+      ],
+      "ans": 1,
+      "exp_en": "Total Internal Reflection (TIR) occurs when light travels from a denser to rarer medium at an angle greater than the critical angle.",
+      "exp_mr": "प्रकाशाच्या संपूर्ण अंतर्गत परावर्तनामुळे (TIR) हिरा चमकतो व ऑप्टिकल फायबरमधून संदेश वहन होते."
+    },
+    {
+      "id": "S05",
+      "subject": "Science & Env",
+      "topic": "Chemistry",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "What is the pH value of pure neutral water at 25°C?",
+      "q_mr": "२५°C तापमानास शुद्ध उदासीन पाण्याचा सामू (pH) किती असतो?",
+      "opts_en": [
+        "0",
+        "5.5",
+        "7",
+        "14"
+      ],
+      "opts_mr": [
+        "०",
+        "५.५",
+        "७",
+        "१४"
+      ],
+      "ans": 2,
+      "exp_en": "pH = 7 is neutral; pH < 7 is acidic; pH > 7 is basic/alkaline.",
+      "exp_mr": "pH = ७ उदासीन; ७ पेक्षा कमी आम्लधर्मी आणि ७ पेक्षा जास्त आम्लारीधर्मी."
+    },
+    {
+      "id": "S06",
+      "subject": "Science & Env",
+      "topic": "Chemistry",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Which gas is primarily responsible for the ozone layer depletion above Antarctica?",
+      "q_mr": "ओझोन थराच्या ऱ्हासास प्रामुख्याने कोणता वायू/घटक कारणीभूत आहे?",
+      "opts_en": [
+        "Carbon Dioxide",
+        "Chlorofluorocarbons (CFCs)",
+        "Nitrogen",
+        "Oxygen"
+      ],
+      "opts_mr": [
+        "कार्बन डायऑक्साइड",
+        "क्लोरोफ्ल्युरोकार्बन्स (CFCs)",
+        "नायट्रोजन",
+        "ऑक्सिजन"
+      ],
+      "ans": 1,
+      "exp_en": "CFCs release chlorine radicals in the stratosphere that destroy ozone (O₃). The Montreal Protocol (1987) phased out ozone-depleting substances.",
+      "exp_mr": "CFCs मुळे ओझोन थराचा ऱ्हास होतो; याच्या नियंत्रणासाठी १९८७ चा मॉन्ट्रियल करार करण्यात आला."
+    },
+    {
+      "id": "S07",
+      "subject": "Science & Env",
+      "topic": "Environment",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Which international agreement signed in 1971 focuses specifically on the conservation of wetlands?",
+      "q_mr": "१९७१ मधील कोणता आंतरराष्ट्रीय करार विशेषतः पाणथळ जागांच्या (Wetlands) संवर्धनाशी संबंधित आहे?",
+      "opts_en": [
+        "Kyoto Protocol",
+        "Ramsar Convention",
+        "Paris Agreement",
+        "Basel Convention"
+      ],
+      "opts_mr": [
+        "क्योटो प्रोटोकॉल",
+        "रामसर करार",
+        "पॅरिस करार",
+        "बेसल करार"
+      ],
+      "ans": 1,
+      "exp_en": "The Ramsar Convention on Wetlands was signed in Iran on 2 February 1971 (World Wetlands Day). Maharashtra sites include Nandur Madhameshwar, Lonar, Thane Creek.",
+      "exp_mr": "रामसर करार (२ फेब्रुवारी १९७१, इराण) पाणथळ जागा संवर्धनासाठी आहे. महाराष्ट्रातील प्रमुख स्थळे: नांदूर मधमेश्वर, लोणार, ठाणे खाडी."
+    },
+    {
+      "id": "S08",
+      "subject": "Science & Env",
+      "topic": "Diseases",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Dengue fever is transmitted to humans by the bite of which mosquito?",
+      "q_mr": "डेंग्यू हा आजार कोणत्या डासाच्या चावण्यामुळे पसरतो?",
+      "opts_en": [
+        "Anopheles",
+        "Aedes aegypti",
+        "Culex",
+        "Sandfly"
+      ],
+      "opts_mr": [
+        "ॲनोफिलीस",
+        "एडिस इजिप्ती",
+        "क्युलेक्स",
+        "सँडफ्लाय"
+      ],
+      "ans": 1,
+      "exp_en": "Aedes aegypti transmits Dengue & Chikungunya; female Anopheles spreads Malaria; Culex spreads Japanese Encephalitis/Filariasis.",
+      "exp_mr": "एडिस इजिप्ती = डेंग्यू/चिकुनगुनिया; मादी ॲनोफिलीस = मलेरिया; क्युलेक्स = हत्तीरोग."
+    },
+    {
+      "id": "S09",
+      "subject": "Science & Env",
+      "topic": "Biology",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Which blood group is called the 'Universal Donor' (RBCs) and which is the 'Universal Recipient'?",
+      "q_mr": "कोणता रक्तगट 'सर्वदाता' (Universal Donor) आणि कोणता 'सर्वग्राही' म्हणून ओळखला जातो?",
+      "opts_en": [
+        "O− donor, AB+ recipient",
+        "AB+ donor, O− recipient",
+        "A+ donor, B+ recipient",
+        "O+ donor, A− recipient"
+      ],
+      "opts_mr": [
+        "O− दाता, AB+ ग्राही",
+        "AB+ दाता, O− ग्राही",
+        "A+ दाता, B+ ग्राही",
+        "O+ दाता, A− ग्राही"
+      ],
+      "ans": 0,
+      "exp_en": "O negative has no A, B, or Rh antigens on RBCs (universal donor); AB positive has no anti-A/B/Rh antibodies (universal recipient).",
+      "exp_mr": "O− रक्तगटात कोणतेही प्रतिजन (antigen) नसतात म्हणून सर्वदाता; AB+ मध्ये प्रतिपिंड नसतात म्हणून सर्वग्राही."
+    },
+    {
+      "id": "S10",
+      "subject": "Science & Env",
+      "topic": "Environment",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Under which Act was Project Tiger launched in India in 1973?",
+      "q_mr": "भारतातील 'व्याघ्र प्रकल्प' (Project Tiger) १९७३ मध्ये कोणत्या कायद्याशी सुसंगत राबवला जातो?",
+      "opts_en": [
+        "Environment Protection Act, 1986",
+        "Wildlife Protection Act, 1972",
+        "Forest Conservation Act, 1980",
+        "Water Act, 1974"
+      ],
+      "opts_mr": [
+        "पर्यावरण संरक्षण कायदा १९८६",
+        "वन्यजीव संरक्षण कायदा १९७२",
+        "वन संवर्धन कायदा १९८०",
+        "जल प्रदूषण कायदा १९७४"
+      ],
+      "ans": 1,
+      "exp_en": "The Wildlife (Protection) Act, 1972 laid the legal framework for National Parks, Sanctuaries, and Tiger Reserves (Project Tiger started April 1973).",
+      "exp_mr": "वन्यजीव संरक्षण कायदा १९७२ च्या आधारे राष्ट्रीय उद्याने व व्याघ्र प्रकल्पांना कायदेशीर संरक्षण मिळाले."
+    },
+    {
+      "id": "S11",
+      "subject": "Science & Env",
+      "topic": "Physics",
+      "diff": "Moderate",
+      "exam": "Rajyaseva",
+      "q_en": "Which mirror is used as a rear-view mirror in vehicles?",
+      "q_mr": "वाहनांमध्ये मागील दृश्य पाहण्यासाठी (Rear-view mirror) कोणता आरसा वापरला जातो?",
+      "opts_en": [
+        "Concave mirror",
+        "Convex mirror",
+        "Plane mirror",
+        "Cylindrical mirror"
+      ],
+      "opts_mr": [
+        "अंतर्गोल आरसा",
+        "बहिर्गोल आरसा",
+        "सपाट आरसा",
+        "दंडगोलाकार आरसा"
+      ],
+      "ans": 1,
+      "exp_en": "Convex mirrors always form erect, diminished images providing a much wider field of view.",
+      "exp_mr": "बहिर्गोल आरसा नेहमी लहान, सुलटी आणि विस्तृत क्षेत्राची प्रतिमा देतो."
+    },
+    {
+      "id": "S12",
+      "subject": "Science & Env",
+      "topic": "Chemistry",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Baking soda used in cooking is chemically known as:",
+      "q_mr": "खाण्याच्या सोड्याचे रासायनिक नाव काय आहे?",
+      "opts_en": [
+        "Sodium Carbonate",
+        "Sodium Bicarbonate",
+        "Sodium Chloride",
+        "Calcium Carbonate"
+      ],
+      "opts_mr": [
+        "सोडियम कार्बोनेट",
+        "सोडियम बायकार्बोनेट",
+        "सोडियम क्लोराईड",
+        "कॅल्शियम कार्बोनेट"
+      ],
+      "ans": 1,
+      "exp_en": "Baking soda = NaHCO₃ (Sodium bicarbonate / sodium hydrogen carbonate). Washing soda = Na₂CO₃·10H₂O.",
+      "exp_mr": "खाण्याचा सोडा = सोडियम बायकार्बोनेट (NaHCO₃); धुण्याचा सोडा = सोडियम कार्बोनेट."
+    },
+    {
+      "id": "S13",
+      "subject": "Science & Env",
+      "topic": "Ecology",
+      "diff": "Moderate",
+      "exam": "Rajyaseva",
+      "q_en": "In an ecological food chain, approximately what percentage of energy is transferred from one trophic level to the next?",
+      "q_mr": "परिसंस्थेतील अन्नसाखळीत एका पोषणस्तरातून पुढील स्तराकडे अंदाजे किती टक्के ऊर्जा हस्तांतरित होते?",
+      "opts_en": [
+        "1%",
+        "10%",
+        "50%",
+        "90%"
+      ],
+      "opts_mr": [
+        "१%",
+        "१०%",
+        "५०%",
+        "९०%"
+      ],
+      "ans": 1,
+      "exp_en": "Raymond Lindeman's 10% Law states only ~10% of energy passes to the next trophic level; the rest is lost as heat.",
+      "exp_mr": "लिंडमनच्या १०% नियमानुसार एका पोषणस्तरातून पुढील स्तराकडे फक्त १०% ऊर्जा जाते."
+    },
+    {
+      "id": "S14",
+      "subject": "Science & Env",
+      "topic": "Space / Tech",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Where did ISRO's Chandrayaan-3 lander 'Vikram' successfully soft-land in August 2023?",
+      "q_mr": "ऑगस्ट २०२३ मध्ये इस्रोचे चांद्रयान-३ मधील 'विक्रम' लँडर चंद्राच्या कोणत्या भागावर यशस्वीरीत्या उतरले?",
+      "opts_en": [
+        "Near the lunar equator",
+        "Near the lunar South Pole",
+        "Far side Mare Orientale",
+        "North Pole"
+      ],
+      "opts_mr": [
+        "विषुववृत्ताजवळ",
+        "दक्षिण ध्रुवाजवळ",
+        "चंद्राच्या मागच्या भागावर",
+        "उत्तर ध्रुवावर"
+      ],
+      "ans": 1,
+      "exp_en": "India became the first country to soft-land near the lunar South Pole (site named Shiv Shakti Point) on 23 August 2023 (National Space Day).",
+      "exp_mr": "२३ ऑगस्ट २०२३ (राष्ट्रीय अंतराळ दिन) रोजी चांद्रयान-३ दक्षिण ध्रुवाजवळ उतरले (त्या जागेस 'शिवशक्ती पॉईंट' नाव दिले)."
+    },
+    {
+      "id": "K01",
+      "subject": "Current & GK",
+      "topic": "Maharashtra Symbols",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "What is the State Animal and State Bird of Maharashtra?",
+      "q_mr": "महाराष्ट्राचा राज्य प्राणी आणि राज्य पक्षी कोणते आहेत?",
+      "opts_en": [
+        "Tiger & Peacock",
+        "Shekru (Giant Squirrel) & Harial (Green Pigeon)",
+        "Gaur & Hornbill",
+        "Deer & Flamingo"
+      ],
+      "opts_mr": [
+        "वाघ व मोर",
+        "शेकरू (भीमाशंकर) व हरियाल (हिरवा कबुतर)",
+        "गवा व धनेश",
+        "हरीण व फ्लेमिंगो"
+      ],
+      "ans": 1,
+      "exp_en": "State Animal: Shekru (Indian Giant Squirrel); State Bird: Harial (Yellow-footed Green Pigeon); State Flower: Tamhan (Jarul); State Tree: Mango; State Butterfly: Blue Mormon.",
+      "exp_mr": "राज्य प्राणी: शेकरू; राज्य पक्षी: हरियाल; राज्य फूल: ताम्हण; राज्य वृक्ष: आंबा; राज्य फुलपाखरू: ब्लू मॉर्मोन."
+    },
+    {
+      "id": "K02",
+      "subject": "Current & GK",
+      "topic": "International Orgs",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Where is the headquarters of the International Court of Justice (ICJ)?",
+      "q_mr": "आंतरराष्ट्रीय न्यायालयाचे (ICJ) मुख्यालय कोठे आहे?",
+      "opts_en": [
+        "Geneva, Switzerland",
+        "The Hague, Netherlands",
+        "Vienna, Austria",
+        "New York, USA"
+      ],
+      "opts_mr": [
+        "जिनिव्हा, स्वित्झर्लंड",
+        "द हेग, नेदरलँड्स",
+        "व्हिएन्ना, ऑस्ट्रिया",
+        "न्यूयॉर्क, अमेरिका"
+      ],
+      "ans": 1,
+      "exp_en": "The ICJ is the only principal UN organ located outside New York—in the Peace Palace, The Hague (Netherlands).",
+      "exp_mr": "आंतरराष्ट्रीय न्यायालयाचे मुख्यालय द हेग (नेदरलँड्स) येथील पीस पॅलेसमध्ये आहे."
+    },
+    {
+      "id": "K03",
+      "subject": "Current & GK",
+      "topic": "MPSC Exam Pattern",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Under MPSC's revised 2027 Rajyaseva Mains corrigendum (22 July 2026), what are the written merit marks and interview marks?",
+      "q_mr": "MPSC च्या २२ जुलै २०२६ च्या शुद्धिपत्रकानुसार २०२७ राज्यसेवा मुख्य परीक्षेचे गुणवत्तेसाठी लिखित गुण व मुलाखत गुण किती आहेत?",
+      "opts_en": [
+        "1,750 written + 275 interview",
+        "1,250 written + 175 interview",
+        "800 written + 100 interview",
+        "1,500 written + 200 interview"
+      ],
+      "opts_mr": [
+        "१,७५० लिखित + २७५ मुलाखत",
+        "१,२५० लिखित + १७५ मुलाखत",
+        "८०० लिखित + १०० मुलाखत",
+        "१,५०० लिखित + २०० मुलाखत"
+      ],
+      "ans": 1,
+      "exp_en": "From Rajyaseva Mains 2027, both optional papers are removed: Essay (250) + GS I–IV (1,000) = 1,250 merit written marks + 175 interview = 1,425 total.",
+      "exp_mr": "२०२७ पासून वैकल्पिक विषय रद्द: निबंध (२५०) + GS १–४ (१०००) = १,२५० लिखित + १७५ मुलाखत = १,४२५ एकूण गुण."
+    },
+    {
+      "id": "K04",
+      "subject": "Current & GK",
+      "topic": "Marathi Classical Status",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "In October 2024, which language of Maharashtra received 'Classical Language' (अभिजात भाषा) status from the Union Cabinet?",
+      "q_mr": "ऑक्टोबर २०२४ मध्ये केंद्रीय मंत्रिमंडळाने महाराष्ट्राच्या कोणत्या भाषेला 'अभिजात भाषेचा' दर्जा दिला?",
+      "opts_en": [
+        "Konkani",
+        "Marathi",
+        "Varhadi",
+        "Ahirani"
+      ],
+      "opts_mr": [
+        "कोकणी",
+        "मराठी",
+        "वऱ्हाडी",
+        "अहिराणी"
+      ],
+      "ans": 1,
+      "exp_en": "Marathi (along with Pali, Prakrit, Assamese, and Bengali) was conferred Classical Language status in October 2024, recognising over 2,000 years of rich literary heritage.",
+      "exp_mr": "ऑक्टोबर २०२४ मध्ये मराठीसह पाली, प्राकृत, आसामी व बंगाली भाषांना अभिजात भाषेचा दर्जा मिळाला."
+    },
+    {
+      "id": "K05",
+      "subject": "Current & GK",
+      "topic": "UNESCO Sites",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Which of the following UNESCO World Heritage sites is located in Maharashtra?",
+      "q_mr": "खालीलपैकी कोणते युनेस्को जागतिक वारसा स्थळ महाराष्ट्रात आहे?",
+      "opts_en": [
+        "Hampi Group of Monuments",
+        "Ajanta, Ellora & Elephanta Caves",
+        "Khajuraho Temples",
+        "Konark Sun Temple"
+      ],
+      "opts_mr": [
+        "हम्पी स्मारक समूह",
+        "अजिंठा, वेरूळ व घारापुरी (एलिफंटा) लेणी",
+        "खजुराहो मंदिरे",
+        "कोणार्क सूर्य मंदिर"
+      ],
+      "ans": 1,
+      "exp_en": "Maharashtra boasts Ajanta, Ellora, Elephanta Caves, CSMT Mumbai, Victorian Gothic & Art Deco Ensembles, and Western Ghats clusters.",
+      "exp_mr": "अजिंठा, वेरूळ, एलिफंटा लेणी, CSMT आणि व्हिक्टोरियन गॉथिक व आर्ट डेको ही महाराष्ट्रातील युनेस्को स्थळे आहेत."
+    },
+    {
+      "id": "K06",
+      "subject": "Current & GK",
+      "topic": "IT & Computers",
+      "diff": "Easy",
+      "exam": "Combine",
+      "q_en": "Which of the following is volatile (temporary) computer memory?",
+      "q_mr": "खालीलपैकी कोणती संगणकाची अस्थायी (Volatile) मेमरी आहे?",
+      "opts_en": [
+        "ROM",
+        "Hard Disk (HDD)",
+        "RAM",
+        "SSD"
+      ],
+      "opts_mr": [
+        "ROM",
+        "हार्ड डिस्क",
+        "RAM",
+        "SSD"
+      ],
+      "ans": 2,
+      "exp_en": "RAM (Random Access Memory) loses its data when power is switched off, unlike ROM/HDD/SSD which are non-volatile.",
+      "exp_mr": "वीज खंडित होताच RAM मधील डेटा नष्ट होतो, म्हणून ती अस्थायी (Volatile) मेमरी आहे."
+    },
+    {
+      "id": "K07",
+      "subject": "Current & GK",
+      "topic": "Awards",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Who was the first Indian to win the Nobel Prize?",
+      "q_mr": "नोबेल पारितोषिक जिंकणारे पहिले भारतीय कोण?",
+      "opts_en": [
+        "C. V. Raman",
+        "Rabindranath Tagore",
+        "Amartya Sen",
+        "Hargobind Khorana"
+      ],
+      "opts_mr": [
+        "सी. व्ही. रमन",
+        "रवींद्रनाथ टागोर",
+        "अमर्त्य सेन",
+        "हरगोविंद खुराणा"
+      ],
+      "ans": 1,
+      "exp_en": "Rabindranath Tagore won the Nobel Prize in Literature in 1913 for 'Gitanjali'.",
+      "exp_mr": "'गीतांजली' काव्यसंग्रहासाठी १९१३ मध्ये रवींद्रनाथ टागोर यांना साहित्यातील नोबेल मिळाले."
+    },
+    {
+      "id": "K08",
+      "subject": "Current & GK",
+      "topic": "Books & Authors",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Who authored the famous Marathi epic book 'Gulamgiri' (1873)?",
+      "q_mr": "'गुलामगिरी' (१८७३) हा प्रसिद्ध ग्रंथ कोणी लिहिला?",
+      "opts_en": [
+        "Mahatma Jyotirao Phule",
+        "Lokmanya Tilak",
+        "Gopal Hari Deshmukh",
+        "Dr. B. R. Ambedkar"
+      ],
+      "opts_mr": [
+        "महात्मा जोतीराव फुले",
+        "लोकमान्य टिळक",
+        "गोपाळ हरी देशमुख",
+        "डॉ. बी. आर. आंबेडकर"
+      ],
+      "ans": 0,
+      "exp_en": "Mahatma Phule wrote 'Gulamgiri' (1873) and dedicated it to the people of the United States who struggled to abolish slavery.",
+      "exp_mr": "महात्मा फुले यांनी 'गुलामगिरी' ग्रंथ १८७३ मध्ये लिहून तो अमेरिकेतील गुलामगिरीविरुद्ध लढणाऱ्यांना समर्पित केला."
+    },
+    {
+      "id": "K09",
+      "subject": "Current & GK",
+      "topic": "Maharashtra Statehood",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Who was the first Chief Minister of Maharashtra after its formation in 1960?",
+      "q_mr": "१९६० मध्ये महाराष्ट्राच्या स्थापनेनंतर पहिले मुख्यमंत्री कोण होते?",
+      "opts_en": [
+        "Vasantrao Naik",
+        "Yashwantrao Chavan",
+        "Marotrao Kannamwar",
+        "Vasantdada Patil"
+      ],
+      "opts_mr": [
+        "वसंतराव नाईक",
+        "यशवंतराव चव्हाण",
+        "मारोतराव कन्नमवार",
+        "वसंतदादा पाटील"
+      ],
+      "ans": 1,
+      "exp_en": "Yashwantrao Chavan was Maharashtra's first Chief Minister (1960–62), remembered as the architect of modern Maharashtra.",
+      "exp_mr": "आधुनिक महाराष्ट्राचे शिल्पकार यशवंतराव चव्हाण हे महाराष्ट्राचे पहिले मुख्यमंत्री होते."
+    },
+    {
+      "id": "K10",
+      "subject": "Current & GK",
+      "topic": "Days",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "'National Constitution Day' (Samvidhan Divas) is celebrated in India on:",
+      "q_mr": "भारतात 'संविधान दिन' कोणत्या तारखेला साजरा केला जातो?",
+      "opts_en": [
+        "26 January",
+        "15 August",
+        "26 November",
+        "6 December"
+      ],
+      "opts_mr": [
+        "२६ जानेवारी",
+        "१५ ऑगस्ट",
+        "२६ नोव्हेंबर",
+        "६ डिसेंबर"
+      ],
+      "ans": 2,
+      "exp_en": "The Constituent Assembly adopted the Constitution on 26 November 1949; it came into force on 26 January 1950.",
+      "exp_mr": "२६ नोव्हेंबर १९४९ रोजी संविधान स्वीकारले गेले म्हणून हा दिवस संविधान दिन म्हणून साजरा होतो."
+    },
+    {
+      "id": "C01",
+      "subject": "CSAT & Maths",
+      "topic": "Number Series",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Find the missing number in the series: 2, 6, 12, 20, 30, ?",
+      "q_mr": "मालिकेतील प्रश्नचिन्हाच्या जागी कोणती संख्या येईल? २, ६, १२, २०, ३०, ?",
+      "opts_en": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "opts_mr": [
+        "३८",
+        "४०",
+        "४२",
+        "४४"
+      ],
+      "ans": 2,
+      "exp_en": "Differences are +4, +6, +8, +10, so next is +12 → 30 + 12 = 42. Also follows n(n+1): 6×7 = 42.",
+      "exp_mr": "फरक +४, +६, +८, +१० याप्रमाणे वाढतो आहे, म्हणून पुढील फरक +१२ → ३० + १२ = ४२."
+    },
+    {
+      "id": "C02",
+      "subject": "CSAT & Maths",
+      "topic": "Percentages",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "If a book's price is increased by 20% and then decreased by 20%, what is the net change in price?",
+      "q_mr": "एका पुस्तकाची किंमत २०% ने वाढवली आणि नंतर २०% ने कमी केली, तर मूळ किमतीत निव्वळ बदल किती होईल?",
+      "opts_en": [
+        "No change (0%)",
+        "4% decrease",
+        "4% increase",
+        "2% decrease"
+      ],
+      "opts_mr": [
+        "बदल नाही (०%)",
+        "४% घट",
+        "४% वाढ",
+        "२% घट"
+      ],
+      "ans": 1,
+      "exp_en": "Successive +x% and −x% always results in a net loss/decrease of (x²/100)% = (400/100)% = 4% decrease.",
+      "exp_mr": "सूत्र: −(x²/१००)% = −(२०²/१००)% = ४% घट."
+    },
+    {
+      "id": "C03",
+      "subject": "CSAT & Maths",
+      "topic": "Directions",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Rohan walks 6 km North, turns right and walks 8 km East. How far is he from his starting point?",
+      "q_mr": "रोहन ६ किमी उत्तरेकडे चालतो, नंतर उजवीकडे वळून ८ किमी पूर्वेकडे जातो. तो मूळ स्थानापासून किती किमी दूर आहे?",
+      "opts_en": [
+        "10 km",
+        "12 km",
+        "14 km",
+        "9 km"
+      ],
+      "opts_mr": [
+        "१० किमी",
+        "१२ किमी",
+        "१४ किमी",
+        "९ किमी"
+      ],
+      "ans": 0,
+      "exp_en": "By Pythagoras theorem: √(6² + 8²) = √(36 + 64) = √100 = 10 km.",
+      "exp_mr": "पायथागोरस प्रमेयानुसार: √(६² + ८²) = √१०० = १० किमी."
+    },
+    {
+      "id": "C04",
+      "subject": "CSAT & Maths",
+      "topic": "Ratio & Proportion",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "If A : B = 2 : 3 and B : C = 4 : 5, find A : B : C.",
+      "q_mr": "जर A : B = २ : ३ आणि B : C = ४ : ५ असेल, तर A : B : C किती?",
+      "opts_en": [
+        "8 : 12 : 15",
+        "6 : 12 : 15",
+        "2 : 3 : 5",
+        "8 : 10 : 15"
+      ],
+      "opts_mr": [
+        "८ : १२ : १५",
+        "६ : १२ : १५",
+        "२ : ३ : ५",
+        "८ : १० : १५"
+      ],
+      "ans": 0,
+      "exp_en": "Equalise B using LCM(3,4)=12: A:B = 8:12, B:C = 12:15 → A:B:C = 8:12:15.",
+      "exp_mr": "B चे समान गुणोत्तर १२ करून: A:B = ८:१२ आणि B:C = १२:१५ → ८ : १२ : १५."
+    },
+    {
+      "id": "C05",
+      "subject": "CSAT & Maths",
+      "topic": "Time & Work",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "A can finish a task in 12 days and B in 24 days. Working together, in how many days will they finish it?",
+      "q_mr": "A एक काम १२ दिवसांत व B तेच काम २४ दिवसांत पूर्ण करतो. दोघे मिळून ते काम किती दिवसांत पूर्ण करतील?",
+      "opts_en": [
+        "6 days",
+        "8 days",
+        "9 days",
+        "10 days"
+      ],
+      "opts_mr": [
+        "६ दिवस",
+        "८ दिवस",
+        "९ दिवस",
+        "१० दिवस"
+      ],
+      "ans": 1,
+      "exp_en": "Combined rate = 1/12 + 1/24 = 3/24 = 1/8 job/day → 8 days.",
+      "exp_mr": "एकत्र वेग = १/१२ + १/२४ = ३/२४ = १/८ → एकूण ८ दिवस."
+    },
+    {
+      "id": "C06",
+      "subject": "CSAT & Maths",
+      "topic": "Speed & Distance",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Convert a speed of 72 km/h into metres per second (m/s).",
+      "q_mr": "७२ किमी/तास हा वेग मी/सेकंद (m/s) मध्ये किती होईल?",
+      "opts_en": [
+        "15 m/s",
+        "18 m/s",
+        "20 m/s",
+        "24 m/s"
+      ],
+      "opts_mr": [
+        "१५ मी/से",
+        "१८ मी/से",
+        "२० मी/से",
+        "२४ मी/से"
+      ],
+      "ans": 2,
+      "exp_en": "Multiply km/h by 5/18: 72 × (5/18) = 4 × 5 = 20 m/s.",
+      "exp_mr": "७२ × (५/१८) = २० मी/सेकंद."
+    },
+    {
+      "id": "C07",
+      "subject": "CSAT & Maths",
+      "topic": "Coding-Decoding",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "If MPSC is coded as NQTD, how is PUNE coded in the same pattern?",
+      "q_mr": "एका सांकेतिक भाषेत MPSC हे NQTD असे लिहिले जाते, तर PUNE कसे लिहिले जाईल?",
+      "opts_en": [
+        "QVOF",
+        "QVMF",
+        "OTMD",
+        "QVPG"
+      ],
+      "opts_mr": [
+        "QVOF",
+        "QVMF",
+        "OTMD",
+        "QVPG"
+      ],
+      "ans": 0,
+      "exp_en": "Each letter shifts +1 forward: P→Q, U→V, N→O, E→F → QVOF.",
+      "exp_mr": "प्रत्येक अक्षराच्या पुढचे +१ अक्षर घेतले आहे: P→Q, U→V, N→O, E→F → QVOF."
+    },
+    {
+      "id": "C08",
+      "subject": "CSAT & Maths",
+      "topic": "Averages",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "What is the average of the first 10 natural numbers (1 to 10)?",
+      "q_mr": "पहिल्या १० नैसर्गिक संख्यांची (१ ते १०) सरासरी किती?",
+      "opts_en": [
+        "5",
+        "5.5",
+        "6",
+        "5.25"
+      ],
+      "opts_mr": [
+        "५",
+        "५.५",
+        "६",
+        "५.२५"
+      ],
+      "ans": 1,
+      "exp_en": "Average of 1 to n = (n + 1)/2 = (10 + 1)/2 = 5.5.",
+      "exp_mr": "१ ते n ची सरासरी = (n + १)/२ = ११/२ = ५.५."
+    },
+    {
+      "id": "C09",
+      "subject": "CSAT & Maths",
+      "topic": "Blood Relations",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Pointing to a photograph, Amit said, 'He is the only son of my father's mother.' If Amit has no uncles, who is in the photo?",
+      "q_mr": "एका फोटोतील पुरुषाकडे बोट दाखवून अमित म्हणाला, 'हा माझ्या वडिलांच्या आईचा एकुलता एक मुलगा आहे.' तो फोटो कोणाचा?",
+      "opts_en": [
+        "Amit himself",
+        "Amit's Father",
+        "Amit's Brother",
+        "Amit's Grandfather"
+      ],
+      "opts_mr": [
+        "स्वतः अमित",
+        "अमितचे वडील",
+        "अमितचा भाऊ",
+        "अमितचे आजोबा"
+      ],
+      "ans": 1,
+      "exp_en": "Father's mother = paternal grandmother; her only son = Amit's father.",
+      "exp_mr": "वडिलांच्या आईचा (आजीचा) एकुलता एक मुलगा म्हणजे अमितचे वडील."
+    },
+    {
+      "id": "C10",
+      "subject": "CSAT & Maths",
+      "topic": "Profit & Loss",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "A pen bought for ₹80 is sold for ₹100. What is the profit percentage?",
+      "q_mr": "८० रुपयांना खरेदी केलेला पेन १०० रुपयांना विकला, तर शेकडा नफा किती?",
+      "opts_en": [
+        "20%",
+        "25%",
+        "18%",
+        "30%"
+      ],
+      "opts_mr": [
+        "२०%",
+        "२५%",
+        "१८%",
+        "३०%"
+      ],
+      "ans": 1,
+      "exp_en": "Profit = ₹20. Profit % = (20/80) × 100 = 25%.",
+      "exp_mr": "नफा = २० रु.; शेकडा नफा = (२०/८०) × १०० = २५%."
+    },
+    {
+      "id": "M01",
+      "subject": "Marathi Grammar",
+      "topic": "वर्णविचार",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "आधुनिक मराठी वर्णमालेत (२००९ शासन निर्णयानुसार 'ॲ' व 'ऑ' सह) एकूण किती स्वर आहेत?",
+      "q_mr": "आधुनिक मराठी वर्णमालेत (२००९ शासन निर्णयानुसार 'ॲ' व 'ऑ' सह) एकूण किती स्वर आहेत?",
+      "opts_en": [
+        "१२",
+        "१३",
+        "१४",
+        "१६"
+      ],
+      "opts_mr": [
+        "१२",
+        "१३",
+        "१४",
+        "१६"
+      ],
+      "ans": 2,
+      "exp_en": "Modern Marathi alphabet counts 14 vowels (अ, आ, इ, ई, उ, ऊ, ऋ, लृ, ए, ॲ, ऐ, ओ, ऑ, औ) + 2 Swaradi + 34 consonants + 2 special conjuncts (क्ष, ज्ञ) = 52.",
+      "exp_mr": "अ, आ, इ, ई, उ, ऊ, ऋ, लृ, ए, ॲ, ऐ, ओ, ऑ, औ असे एकूण १४ स्वर आहेत."
+    },
+    {
+      "id": "M02",
+      "subject": "Marathi Grammar",
+      "topic": "वर्णविचार",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "खालीलपैकी 'मूर्धन्य' उच्चारस्थान असलेले व्यंजन कोणते?",
+      "q_mr": "खालीलपैकी 'मूर्धन्य' उच्चारस्थान असलेले व्यंजन कोणते?",
+      "opts_en": [
+        "क",
+        "च",
+        "ट",
+        "त"
+      ],
+      "opts_mr": [
+        "क",
+        "च",
+        "ट",
+        "त"
+      ],
+      "ans": 2,
+      "exp_en": "क = कंठ्य, च = तालव्य, ट = मूर्धन्य (ट, ठ, ड, ढ, ण, र, ष, ळ), त = दंत्य.",
+      "exp_mr": "ट-वर्ग (ट, ठ, ड, ढ, ण), ऋ, र, ष, ळ ही मूर्धन्य वर्णे आहेत."
+    },
+    {
+      "id": "M03",
+      "subject": "Marathi Grammar",
+      "topic": "संधी",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "'जगदीश' या शब्दाचा योग्य संधीविग्रह व संधीप्रकार कोणता?",
+      "q_mr": "'जगदीश' या शब्दाचा योग्य संधीविग्रह व संधीप्रकार कोणता?",
+      "opts_en": [
+        "जग + ईश (स्वरसंधी)",
+        "जगत् + ईश (व्यंजनसंधी)",
+        "जगद + ईश (विसर्गसंधी)",
+        "जगत + ईश (गुणसंधी)"
+      ],
+      "opts_mr": [
+        "जग + ईश (स्वरसंधी)",
+        "जगत् + ईश (व्यंजनसंधी)",
+        "जगद + ईश (विसर्गसंधी)",
+        "जगत + ईश (गुणसंधी)"
+      ],
+      "ans": 1,
+      "exp_en": "जगत् + ईश = जगदीश. कठोर 'त्' पुढे स्वर 'ई' आल्यास त्याच वर्गातील तिसरे मृदू व्यंजन 'द्' होते (तृतीय व्यंजन संधी).",
+      "exp_mr": "जगत् + ईश = जगदीश ही तृतीय व्यंजन संधी आहे ('त्' चा 'द्' होतो)."
+    },
+    {
+      "id": "M04",
+      "subject": "Marathi Grammar",
+      "topic": "संधी",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "'प्रति + एक = प्रत्येक' ही कोणती स्वरसंधी आहे?",
+      "q_mr": "'प्रति + एक = प्रत्येक' ही कोणती स्वरसंधी आहे?",
+      "opts_en": [
+        "दीर्घत्व संधी",
+        "गुणादेश संधी",
+        "वृद्धीदेश संधी",
+        "यणादेश संधी"
+      ],
+      "opts_mr": [
+        "दीर्घत्व संधी",
+        "गुणादेश संधी",
+        "वृद्धीदेश संधी",
+        "यणादेश संधी"
+      ],
+      "ans": 3,
+      "exp_en": "इ/ई पुढे विजातीय स्वर आल्यास 'इ' चा 'य्' होतो → यणादेश संधी.",
+      "exp_mr": "'इ' पुढे भिन्न स्वर आला असता 'इ' चा 'य्' होतो, म्हणून ही यणादेश संधी आहे."
+    },
+    {
+      "id": "M05",
+      "subject": "Marathi Grammar",
+      "topic": "संधी",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "'मनः + रथ' या विसर्गसंधीपासून कोणता शब्द तयार होतो?",
+      "q_mr": "'मनः + रथ' या विसर्गसंधीपासून कोणता शब्द तयार होतो?",
+      "opts_en": [
+        "मनरथ",
+        "मनोरथ",
+        "मनारथ",
+        "मनर्थ"
+      ],
+      "opts_mr": [
+        "मनरथ",
+        "मनोरथ",
+        "मनारथ",
+        "मनर्थ"
+      ],
+      "ans": 1,
+      "exp_en": "विसर्ग-उकार संधी: अः पुढे मृदू व्यंजन आल्यास विसर्गाचा उ होतो व अ+उ = ओ → मनोरथ.",
+      "exp_mr": "मनः + रथ = मनोरथ (विसर्ग-उकार संधी)."
+    },
+    {
+      "id": "M06",
+      "subject": "Marathi Grammar",
+      "topic": "प्रयोग",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "'रामाने आंबा खाल्ला.' — या वाक्याचा प्रयोग ओळखा.",
+      "q_mr": "'रामाने आंबा खाल्ला.' — या वाक्याचा प्रयोग ओळखा.",
+      "opts_en": [
+        "कर्तरी प्रयोग",
+        "कर्मणी प्रयोग",
+        "भावे प्रयोग",
+        "सकर्मक कर्तरी"
+      ],
+      "opts_mr": [
+        "कर्तरी प्रयोग",
+        "कर्मणी प्रयोग",
+        "भावे प्रयोग",
+        "सकर्मक कर्तरी"
+      ],
+      "ans": 1,
+      "exp_en": "कर्ता 'रामाने' प्रत्यययुक्त (तृतीया), कर्म 'आंबा' प्रथमेत असून क्रियापद कर्माच्या लिंग-वचनानुसार बदलते ('खाल्ला/चिंच खाल्ली') → कर्मणी प्रयोग.",
+      "exp_mr": "कर्त्यास तृतीया प्रत्यय व कर्म प्रथमेत असून क्रियापद कर्मानुसार बदलते → कर्मणी प्रयोग."
+    },
+    {
+      "id": "M07",
+      "subject": "Marathi Grammar",
+      "topic": "प्रयोग",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "'पोलिसांनी चोराला पकडले.' — या वाक्याचा प्रयोग कोणता?",
+      "q_mr": "'पोलिसांनी चोराला पकडले.' — या वाक्याचा प्रयोग कोणता?",
+      "opts_en": [
+        "कर्तरी प्रयोग",
+        "कर्मणी प्रयोग",
+        "सकर्मक भावे प्रयोग",
+        "नवीन कर्मणी प्रयोग"
+      ],
+      "opts_mr": [
+        "कर्तरी प्रयोग",
+        "कर्मणी प्रयोग",
+        "सकर्मक भावे प्रयोग",
+        "नवीन कर्मणी प्रयोग"
+      ],
+      "ans": 2,
+      "exp_en": "Both subject ('पोलिसांनी') and object ('चोराला') carry case suffixes, and the verb stays neutral 3rd person singular neuter ('पकडले') → सकर्मक भावे प्रयोग.",
+      "exp_mr": "कर्ता व कर्म दोघांनाही प्रत्यय असून क्रियापद तृ.पु. एकवचनी नपुंसकलिंगी आहे → सकर्मक भावे प्रयोग."
+    },
+    {
+      "id": "M08",
+      "subject": "Marathi Grammar",
+      "topic": "प्रयोग",
+      "diff": "Hard",
+      "exam": "Both",
+      "q_en": "'चोर पोलिसांकडून पकडला गेला.' — या वाक्यातील कर्मणी प्रयोगाचा उपप्रकार ओळखा.",
+      "q_mr": "'चोर पोलिसांकडून पकडला गेला.' — या वाक्यातील कर्मणी प्रयोगाचा उपप्रकार ओळखा.",
+      "opts_en": [
+        "समापन कर्मणी",
+        "शक्य कर्मणी",
+        "नवीन कर्मणी (कर्मकर्तरी)",
+        "पुराण कर्मणी"
+      ],
+      "opts_mr": [
+        "समापन कर्मणी",
+        "शक्य कर्मणी",
+        "नवीन कर्मणी (कर्मकर्तरी)",
+        "पुराण कर्मणी"
+      ],
+      "ans": 2,
+      "exp_en": "Presence of 'कडून' attached to the doer (agent) mirrors English Passive Voice → नवीन कर्मणी (कर्मकर्तरी).",
+      "exp_mr": "कर्त्याला 'कडून' शब्दयोगी अव्यय जोडल्यास 'नवीन कर्मणी / कर्मकर्तरी' प्रयोग होतो."
+    },
+    {
+      "id": "M09",
+      "subject": "Marathi Grammar",
+      "topic": "समास",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "'यथाशक्ती' या सामासिक शब्दाचा समास ओळखा.",
+      "q_mr": "'यथाशक्ती' या सामासिक शब्दाचा समास ओळखा.",
+      "opts_en": [
+        "अव्ययीभाव समास",
+        "तत्पुरुष समास",
+        "द्वंद्व समास",
+        "बहुव्रीही समास"
+      ],
+      "opts_mr": [
+        "अव्ययीभाव समास",
+        "तत्पुरुष समास",
+        "द्वंद्व समास",
+        "बहुव्रीही समास"
+      ],
+      "ans": 0,
+      "exp_en": "'यथा' (prefix/indeclinable) is the first and dominant word → अव्ययीभाव समास ('शक्तीप्रमाणे').",
+      "exp_mr": "पहिले पद 'यथा' अव्यय व प्रधान आहे, म्हणून अव्ययीभाव समास ('शक्तीप्रमाणे')."
+    },
+    {
+      "id": "M10",
+      "subject": "Marathi Grammar",
+      "topic": "समास",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "'कांदेपोहे' आणि 'पुरणपोळी' हे कोणत्या समासाची उदाहरणे आहेत?",
+      "q_mr": "'कांदेपोहे' आणि 'पुरणपोळी' हे कोणत्या समासाची उदाहरणे आहेत?",
+      "opts_en": [
+        "द्विगू समास",
+        "मध्यमपदलोपी तत्पुरुष समास",
+        "इतरेतर द्वंद्व",
+        "बहुव्रीही समास"
+      ],
+      "opts_mr": [
+        "द्विगू समास",
+        "मध्यमपदलोपी तत्पुरुष समास",
+        "इतरेतर द्वंद्व",
+        "बहुव्रीही समास"
+      ],
+      "ans": 1,
+      "exp_en": "Middle connecting words drop out: 'कांदे घालून केलेले पोहे', 'पुरण घालून केलेली पोळी' → मध्यमपदलोपी तत्पुरुष.",
+      "exp_mr": "मधली पदे लोप पावलेली आहेत ('कांदे घालून केलेले पोहे') म्हणून मध्यमपदलोपी तत्पुरुष समास."
+    },
+    {
+      "id": "M11",
+      "subject": "Marathi Grammar",
+      "topic": "समास",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "'नवरात्र' आणि 'पंचवटी' हे कोणत्या तत्पुरुष समासाची उदाहरणे आहेत?",
+      "q_mr": "'नवरात्र' आणि 'पंचवटी' हे कोणत्या तत्पुरुष समासाची उदाहरणे आहेत?",
+      "opts_en": [
+        "नञ् तत्पुरुष",
+        "द्विगू तत्पुरुष",
+        "उपपद तत्पुरुष",
+        "कर्मधारय"
+      ],
+      "opts_mr": [
+        "नञ् तत्पुरुष",
+        "द्विगू तत्पुरुष",
+        "उपपद तत्पुरुष",
+        "कर्मधारय"
+      ],
+      "ans": 1,
+      "exp_en": "When the first word is a numeral indicating a group/collection ('नऊ रात्रींचा समूह', 'पाच वडांचा समूह'), it is द्विगू तत्पुरुष.",
+      "exp_mr": "पहिले पद संख्यावाचक विशेषण असून समूहाचा बोध होतो → द्विगू तत्पुरुष समास."
+    },
+    {
+      "id": "M12",
+      "subject": "Marathi Grammar",
+      "topic": "विभक्ती",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "'झाडावरून पान पडले.' — अधोरेखित शब्दाची विभक्ती कोणती?",
+      "q_mr": "'झाडावरून पान पडले.' — 'झाडावरून' या शब्दाची विभक्ती कोणती?",
+      "opts_en": [
+        "तृतीया",
+        "चतुर्थी",
+        "पंचमी",
+        "सप्तमी"
+      ],
+      "opts_mr": [
+        "तृतीया",
+        "चतुर्थी",
+        "पंचमी",
+        "सप्तमी"
+      ],
+      "ans": 2,
+      "exp_en": "Suffix 'ऊन/हून' showing separation (अपादान कारकार्थ) is पंचमी विभक्ती.",
+      "exp_mr": "'ऊन/हून' प्रत्यय व वियोगाचा भाव (अपादान) → पंचमी विभक्ती."
+    },
+    {
+      "id": "M13",
+      "subject": "Marathi Grammar",
+      "topic": "विभक्ती",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "मराठीतील कोणत्या विभक्तीला कारकार्थ मानला जात नाही?",
+      "q_mr": "मराठीतील कोणत्या विभक्तीला कारकार्थ मानला जात नाही?",
+      "opts_en": [
+        "प्रथमा व द्वितीया",
+        "तृतीया व सप्तमी",
+        "षष्ठी व संबोधन",
+        "चतुर्थी व पंचमी"
+      ],
+      "opts_mr": [
+        "प्रथमा व द्वितीया",
+        "तृतीया व सप्तमी",
+        "षष्ठी व संबोधन",
+        "चतुर्थी व पंचमी"
+      ],
+      "ans": 2,
+      "exp_en": "षष्ठी (shows relation between nouns) and संबोधन (direct address/vocative) have no direct relation with the verb, so no कारकार्थ.",
+      "exp_mr": "षष्ठी व संबोधन यांचा क्रियापदाशी थेट संबंध येत नाही, म्हणून त्यांना कारकार्थ नसतो."
+    },
+    {
+      "id": "M14",
+      "subject": "Marathi Grammar",
+      "topic": "अलंकार",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "'अमृताहुनि गोड नाम तुझे देवा.' — या ओळीत कोणता अलंकार आहे?",
+      "q_mr": "'अमृताहुनि गोड नाम तुझे देवा.' — या ओळीत कोणता अलंकार आहे?",
+      "opts_en": [
+        "उपमा",
+        "रूपक",
+        "व्यतिरेक",
+        "उत्प्रेक्षा"
+      ],
+      "opts_mr": [
+        "उपमा",
+        "रूपक",
+        "व्यतिरेक",
+        "उत्प्रेक्षा"
+      ],
+      "ans": 2,
+      "exp_en": "When the subject (उपमेय — God's name) is described as superior to the standard of comparison (उपमान — nectar), it is व्यतिरेक.",
+      "exp_mr": "उपमेय हे उपमानापेक्षा श्रेष्ठ दाखवले आहे ('अमृताहुनि गोड'), म्हणून व्यतिरेक अलंकार."
+    },
+    {
+      "id": "M15",
+      "subject": "Marathi Grammar",
+      "topic": "शब्दसिद्धी",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "'बटाटा', 'पगार', 'पाव' आणि 'चावी' हे मराठीत कोणत्या भाषेतून आलेले शब्द आहेत?",
+      "q_mr": "'बटाटा', 'पगार', 'पाव' आणि 'चावी' हे मराठीत कोणत्या भाषेतून आलेले शब्द आहेत?",
+      "opts_en": [
+        "फारसी",
+        "अरबी",
+        "पोर्तुगीज",
+        "कानडी"
+      ],
+      "opts_mr": [
+        "फारसी",
+        "अरबी",
+        "पोर्तुगीज",
+        "कानडी"
+      ],
+      "ans": 2,
+      "exp_en": "These everyday Marathi words were borrowed from Portuguese traders/colonisers.",
+      "exp_mr": "बटाटा, तंबाखू, पगार, पाव, बिस्कीट, चावी, तिजोरी हे पोर्तुगीज शब्द आहेत."
+    },
+    {
+      "id": "M16",
+      "subject": "Marathi Grammar",
+      "topic": "शब्दसिद्धी",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "'दुग्ध → दूध', 'हस्त → हात', 'ग्राम → गाव' ही कोणत्या प्रकारची उदाहरणे आहेत?",
+      "q_mr": "'दुग्ध → दूध', 'हस्त → हात', 'ग्राम → गाव' ही कोणत्या प्रकारची उदाहरणे आहेत?",
+      "opts_en": [
+        "तत्सम शब्द",
+        "तद्भव शब्द",
+        "देशी शब्द",
+        "परभाषीय शब्द"
+      ],
+      "opts_mr": [
+        "तत्सम शब्द",
+        "तद्भव शब्द",
+        "देशी शब्द",
+        "परभाषीय शब्द"
+      ],
+      "ans": 1,
+      "exp_en": "Words derived from Sanskrit whose form changed in Marathi are तद्भव words.",
+      "exp_mr": "संस्कृत मूळ शब्दांत बदल होऊन मराठीत आलेल्या शब्दांना 'तद्भव' शब्द म्हणतात."
+    },
+    {
+      "id": "M17",
+      "subject": "Marathi Grammar",
+      "topic": "शब्दांच्या जाती",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "मराठीत मूळ सर्वनामे एकूण किती आहेत?",
+      "q_mr": "मराठीत मूळ सर्वनामे एकूण किती आहेत?",
+      "opts_en": [
+        "६",
+        "८",
+        "९",
+        "१२"
+      ],
+      "opts_mr": [
+        "६",
+        "८",
+        "९",
+        "१२"
+      ],
+      "ans": 2,
+      "exp_en": "There are 9 base pronouns in Marathi: मी, तू, तो, हा, जो, कोण, काय, आपण, स्वतः.",
+      "exp_mr": "मी, तू, तो, हा, जो, कोण, काय, आपण, स्वतः अशी एकूण ९ मूळ सर्वनामे आहेत."
+    },
+    {
+      "id": "M18",
+      "subject": "Marathi Grammar",
+      "topic": "काळ व अर्थ",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "'विद्यार्थ्यांनी दररोज अभ्यास करावा.' — या वाक्यातील क्रियापदाचा अर्थ कोणता?",
+      "q_mr": "'विद्यार्थ्यांनी दररोज अभ्यास करावा.' — या वाक्यातील क्रियापदाचा अर्थ कोणता?",
+      "opts_en": [
+        "स्वार्थ",
+        "आज्ञार्थ",
+        "विध्यर्थ",
+        "संकेतार्थ"
+      ],
+      "opts_mr": [
+        "स्वार्थ",
+        "आज्ञार्थ",
+        "विध्यर्थ",
+        "संकेतार्थ"
+      ],
+      "ans": 2,
+      "exp_en": "The suffix '-वा/-वी/-वे' expressing duty, advice, or desirability indicates विध्यर्थ.",
+      "exp_mr": "कर्तव्य, योग्यता किंवा इच्छा दर्शवणारे '-वा/-वी/-वे' रूप → विध्यर्थ."
+    },
+    {
+      "id": "M19",
+      "subject": "Marathi Grammar",
+      "topic": "म्हणी",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "'उथळ पाण्याला खळखळाट फार' या म्हणीचा अचूक अर्थ कोणता?",
+      "q_mr": "'उथळ पाण्याला खळखळाट फार' या म्हणीचा अचूक अर्थ कोणता?",
+      "opts_en": [
+        "पाऊस खूप पडला आहे",
+        "थोड्या ज्ञानाची माणसे जास्त बडबड करतात",
+        "संकटात धीर सोडू नये",
+        "खूप कष्ट करावे लागतात"
+      ],
+      "opts_mr": [
+        "पाऊस खूप पडला आहे",
+        "थोड्या ज्ञानाची माणसे जास्त बडबड करतात",
+        "संकटात धीर सोडू नये",
+        "खूप कष्ट करावे लागतात"
+      ],
+      "ans": 1,
+      "exp_en": "Comparable to the English proverb 'Empty vessels make the most noise.'",
+      "exp_mr": "कमी ज्ञान किंवा योग्यता असणारी माणसे खूप बढाई मारतात / बडबड करतात."
+    },
+    {
+      "id": "M20",
+      "subject": "Marathi Grammar",
+      "topic": "शब्दसमूहाबद्दल एक शब्द",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "'केलेले उपकार विसरणारा' या शब्दसमूहाबद्दल एक अचूक शब्द निवडा.",
+      "q_mr": "'केलेले उपकार विसरणारा' या शब्दसमूहाबद्दल एक अचूक शब्द निवडा.",
+      "opts_en": [
+        "कृतज्ञ",
+        "कृतघ्न",
+        "अजातशत्रू",
+        "मितव्ययी"
+      ],
+      "opts_mr": [
+        "कृतज्ञ",
+        "कृतघ्न",
+        "अजातशत्रू",
+        "मितव्ययी"
+      ],
+      "ans": 1,
+      "exp_en": "कृतघ्न = ungrateful (forgets favours). कृतज्ञ = grateful (remembers favours).",
+      "exp_mr": "कृतघ्न = उपकार विसरणारा; कृतज्ञ = उपकार जाणणारा."
+    },
+    {
+      "id": "EG01",
+      "subject": "English Grammar",
+      "topic": "Subject-Verb Agreement",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Choose the correct verb: 'The collector, along with his officers, _____ arrived at the venue.'",
+      "q_mr": "Choose the correct verb: 'The collector, along with his officers, _____ arrived at the venue.'",
+      "opts_en": [
+        "has",
+        "have",
+        "were",
+        "are"
+      ],
+      "ans": 0,
+      "exp_en": "With 'along with / together with / as well as', the verb agrees with the FIRST subject ('The collector' → singular → has).",
+      "exp_mr": "'along with' वापरल्यास क्रियापद पहिल्या कर्त्यानुसार ('The collector' एकवचनी → has) येते."
+    },
+    {
+      "id": "EG02",
+      "subject": "English Grammar",
+      "topic": "Subject-Verb Agreement",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Fill in the blank: 'Neither the captain nor the players _____ happy with the pitch.'",
+      "q_mr": "Fill in the blank: 'Neither the captain nor the players _____ happy with the pitch.'",
+      "opts_en": [
+        "was",
+        "is",
+        "were",
+        "has been"
+      ],
+      "ans": 2,
+      "exp_en": "With 'Neither...nor', the verb agrees with the NEAREST subject ('players' → plural → were).",
+      "exp_mr": "'Neither...nor' मध्ये क्रियापद जवळच्या कर्त्यानुसार ('players' अनेकवचनी → were) येते."
+    },
+    {
+      "id": "EG03",
+      "subject": "English Grammar",
+      "topic": "Tenses",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Choose the correct form: 'It is high time we _____ preparing seriously for MPSC.'",
+      "q_mr": "Choose the correct form: 'It is high time we _____ preparing seriously for MPSC.'",
+      "opts_en": [
+        "start",
+        "started",
+        "will start",
+        "have started"
+      ],
+      "ans": 1,
+      "exp_en": "After 'It is high time / It is time + Subject', always use Simple Past (V2): started.",
+      "exp_mr": "'It is high time + कर्ता' नंतर नेहमी साधा भूतकाळ (V2 → started) वापरतात."
+    },
+    {
+      "id": "EG04",
+      "subject": "English Grammar",
+      "topic": "Tenses",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Identify the correct sentence:",
+      "q_mr": "Identify the correct sentence:",
+      "opts_en": [
+        "The train left before we reached.",
+        "The train had left before we reached.",
+        "The train was leaving before we reached.",
+        "The train has left before we reached."
+      ],
+      "ans": 1,
+      "exp_en": "Of two past actions, the earlier one takes Past Perfect ('had left') and the later takes Simple Past ('reached').",
+      "exp_mr": "दोन भूतकाळातील क्रियांमध्ये आधी घडलेली क्रिया पूर्ण भूतकाळात ('had left') असते."
+    },
+    {
+      "id": "EG05",
+      "subject": "English Grammar",
+      "topic": "Active & Passive Voice",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Change into Passive Voice: 'Everyone knows him.'",
+      "q_mr": "Change into Passive Voice: 'Everyone knows him.'",
+      "opts_en": [
+        "He is known by everyone.",
+        "He is known to everyone.",
+        "He was known by everyone.",
+        "He has known everyone."
+      ],
+      "ans": 1,
+      "exp_en": "The verb 'know' takes the fixed preposition 'to' (not 'by') in passive voice: 'He is known to everyone.'",
+      "exp_mr": "'know' च्या कर्मणी प्रयोगात 'by' ऐवजी 'to' हे शब्दयोगी अव्यय येते → 'known to'."
+    },
+    {
+      "id": "EG06",
+      "subject": "English Grammar",
+      "topic": "Active & Passive Voice",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Passive of 'Who wrote this novel?':",
+      "q_mr": "Passive of 'Who wrote this novel?':",
+      "opts_en": [
+        "By who was this novel written?",
+        "By whom was this novel written?",
+        "Who was written this novel by?",
+        "By whom this novel was written?"
+      ],
+      "ans": 1,
+      "exp_en": "'Who' becomes 'By whom' followed by auxiliary inversion: 'By whom was this novel written?'",
+      "exp_mr": "'Who' चे 'By whom' होऊन सहाय्यक क्रियापद कर्त्यापूर्वी येते."
+    },
+    {
+      "id": "EG07",
+      "subject": "English Grammar",
+      "topic": "Direct & Indirect Speech",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Convert into Indirect Speech: He said to me, 'Are you attending the seminar today?'",
+      "q_mr": "Convert into Indirect Speech: He said to me, 'Are you attending the seminar today?'",
+      "opts_en": [
+        "He asked me if was I attending the seminar that day.",
+        "He asked me if I was attending the seminar that day.",
+        "He told me whether I am attending today.",
+        "He asked me that if I was attending that day."
+      ],
+      "ans": 1,
+      "exp_en": "Yes/No questions take 'if/whether' + assertive order (I was), and 'today' shifts to 'that day'.",
+      "exp_mr": "Yes/No प्रश्नासाठी 'if/whether' + विधानार्थी क्रम (I was) आणि today → that day."
+    },
+    {
+      "id": "EG08",
+      "subject": "English Grammar",
+      "topic": "Direct & Indirect Speech",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Indirect Speech: The teacher said, 'The earth revolves around the sun.'",
+      "q_mr": "Indirect Speech: The teacher said, 'The earth revolves around the sun.'",
+      "opts_en": [
+        "The teacher said that the earth revolved around the sun.",
+        "The teacher said that the earth revolves around the sun.",
+        "The teacher asked that the earth revolves around the sun.",
+        "The teacher told the earth revolved around the sun."
+      ],
+      "ans": 1,
+      "exp_en": "Universal truths do NOT undergo tense backshift in indirect speech.",
+      "exp_mr": "त्रिकालाबाधित सत्य असल्यास काळ बदलत नाही ('revolves' कायम)."
+    },
+    {
+      "id": "EG09",
+      "subject": "English Grammar",
+      "topic": "Articles",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Fill in the blanks: 'She is _____ honest officer and studied at _____ university in Pune.'",
+      "q_mr": "Fill in the blanks: 'She is _____ honest officer and studied at _____ university in Pune.'",
+      "opts_en": [
+        "a, an",
+        "an, a",
+        "an, an",
+        "a, a"
+      ],
+      "ans": 1,
+      "exp_en": "'honest' starts with a silent 'h' (vowel sound → an); 'university' starts with consonant sound /ju:/ → a.",
+      "exp_mr": "'honest' चा उच्चार स्वरापासून होतो (an); 'university' चा उच्चार व्यंजनापासून 'यु' होतो (a)."
+    },
+    {
+      "id": "EG10",
+      "subject": "English Grammar",
+      "topic": "Prepositions",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Choose the right preposition: 'He prefers tea _____ coffee.'",
+      "q_mr": "Choose the right preposition: 'He prefers tea _____ coffee.'",
+      "opts_en": [
+        "than",
+        "from",
+        "to",
+        "over than"
+      ],
+      "ans": 2,
+      "exp_en": "'Prefer', 'senior', 'junior', 'superior', 'inferior', 'prior' always take 'to'—never 'than'.",
+      "exp_mr": "prefer, senior, junior, superior, inferior यानंतर नेहमी 'to' वापरतात ('than' नाही)."
+    },
+    {
+      "id": "EG11",
+      "subject": "English Grammar",
+      "topic": "Prepositions",
+      "diff": "Hard",
+      "exam": "Both",
+      "q_en": "Fill in the blank: 'I am looking forward _____ you next week.'",
+      "q_mr": "Fill in the blank: 'I am looking forward _____ you next week.'",
+      "opts_en": [
+        "to meet",
+        "to meeting",
+        "meeting",
+        "for meeting"
+      ],
+      "ans": 1,
+      "exp_en": "In 'look forward to', 'to' is a preposition, so it MUST be followed by a gerund (V-ing): 'to meeting'.",
+      "exp_mr": "'look forward to' मध्ये 'to' हे preposition आहे, त्यामुळे पुढे क्रियापदाचे -ing रूप ('to meeting') येते."
+    },
+    {
+      "id": "EG12",
+      "subject": "English Grammar",
+      "topic": "Conditionals",
+      "diff": "Hard",
+      "exam": "Both",
+      "q_en": "Complete the 3rd conditional: 'Had he worked harder, he _____ the prelims.'",
+      "q_mr": "Complete the 3rd conditional: 'Had he worked harder, he _____ the prelims.'",
+      "opts_en": [
+        "would pass",
+        "would have passed",
+        "will pass",
+        "passed"
+      ],
+      "ans": 1,
+      "exp_en": "Inverted Type-3 conditional ('Had he worked' = 'If he had worked') takes 'would have + V3' in the main clause.",
+      "exp_mr": "तिसरा अवास्तव भूतकाळी संकेत ('Had + S + V3') → मुख्य वाक्यात 'would have + V3'."
+    },
+    {
+      "id": "EG13",
+      "subject": "English Grammar",
+      "topic": "Question Tags",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "Add the correct question tag: 'I am preparing well, _____?'",
+      "q_mr": "Add the correct question tag: 'I am preparing well, _____?'",
+      "opts_en": [
+        "amn't I",
+        "aren't I",
+        "am I",
+        "isn't it"
+      ],
+      "ans": 1,
+      "exp_en": "The standard negative question tag for 'I am...' is 'aren't I?'.",
+      "exp_mr": "'I am...' या होकारार्थी वाक्याचा नकारार्थी Question Tag नेहमी 'aren't I?' असा होतो."
+    },
+    {
+      "id": "EG14",
+      "subject": "English Grammar",
+      "topic": "Question Tags",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Choose the right tag: 'Hardly anyone attended the meeting, _____?'",
+      "q_mr": "Choose the right tag: 'Hardly anyone attended the meeting, _____?'",
+      "opts_en": [
+        "didn't they",
+        "did they",
+        "did he",
+        "didn't he"
+      ],
+      "ans": 1,
+      "exp_en": "'Hardly' makes the sentence negative → positive tag; 'anyone' takes plural pronoun 'they' in tags → 'did they?'.",
+      "exp_mr": "'Hardly' नकारात्मक शब्द असल्याने होकारार्थी टॅग व 'anyone' साठी 'they' → 'did they?'."
+    },
+    {
+      "id": "EG15",
+      "subject": "English Grammar",
+      "topic": "Transformation",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Identify the correct 'No sooner...' form of 'As soon as the rain stopped, we left.'",
+      "q_mr": "Identify the correct 'No sooner...' form of 'As soon as the rain stopped, we left.'",
+      "opts_en": [
+        "No sooner did the rain stop when we left.",
+        "No sooner did the rain stop than we left.",
+        "No sooner the rain stopped than we left.",
+        "No sooner had the rain stopped then we left."
+      ],
+      "ans": 1,
+      "exp_en": "'No sooner' requires auxiliary inversion (did + S + V1) and is paired strictly with 'than' (never 'when' or 'then').",
+      "exp_mr": "'No sooner' सोबत नेहमी 'than' येते आणि सहाय्यक क्रियापद कर्त्यापूर्वी येते (did the rain stop)."
+    },
+    {
+      "id": "EG16",
+      "subject": "English Grammar",
+      "topic": "Spotting Errors",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Choose the grammatically CORRECT sentence:",
+      "q_mr": "Choose the grammatically CORRECT sentence:",
+      "opts_en": [
+        "She gave me an advice.",
+        "The furnitures in this room are new.",
+        "One must do his duty sincerely.",
+        "Each of the boys has submitted his form."
+      ],
+      "ans": 3,
+      "exp_en": "'Advice' & 'furniture' are uncountable (no an / no plural -s); 'One' pairs with 'one's'. Only D ('Each... has... his') is error-free!",
+      "exp_mr": "advice व furniture ही अगणनीय नामे आहेत; 'One' साठी 'one's' येते. फक्त पर्याय D अचूक आहे."
+    },
+    {
+      "id": "EG17",
+      "subject": "English Grammar",
+      "topic": "One-Word Substitutes",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "A person who looks on the bright side of things is called an:",
+      "q_mr": "A person who looks on the bright side of things is called an:",
+      "opts_en": [
+        "Pessimist",
+        "Optimist",
+        "Cynic",
+        "Fatalist"
+      ],
+      "ans": 1,
+      "exp_en": "Optimist = positive thinker; Pessimist = looks at the dark side; Fatalist = believes everything is pre-destined.",
+      "exp_mr": "Optimist = आशावादी; Pessimist = निराशावादी; Fatalist = दैववादी."
+    },
+    {
+      "id": "EG18",
+      "subject": "English Grammar",
+      "topic": "One-Word Substitutes",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "What is the one-word substitute for 'a remedy for all diseases'?",
+      "q_mr": "What is the one-word substitute for 'a remedy for all diseases'?",
+      "opts_en": [
+        "Ephemeral",
+        "Panacea",
+        "Amnesia",
+        "Utopia"
+      ],
+      "ans": 1,
+      "exp_en": "Panacea = universal cure/remedy. Ephemeral = short-lived; Amnesia = loss of memory; Utopia = ideal imagined place.",
+      "exp_mr": "Panacea = सर्व रोगांवर रामबाण उपाय. Ephemeral = क्षणभंगुर."
+    },
+    {
+      "id": "EG19",
+      "subject": "English Grammar",
+      "topic": "Idioms & Phrases",
+      "diff": "Easy",
+      "exam": "Both",
+      "q_en": "What does the idiom 'burn the midnight oil' mean?",
+      "q_mr": "What does the idiom 'burn the midnight oil' mean?",
+      "opts_en": [
+        "Waste fuel unnecessarily",
+        "Work or study late into the night",
+        "Create unnecessary trouble",
+        "Give up easily"
+      ],
+      "ans": 1,
+      "exp_en": "'Burn the midnight oil' means to study or work diligently late at night.",
+      "exp_mr": "'burn the midnight oil' म्हणजे रात्री उशिरापर्यंत कठोर अभ्यास/काम करणे."
+    },
+    {
+      "id": "EG20",
+      "subject": "English Grammar",
+      "topic": "Degrees / Redundancy",
+      "diff": "Moderate",
+      "exam": "Both",
+      "q_en": "Select the correct sentence:",
+      "q_mr": "Select the correct sentence:",
+      "opts_en": [
+        "Despite of the heavy rain, they came.",
+        "Though it rained heavily, they came.",
+        "Although it rained, but they came.",
+        "He returned back from Nashik."
+      ],
+      "ans": 1,
+      "exp_en": "Never write 'despite of', 'although...but', or 'returned back'. Only 'Though it rained heavily, they came.' is correct.",
+      "exp_mr": "'despite of', 'although...but' आणि 'returned back' हे चुकीचे प्रयोग आहेत. फक्त पर्याय B बरोबर आहे."
+    }
+  ],
+  "FLASHCARDS": [
+    {
+      "deck": "Polity Articles",
+      "front": "Article 32",
+      "back": "Right to Constitutional Remedies — 5 Writs (Habeas Corpus, Mandamus, Prohibition, Quo Warranto, Certiorari). Called 'Heart & Soul' by Dr. Ambedkar."
+    },
+    {
+      "deck": "Polity Articles",
+      "front": "Article 123 vs 213",
+      "back": "123 = President's Ordinance-making power.\n213 = Governor's Ordinance-making power."
+    },
+    {
+      "deck": "Polity Articles",
+      "front": "Article 44",
+      "back": "Uniform Civil Code (UCC) — Directive Principle of State Policy (Part IV)."
+    },
+    {
+      "deck": "Polity Articles",
+      "front": "Article 280 & 324",
+      "back": "280 = Finance Commission (tax sharing).\n324 = Election Commission of India."
+    },
+    {
+      "deck": "Polity Articles",
+      "front": "42nd Amendment (1976)",
+      "back": "Added 'Socialist, Secular, Integrity' to Preamble + Part IVA Fundamental Duties (Art 51A)."
+    },
+    {
+      "deck": "Maharashtra GK",
+      "front": "Renamed Districts (3)",
+      "back": "Aurangabad → Chhatrapati Sambhajinagar\nOsmanabad → Dharashiv\nAhmednagar → Ahilyanagar"
+    },
+    {
+      "deck": "Maharashtra GK",
+      "front": "Highest Peak & Longest River",
+      "back": "Highest Peak: Kalsubai (1,646 m, Ahilyanagar)\nLongest River: Godavari (origin: Trimbakeshwar, Nashik)"
+    },
+    {
+      "deck": "Maharashtra GK",
+      "front": "State Symbols",
+      "back": "Animal: Shekru (Giant Squirrel)\nBird: Harial (Green Pigeon)\nFlower: Tamhan | Tree: Mango | Butterfly: Blue Mormon"
+    },
+    {
+      "deck": "Maharashtra GK",
+      "front": "1902 Reservation Order",
+      "back": "26 July 1902: Rajarshi Shahu Maharaj issued 50% reservation for backward classes in Kolhapur State."
+    },
+    {
+      "deck": "Maharashtra GK",
+      "front": "Satyashodhak Samaj",
+      "back": "Founded 24 September 1873 in Pune by Mahatma Jyotirao Phule. Book: Gulamgiri (1873)."
+    },
+    {
+      "deck": "Marathi Grammar",
+      "front": "मराठीतील मूळ सर्वनामे (९)",
+      "back": "मी, तू, तो, हा, जो, कोण, काय, आपण, स्वतः."
+    },
+    {
+      "deck": "Marathi Grammar",
+      "front": "नवीन कर्मणी (कर्मकर्तरी) खूण",
+      "back": "कर्त्याला 'कडून' शब्दयोगी अव्यय जोडलेले असते.\nउदा. चोर पोलिसांकडून पकडला गेला."
+    },
+    {
+      "deck": "Marathi Grammar",
+      "front": "कोणत्या विभक्तींना कारकार्थ नाही?",
+      "back": "षष्ठी (चा/ची/चे) आणि संबोधन (नो) — कारण त्यांचा क्रियापदाशी थेट संबंध नसतो."
+    },
+    {
+      "deck": "Marathi Grammar",
+      "front": "पोर्तुगीज शब्द (वारंवार विचारले जाणारे)",
+      "back": "बटाटा, तंबाखू, पगार, पाव, बिस्कीट, चावी, तिजोरी, हापूस."
+    },
+    {
+      "deck": "Marathi Grammar",
+      "front": "कृतज्ञ vs कृतघ्न",
+      "back": "कृतज्ञ = केलेले उपकार जाणणारा.\nकृतघ्न = केलेले उपकार विसरणारा."
+    },
+    {
+      "deck": "English Grammar",
+      "front": "look forward to + ?",
+      "back": "Always Gerund (V-ing)! Example: 'I look forward to meeting you.'"
+    },
+    {
+      "deck": "English Grammar",
+      "front": "No sooner ... vs Hardly ...",
+      "back": "No sooner + had/did + S + ... THAN\nHardly/Scarcely + had + S + ... WHEN"
+    },
+    {
+      "deck": "English Grammar",
+      "front": "It is high time + S + ?",
+      "back": "Always Simple Past (V2)! Example: 'It is high time we started.'"
+    },
+    {
+      "deck": "English Grammar",
+      "front": "Passive of 'know'",
+      "back": "Takes 'TO', never 'by'.\n'I know him.' → 'He is known TO me.'"
+    },
+    {
+      "deck": "English Grammar",
+      "front": "Question tag for 'I am...'",
+      "back": "Negative: 'aren't I?'\nPositive ('I am not...'): 'am I?'"
+    }
+  ],
+  "SUBJECT_META": [
+    {
+      "name": "History",
+      "mr": "इतिहास",
+      "color": "var(--chart-1)"
+    },
+    {
+      "name": "Geography",
+      "mr": "भूगोल",
+      "color": "var(--chart-2)"
+    },
+    {
+      "name": "Polity",
+      "mr": "राज्यशास्त्र",
+      "color": "var(--chart-3)"
+    },
+    {
+      "name": "Economy",
+      "mr": "अर्थशास्त्र",
+      "color": "var(--chart-4)"
+    },
+    {
+      "name": "Science & Env",
+      "mr": "विज्ञान व पर्यावरण",
+      "color": "var(--chart-5)"
+    },
+    {
+      "name": "Current & GK",
+      "mr": "चालू घडामोडी व GK",
+      "color": "var(--chart-6)"
+    },
+    {
+      "name": "CSAT & Maths",
+      "mr": "सी-सॅट व गणित",
+      "color": "var(--chart-2)"
+    },
+    {
+      "name": "Marathi Grammar",
+      "mr": "मराठी व्याकरण",
+      "color": "var(--chart-1)"
+    },
+    {
+      "name": "English Grammar",
+      "mr": "इंग्रजी व्याकरण",
+      "color": "var(--chart-3)"
+    }
+  ]
+}

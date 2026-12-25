@@ -1,0 +1,24 @@
+{
+  "name": "mpsc-prep-hub-fullstack",
+  "version": "1.0.0",
+  "description": "MPSC Prep Hub full-stack web app with Node.js, Express, dual MongoDB / built-in SQLite storage, JWT auth, synced progress, notes, content APIs, and analytics.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5"
+  }
+}
